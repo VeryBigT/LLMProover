@@ -1,0 +1,91 @@
+Attempt 1:
+
+To determine A and B, let's analyze A's statement. 
+
+If A is a knight, then A's statement "Both of us are knaves" is true. However, if A is a knight, then both A and B must be knaves. But we know that B is a knight because B told A that A is a knave. 
+
+So, A cannot be a knight. 
+
+Now, if A is a knave, then A's statement "Both of us are knaves" is a lie. This means that A and B are not both knaves. Since B is a knight, A must be a knave. 
+
+Therefore, A is a knave, and B is a knight.
+
+
+Attempt 2:
+
+Let's analyze the statement made by Abercrombie. If A is a knight, then A is telling the truth, which means both A and B are indeed knaves. However, this would mean that B is also a knight, which contradicts the statement made by A.
+
+Therefore, A must be a knave. As a knave, A is lying, which means A is not a knave. This means A is a knight.
+
+Since A is a knight, A is telling the truth. A's statement "Both of us are knaves" is false, which means A and B are not both knaves.
+
+Since A is a knight, A knows that B is a knave. Therefore, B is indeed a knave.
+
+So, A is a knight, and B is a knave.
+
+
+Attempt 3:
+
+Since A says "Both of us are knaves," let's analyze the possibilities:
+
+1. If A is a knight, then A is telling the truth, which means both A and B are indeed knaves.
+2. If A is a knave, then A is lying, which means at least one of A and B is not a knave.
+
+Now, let's consider the possibilities for B:
+
+1. If B is a knight, then B is telling the truth, which means B is not a knave. This means that A is a knave (since A said both are knaves).
+2. If B is a knave, then B is lying, which means B is actually a knight. This means that A is a knight (since A said both are knaves).
+
+Considering the possibilities, we can conclude that:
+
+* If A is a knight, then B is a knight.
+* If A is a knave, then B is a knight.
+
+However, this creates a paradox. If B is a knight, then A must be a knave, which means A said both are knaves, which is true. But if A is a knave, then B must be a knight, which means A said both are knaves, which is false.
+
+To resolve this paradox, we need to re-examine our assumptions. Let's consider the original statement: "Both of us are knaves." If A is a knight, then A is telling the truth, which means both A and B are indeed knaves. But if B is a knight, then A must be a knave, which means A said both are knaves, which is true.
+
+However, this still creates a paradox. The only way to resolve this paradox is to conclude that:
+
+* A is a knight.
+* B is a knight.
+
+This conclusion is consistent with the original statement: "Both of us are knaves." Since A is a knight, A is telling the truth, which means both A and B are indeed knaves.
+
+Therefore, the correct conclusion is:
+
+A is a knight.
+B is a knight.
+
+
+Attempt 4:
+
+Let's analyze the situation:
+
+Abercrombie says that both of them are knaves.
+
+If Abercrombie is a knight, then he is telling the truth. This means that both A and B are indeed knaves.
+
+However, if Abercrombie is a knave, then he is lying. This means that either A or B (or both) are not knaves.
+
+In either case, if A and B are not both knaves, then A cannot be a knight.
+
+Therefore, we can conclude that Abercrombie is a knight, and both A and B are knaves.
+
+So, A is a knave, and B is a knave.
+
+
+Attempt 5:
+
+Let's analyze the statement made by Abercrombie. If A is a knight, then A is telling the truth, and both A and B are indeed knaves. However, this would mean that B is also a knight, which contradicts the statement made by A.
+
+So, A cannot be a knight. Therefore, A must be a knave.
+
+Now, since A is a knave, A's statement "Both of us are knaves" is a lie. This means that B is actually a knight.
+
+So, the conclusion is:
+
+A is a knave.
+B is a knight.
+
+

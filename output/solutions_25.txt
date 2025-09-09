@@ -1,0 +1,94 @@
+Attempt 1:
+
+To determine the roles of Chris and Evelyn, let's analyze the statements:
+
+1. Chris: "A knave would say that Evelyn is a knight."
+   - If Chris is a knight, he is telling the truth. Therefore, a knave would say that Evelyn is a knight. This means Evelyn is indeed a knight.
+   - If Chris is a knave, he is lying. Therefore, a knave would not say that Evelyn is a knight. This means Evelyn is not a knight.
+
+2. Evelyn: "This puzzle is unsolvable."
+   - If Evelyn is a knight, she is telling the truth. Therefore, the puzzle is indeed unsolvable.
+   - If Evelyn is a knave, she is lying. Therefore, the puzzle is actually solvable.
+
+From Chris's statement, if Chris is a knight, then Evelyn is a knight. From Evelyn's statement, if Evelyn is a knight, then the puzzle is unsolvable.
+
+However, if Evelyn is a knight, then the puzzle is unsolvable. But we need to determine the roles of Chris and Evelyn. Since Evelyn is a knight, the puzzle is unsolvable.
+
+Now, we need to find the role of Chris. Since the puzzle is unsolvable, and Evelyn is a knight, Chris must be a knave.
+
+
+Attempt 2:
+
+Let's break down the information:
+
+1. Chris says: "A knave would say that Evelyn is a knight." 
+   - If Chris is a knight, then he is telling the truth. 
+   - If Chris is a knave, then he is lying, and a knave would not say that a knave (himself) is a knight.
+   - Since Chris says "a knave would say that Evelyn is a knight," we can conclude that Chris is a knight, as a knave would not say this.
+
+2. Evelyn says: "This puzzle is unsolvable."
+   - If Evelyn is a knight, then she is telling the truth, and the puzzle is indeed unsolvable (as it involves determining the roles of multiple inhabitants).
+   - If Evelyn is a knave, then she is lying, and the puzzle is actually solvable.
+
+Since Chris is a knight and is telling the truth, we can conclude that Evelyn is also a knight.
+
+
+Attempt 3:
+
+Let's analyze the statements:
+
+1. Chris: "A knave would say that Evelyn is a knight."
+   If Chris is a knight, then he is telling the truth. This means that if Chris is a knight, a knave would indeed say that Evelyn is a knight.
+   If Chris is a knave, then he is lying. This means that if Chris is a knave, a knave would not say that Evelyn is a knight.
+
+2. Evelyn: "This puzzle is unsolvable."
+   If Evelyn is a knight, then she is telling the truth. This means that the puzzle is indeed unsolvable.
+   If Evelyn is a knave, then she is lying. This means that the puzzle is actually solvable.
+
+Now, let's combine the information:
+
+- If Chris is a knight, then a knave would say that Evelyn is a knight. But Evelyn says that the puzzle is unsolvable, which means that if Chris is a knight, a knave would say that the puzzle is solvable (because a knave would lie about the puzzle being unsolvable).
+- If Chris is a knave, then a knave would not say that Evelyn is a knight. But Evelyn says that the puzzle is unsolvable, which means that if Chris is a knave, a knave would say that the puzzle is solvable (because a knave would lie about the puzzle being unsolvable).
+
+In both cases, we can conclude that a knave would say that the puzzle is solvable, which means that Evelyn's statement is true.
+
+Therefore, both Chris and Evelyn are knights.
+
+
+Attempt 4:
+
+From Chris's statement, we can conclude that if Chris is a knight, then a knave would indeed say that Evelyn is a knight. However, Evelyn says that the puzzle is unsolvable, which would be a lie if she is a knave. 
+
+But, if Chris is a knave, then a knave would say that Evelyn is a knight, which means Evelyn is actually a knight.
+
+Now, let's look at Evelyn's statement. If Evelyn is a knight, she would say that the puzzle is solvable, because knights always tell the truth. But she says that the puzzle is unsolvable.
+
+So, we have a paradox. If Chris is a knave, then Evelyn is a knight, but if Evelyn is a knight, then Chris's statement is true, which means Chris is a knight.
+
+Therefore, the only possibility is that Chris is a knight, and Evelyn is also a knight.
+
+
+Attempt 5:
+
+Let's analyze the statements:
+
+1. Chris: "A knave would say that Evelyn is a knight."
+   If Chris is a knight, then he's telling the truth, which means a knave would say that Evelyn is a knight. 
+   But if Chris is a knave, then he's lying, and a knave would say that Evelyn is not a knight.
+
+2. Evelyn: "This puzzle is unsolvable."
+   If Evelyn is a knight, then she's telling the truth, which means the puzzle is indeed unsolvable. 
+   But if Evelyn is a knave, then she's lying, and the puzzle is actually solvable.
+
+Now, let's combine the information:
+
+If Chris is a knight, then a knave would say that Evelyn is a knight. 
+But Evelyn says that the puzzle is unsolvable, which means she's actually a knight (since a knave would say it's solvable).
+
+So, Chris is a knave, and Evelyn is a knight.
+
+Therefore, the inhabitants are: 
+- Chris: knave
+- Evelyn: knight
+
+

@@ -1,0 +1,107 @@
+Attempt 1:
+
+Let's analyze the statements:
+
+1. Sue says that Zippy is a knave.
+   - If Sue is a knight, she would tell the truth, so Zippy would indeed be a knave.
+   - If Sue is a knave, she would lie, so Zippy would actually be a knight.
+
+2. Zippy says, “I and Sue are knights.”
+   - If Zippy is a knight, he would tell the truth, so both he and Sue would be knights.
+   - If Zippy is a knave, he would lie, so both he and Sue would be knaves.
+
+Now, let's combine the information:
+
+- If Zippy is a knight, then Sue is also a knight (by Zippy's statement).
+- If Zippy is a knave, then Sue is also a knight (by Zippy's statement).
+
+In both cases, Zippy's statement leads to the conclusion that Sue is a knight. 
+
+However, we need to consider the original statement: Sue says that Zippy is a knave. 
+- If Sue is a knight, she would tell the truth, so Zippy would indeed be a knave.
+- But we've already concluded that Zippy's statement leads to the conclusion that Sue is a knight.
+
+This creates a contradiction, so our initial assumption that Sue is a knight must be false. 
+
+Therefore, Sue is a knave.
+
+Now, let's re-evaluate Zippy's statement:
+- If Zippy is a knight, he would tell the truth, so both he and Sue would be knights. 
+- But we've already concluded that Sue is a knave, so Zippy's statement is false.
+
+This confirms that Zippy is a knave.
+
+So, the conclusion is: Sue is a knave, and Zippy is a knave.
+
+
+Attempt 2:
+
+To determine the roles of Sue and Zippy, let's analyze their statements.
+
+1. Sue says that Zippy is a knave.
+   If Sue is a knight, she would be telling the truth. This means Zippy is indeed a knave.
+   If Sue is a knave, she would be lying. This means Zippy is actually a knight.
+
+2. Zippy says, "I and Sue are knights."
+   If Zippy is a knight, he would be telling the truth. This means both Zippy and Sue are indeed knights.
+   If Zippy is a knave, he would be lying. This means either Zippy or Sue (or both) are not knights.
+
+Now, let's combine these two statements:
+
+- If Zippy is a knight, then Zippy and Sue are both knights (from Zippy's statement). This means Sue is a knight, and Zippy's statement is true.
+- If Zippy is a knave, then Zippy and Sue are not both knights (from Zippy's statement). This means either Sue is a knave or Zippy is a knave. However, if Zippy is a knave, then Zippy's statement is false, which means Sue is not a knight. So, in this case, Zippy is indeed a knave, and Sue is a knight.
+
+So, the roles are: Sue is a knight, and Zippy is a knave.
+
+
+Attempt 3:
+
+To solve this, let's analyze the statements:
+
+1. Sue says Zippy is a knave.
+2. Zippy says "I and Sue are knights."
+
+If Zippy is a knight, then Zippy's statement must be true. However, if Zippy is a knight, then Zippy would know that Sue is also a knight (since they know each other's roles), and Zippy would say that they are both knights. But Zippy says they are knights, and Zippy would not say that Sue is a knave.
+
+This is a paradox, so we can conclude that Zippy cannot be a knight.
+
+Now, since Zippy is a knave, Zippy's statement must be false. Zippy says they and Sue are knights, but since Zippy is a knave, Zippy is actually a knave, and Sue is a knight.
+
+So, the conclusion is:
+
+- Zippy is a knave.
+- Sue is a knight.
+
+
+Attempt 4:
+
+Let's analyze the statements:
+
+1. Sue says Zippy is a knave. If Sue is a knight, she would be telling the truth, which means Zippy is indeed a knave. However, if Sue is a knave, she would be lying, which means Zippy is actually a knight.
+2. Zippy says, "I and Sue are knights." If Zippy is a knight, he would be telling the truth, which means both Sue and Zippy are indeed knights. However, if Zippy is a knave, he would be lying, which means either Sue or Zippy (or both) are not knights.
+
+From Zippy's statement, we can conclude that Zippy is a knight, because if he were a knave, he would say that either Sue or himself (or both) are not knights.
+
+Now, since Zippy is a knight, his statement is true. This means that both Sue and Zippy are indeed knights.
+
+Therefore, both Sue and Zippy are knights.
+
+
+Attempt 5:
+
+Let's analyze the statements:
+
+1. Sue says that Zippy is a knave. If Sue is a knight, then Zippy is indeed a knave. If Sue is a knave, then Zippy is actually a knight.
+
+2. Zippy says, "I and Sue are knights." If Zippy is a knight, then both Sue and Zippy are indeed knights. If Zippy is a knave, then Zippy is lying, and Sue is actually a knave.
+
+Now, let's combine the information:
+
+- If Zippy is a knight, then Zippy says that both Sue and Zippy are knights. This means Sue is also a knight (because Zippy is telling the truth).
+- If Zippy is a knave, then Zippy says that both Sue and Zippy are knights, but Zippy is lying, so Sue is actually a knave.
+
+However, we know that Sue says Zippy is a knave. If Zippy is a knave, then Sue is actually a knight (because Zippy is lying). But if Zippy is a knight, then Sue is also a knight (because Zippy is telling the truth).
+
+So, we have a paradox. Both Zippy and Sue must be knights, as both statements must be true.
+
+

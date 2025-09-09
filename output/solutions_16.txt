@@ -1,0 +1,104 @@
+Attempt 1:
+
+Let's analyze the statements:
+
+1. A: C is a knight and B is a knight.
+   - If A is a knight, then C is indeed a knight and B is a knight.
+   - If A is a knave, then C is not a knight and B is a knight.
+
+2. B: C is a knave or A is a knave.
+   - If B is a knight, then C must be a knave (because knights always tell the truth).
+   - If B is a knave, then C can be either a knight or a knave.
+
+Now, let's combine the information:
+
+- If A is a knight, then C is a knight and B is a knight. But B says C is a knave or A is a knave, which means A cannot be a knight.
+- If A is a knave, then C is not a knight and B is a knight. But B says C is a knave or A is a knave, which means C is a knave.
+
+So, we can conclude that:
+
+- A is a knave.
+- B is a knight.
+- C is a knave.
+
+
+Attempt 2:
+
+Let's analyze the statements:
+
+A says: C is a knight and B is a knight.
+- If A is a knight, then C is a knight and B is a knight. But B says C is a knave or A is a knave. So, if A is a knight, B must be a knave, which means C is a knave. This contradicts A's statement that C is a knight. Therefore, A cannot be a knight.
+- If A is a knave, then C is a knave and B is a knight. But B says C is a knave or A is a knave. So, if A is a knave, B must be a knight, which means C is a knave. This is consistent with B's statement.
+
+So, A is a knave and B is a knight, and C is a knave.
+
+
+Attempt 3:
+
+Let's analyze the statements:
+
+A: C is a knight and B is a knight.
+
+- If A is a knight, then C must be a knight (as per A's statement), and B must be a knight (as per A's statement).
+- If A is a knave, then C must be a knave (as per A's statement), but this would mean B is a knight (as per A's statement), which is a contradiction.
+
+So, A must be a knight.
+
+B: C is a knave or A is a knave.
+
+- Since A is a knight (from the previous analysis), B's statement is true, and C must be a knave (as per B's statement).
+
+Therefore, we have:
+
+- A is a knight.
+- B is a knight.
+- C is a knave.
+
+We can verify this answer by checking the statements again:
+
+A: C is a knight and B is a knight. (True)
+B: C is a knave or A is a knave. (True, since A is a knight)
+
+The inhabitants are indeed knights and knaves as stated.
+
+
+Attempt 4:
+
+Let's break down the statements:
+
+A: C is a knight and B is a knight.
+
+- If A is a knight, then C is indeed a knight (as per A's statement) and B is also a knight (as per A's statement).
+- If A is a knave, then C is a knave (as per A's statement) and B is a knight (as per A's statement).
+
+B: C is a knave or A is a knave.
+
+- If B is a knight, then C must be a knave (as per B's statement).
+- If B is a knave, then A must be a knave (as per B's statement).
+
+Now, let's combine the information:
+
+- If A is a knight, C is a knight, and B is a knight, then C must be a knave (by B's statement). This is a contradiction, so A cannot be a knight.
+- If A is a knave, C is a knave, and B is a knight, then C must be a knave (by B's statement), which is consistent.
+
+Therefore, A is a knave, C is a knave, and B is a knight.
+
+
+Attempt 5:
+
+To determine the roles of A, B, and C, let's analyze the statements:
+
+A says: C is a knight and B is a knight.
+If A is a knight, then C is indeed a knight, and B is also a knight. However, this would mean that B's statement is true, which would imply that C is a knight or A is a knave. But we know C is a knight, so A must be a knave.
+
+If A is a knave, then C is not a knight (because A lies), and B is not a knight (because A lies). Now, B's statement can be true only if A is a knave, which we've already established.
+
+So, A is a knave. Since A is a knave, B's statement "C is a knave or A is a knave" must be true. This means that C is indeed a knave.
+
+Therefore, the roles of A, B, and C are:
+
+- A: knave
+- B: knight
+- C: knave
+
+

@@ -1,0 +1,219 @@
+Attempt 1:
+
+Let's analyze the statements:
+
+1. Felix: "This puzzle is solvable."
+   - If Felix is a knight, then the puzzle is indeed solvable.
+   - If Felix is a knave, then the puzzle is not solvable.
+
+2. Diego: "Diego and I are the same."
+   - If Diego is a knight, then he is indeed the same as himself, so Diego is a knight.
+   - If Diego is a knave, then he is not the same as himself, so Diego is a knave.
+
+3. Chris: "A knight would say that Chris is a knight."
+   - If Chris is a knight, then a knight would say that Chris is a knight, so Chris is indeed a knight.
+   - If Chris is a knave, then a knight would not say that Chris is a knight, so Chris is a knave.
+
+4. Elliot: "Emma and I are the same."
+   - If Elliot is a knight, then Emma and Elliot are indeed the same, so Elliot is a knight.
+   - If Elliot is a knave, then Emma and Elliot are not the same, but we don't know anything about Emma yet.
+
+From statement 3, we know Chris is a knight. Now, let's look at statement 2. If Diego is a knight, then Diego and Chris are the same, but Chris is already known to be a knight. This means Diego cannot be a knight. Therefore, Diego must be a knave.
+
+From statement 2, we know Diego is a knave. Now, let's look at statement 1. If Felix is a knave, then the puzzle is not solvable, which means Felix is a knight.
+
+From statement 4, we know Elliot is a knight, and Elliot says Emma and Elliot are the same. This means Emma and Elliot are indeed the same.
+
+Now we have:
+- Felix is a knight.
+- Diego is a knave.
+- Chris is a knight.
+- Elliot is a knight.
+- Emma is the same as Elliot, so Emma is also a knight.
+
+So, the inhabitants of the island are all knights.
+
+
+Attempt 2:
+
+Let's analyze the statements:
+
+1. Felix: "This puzzle is solvable."
+   - If Felix is a knight, then he is telling the truth, and the puzzle is indeed solvable.
+   - If Felix is a knave, then he is lying, and the puzzle is not solvable.
+
+2. Diego: "Diego and I are the same."
+   - If Diego is a knight, then he is telling the truth, which means they are indeed the same (i.e., they are both knights or both knaves).
+   - If Diego is a knave, then he is lying, which means they are not the same (i.e., one is a knight and the other is a knave).
+
+3. Chris: "A knight would say that Chris is a knight."
+   - If Chris is a knight, then he is telling the truth, and indeed, a knight would say that Chris is a knight.
+   - If Chris is a knave, then he is lying, and a knight would not say that Chris is a knight.
+
+4. Elliot: "Emma and I are the same."
+   - If Elliot is a knight, then he is telling the truth, which means Emma and Elliot are indeed the same (i.e., they are both knights or both knaves).
+   - If Elliot is a knave, then he is lying, which means Emma and Elliot are not the same (i.e., one is a knight and the other is a knave).
+
+From Chris's statement, we know that Chris is a knight. Now, let's analyze the other statements:
+
+- Since Chris is a knight, a knight would say that Chris is a knight, which is true.
+- Diego's statement implies that Diego is a knight (or both are the same).
+- Felix's statement implies that the puzzle is solvable.
+- Elliot's statement implies that Emma and Elliot are the same.
+
+Now, let's consider the possibilities:
+
+- If Diego is a knight, then Diego and Chris are the same, and Diego is also a knight.
+- If Diego is a knave, then Diego and Chris are not the same, and Diego is also a knave.
+
+In either case, Chris is a knight.
+
+- If Felix is a knight, then the puzzle is indeed solvable.
+- If Felix is a knave, then the puzzle is not solvable.
+
+In either case, Felix's statement is true.
+
+- If Elliot is a knight, then Emma and Elliot are the same.
+- If Elliot is a knave, then Emma and Elliot are not the same.
+
+Since Chris is a knight, Elliot must be a knight as well. Therefore, Emma and Elliot are the same.
+
+The only possible solution is:
+
+- Chris is a knight.
+- Diego is a knight (or both are the same).
+- Felix is a knight.
+- Elliot is a knight.
+- Emma is the same as Elliot.
+
+This solution satisfies all the statements.
+
+
+Attempt 3:
+
+To solve this puzzle, we need to analyze the statements given by each inhabitant.
+
+1. Felix: "This puzzle is solvable."
+   - If Felix is a knight, then the puzzle is indeed solvable.
+   - If Felix is a knave, then the puzzle is not solvable.
+
+We cannot determine Felix's role yet.
+
+2. Diego: "Diego and I are the same."
+   - If Diego is a knight, then he is indeed the same as himself, which is true.
+   - If Diego is a knave, then he is not the same as himself, which is false.
+
+Since Diego is saying he is the same as himself, Diego must be a knight.
+
+3. Chris: "A knight would say that Chris is a knight."
+   - If Chris is a knight, then a knight would indeed say that Chris is a knight.
+   - If Chris is a knave, then a knight would not say that Chris is a knight.
+
+Since Chris is saying that a knight would say that Chris is a knight, Chris must be a knight.
+
+4. Elliot: "Emma and I are the same."
+   - If Elliot is a knight, then Emma and Elliot are indeed the same.
+   - If Elliot is a knave, then Emma and Elliot are not the same.
+
+However, we don't know if Emma is a knight or a knave yet.
+
+Now, let's look at the statements given by Emma (who we don't know yet). 
+If Emma is a knight, then Elliot and Emma are the same, which means Elliot is also a knight. 
+But we already know Chris is a knight, so if Elliot is a knight, then all inhabitants are knights, which means the puzzle is indeed solvable.
+
+On the other hand, if Emma is a knave, then Elliot and Emma are not the same, which means Elliot is a knight. 
+But we already know Chris is a knight, so if Elliot is a knight, then all inhabitants are knights, which means the puzzle is indeed solvable.
+
+In both cases, the puzzle is solvable if Emma is a knight or a knave. Therefore, Emma must be a knight.
+
+So, the inhabitants are:
+- Felix: knight
+- Diego: knight
+- Chris: knight
+- Elliot: knight
+- Emma: knight
+
+
+Attempt 4:
+
+Let's analyze the statements:
+
+1. Felix: "This puzzle is solvable."
+   - If Felix is a knight, he's telling the truth, so the puzzle is indeed solvable.
+   - If Felix is a knave, he's lying, so the puzzle is not solvable.
+
+2. Diego: "Diego and I are the same."
+   - If Diego is a knight, he's telling the truth, so they are indeed the same.
+   - If Diego is a knave, he's lying, so they are not the same.
+
+3. Chris: "A knight would say that Chris is a knight."
+   - If Chris is a knight, he's telling the truth, so Chris is indeed a knight.
+   - If Chris is a knave, he's lying, so Chris is not a knight.
+
+4. Elliot: "Emma and I are the same."
+   - If Elliot is a knight, he's telling the truth, so Emma and Elliot are indeed the same.
+   - If Elliot is a knave, he's lying, so Emma and Elliot are not the same.
+
+From Chris's statement, we know Chris is a knight because a knight would indeed say that Chris is a knight.
+
+Now, we know Chris is a knight. So, Diego's statement is true, which means Diego is indeed the same as Chris, making Diego a knight as well.
+
+Now, we know Chris and Diego are knights. So, Elliot's statement is true, which means Emma and Elliot are indeed the same. This makes Elliot a knight as well.
+
+Now, we know Chris, Diego, and Elliot are knights. So, Felix's statement is true, which means the puzzle is indeed solvable.
+
+The inhabitants are: 
+- Chris: Knight
+- Diego: Knight
+- Elliot: Knight
+- Felix: Knight
+- Emma: Knight
+
+
+Attempt 5:
+
+Let's analyze the statements:
+
+1. Felix: "This puzzle is solvable."
+   - If Felix is a knight, then he is telling the truth. This means the puzzle is indeed solvable.
+   - If Felix is a knave, then he is lying. This means the puzzle is not solvable.
+
+2. Diego: "Diego and I are the same."
+   - If Diego is a knight, then he is telling the truth. This means Diego and the speaker (who is Diego) are indeed the same, which implies that Diego is telling the truth about himself.
+   - If Diego is a knave, then he is lying. This means Diego and the speaker (who is Diego) are not the same, which implies that Diego is lying about himself.
+
+However, if Diego is a knight, then he is telling the truth, and if Diego is a knave, then he is lying. This creates a paradox. Since we can't have a paradox, Diego must be a knave.
+
+3. Chris: "A knight would say that Chris is a knight."
+   - If Chris is a knight, then he is telling the truth. This means a knight would say that Chris is a knight, which is true.
+   - If Chris is a knave, then he is lying. This means a knight would not say that Chris is a knight, which is false.
+
+So, Chris is a knight.
+
+4. Elliot: "Emma and I are the same."
+   - If Elliot is a knight, then he is telling the truth. This means Emma and Elliot are indeed the same.
+   - If Elliot is a knave, then he is lying. This means Emma and Elliot are not the same.
+
+We can't determine if Elliot is a knight or a knave based on this statement alone. However, we can try to find a connection with the previous statements.
+
+Since Diego is a knave, he is lying about being the same as himself. This means Diego and the speaker (who is Diego) are not the same. Now, let's look at the statement of Elliot.
+
+If Elliot is a knight, then he is telling the truth, and Emma and Elliot are indeed the same. But we already know that Diego and the speaker (who is Diego) are not the same. This means that Elliot and Emma cannot be the same, as Elliot is a knight. 
+
+So, Elliot is a knave.
+
+Now that we know Elliot is a knave, we can analyze the statement of Emma. Emma: "Emma and I are the same."
+- If Emma is a knight, then she is lying, which means Emma and Elliot are not the same.
+- If Emma is a knave, then she is telling the truth, which means Emma and Elliot are indeed the same.
+
+Since Elliot is a knave, Emma must be a knight.
+
+So, the inhabitants are:
+
+- Felix: knight
+- Diego: knave
+- Chris: knight
+- Elliot: knave
+- Emma: knight
+
+

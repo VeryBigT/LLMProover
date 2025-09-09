@@ -1,0 +1,36 @@
+You meet two inhabitants: Zoey and Mel. Zoey tells you that Mel is a knave. Mel says, “Neither Zoey nor I are knaves.”
+You meet two inhabitants: Peggy and Zippy. Peggy tells you that of Zippy and I, exactly one is a knight. Zippy tells you that only a knave would say that Peggy is a knave.
+You meet two inhabitants: Sue and Zippy. Sue says that Zippy is a knave. Zippy says, “I and Sue are knights.”
+You meet two inhabitants: Sally and Zippy. Sally claims, “I and Zippy are not the same.” Zippy says, “Of I and Sally, exactly one is a knight.”
+You meet two inhabitants: Homer and Bozo. Homer tells you, “At least one of the following is true: I am a knight or that Bozo is a knight.” Bozo claims, “Homer could say that I am a knave.”
+You meet three inhabitants: Zed, Ted and Zippy. Zed claims that it's false that Zippy is a knave. Ted says, “Either Zippy is a knight or I am a knight.” Zippy says that Ted is a knave.
+You meet three inhabitants: Sue, Bozo and Mel. Sue tells you, “I could say that Mel is a knave.” Bozo claims, “Only a knave would say that Mel is a knave.” Mel says, “Sue and I are not the same.”
+You meet three inhabitants: Rex, Betty and Zed. Rex claims that it's false that Zed is a knave. Betty tells you that either Rex is a knight or Zed is a knave. Zed tells you, “I could say that Rex is a knight.”
+You meet three inhabitants: Marge, Mel and Bob. Marge claims that it's false that Bob is a knave. Mel claims, “I could claim that Marge is a knight.” Bob claims, “I would tell you that Mel is a knight.”
+You meet three inhabitants: Zoey, Peggy and Mel. Zoey says that it's not the case that Mel is a knave. Peggy tells you that Mel and Zoey are both knights. Mel says that Zoey is a knight or Peggy is a knave.
+You meet four inhabitants: Sue, Alice, Homer and Ted. Sue says, “I and Alice are not the same.” Alice claims that both Ted is a knight and Sue is a knave. Homer claims, “I am a knight or Alice is a knave.” Ted tells you, “Sue and Homer are not the same.”
+You meet four inhabitants: Mel, Joe, Zed and Bart. Mel tells you that it's not the case that Bart is a knave. Joe says, “Bart and Mel are the same.” Zed claims that both Mel is a knave and Joe is a knight. Bart says that Joe is a knave.
+You meet four inhabitants: Homer, Joe, Zed and Betty. Homer tells you that Zed and Betty are not the same. Joe says that Zed could claim that Betty is a knave. Zed tells you that either Joe is a knight or Homer is a knave. Betty says, “I and Homer are different.”
+You meet four inhabitants: Zeke, Zippy, Zoey and Abe. Zeke tells you, “Only a knave would say that Zoey is a knave.” Zippy claims, “Either I am a knight or Abe is a knight.” Zoey tells you that Abe is a knave. Abe claims, “I and Zeke are not the same.”
+You meet four inhabitants: Dave, Sally, Alice and Bob. Dave says that only a knave would say that Sally is a knave. Sally claims, “Alice could claim that Bob is a knave.” Alice tells you that it's false that Dave is a knave. Bob claims that only a knave would say that Dave is a knave.
+You meet three inhabitants: A, B and C. A: C is a knight and B is a knight. B: C is a knave or A is a knave.
+You meet three inhabitants: A, B and C. A: C is a knight, if and only if B is a knave. B: C is a knight and A is a knight.
+You meet four inhabitants: A, B, C and D. A: D is a knight or B is a knight. B: D is a knight, if and only if A is a knight. C: B is a knight or D is a knave.
+You meet four inhabitants: A, B, C and D. A: If B is a knight, then D is a knave. B: If A is a knave, then D is a knave. C: D is a knave and B is a knave.
+You meet five inhabitants: A, B, C, D and E. A: C is a knave or B is a knight. B: If A is a knight, then E is a knight. C: If B is a knave, then D is a knight. D: E is a knave and B is a knave.
+You meet five inhabitants: A, B, C, D and E. A: E is a knight, if and only if B is a knave. B: If D is a knight, then E is a knave. C: B is a knight, if and only if E is a knave. D: C is a knave or E is a knave.
+You meet six inhabitants: A, B, C, D, E and F. A: D is a knight or E is a knave. B: E is a knight or D is a knave. C: E is a knight, if and only if A is a knight. D: C is a knave and A is a knight. E: F is a knave or A is a knight.
+You meet six inhabitants: A, B, C, D, E and F. A: C is a knave, if and only if D is a knight. B: A is a knave or F is a knave. C: E is a knave, if and only if D is a knight. D: F is a knave and E is a knave. E: C is a knave and B is a knight.
+Chris: "A knight would say that Chris is a knave if and only if Felix is a knave." Felix: "The first and last of us are knights."
+Chris: "A knave would say that Evelyn is a knight." Evelyn: "This puzzle is unsolvable."
+Felix: "Emma is a knight." Elliot: "Either at least one of us is a knave or a knave would say that Emma is a knight, but not both. "Emma: "There are a prime number of knights."
+Felix: "This puzzle is solvable." Diego: "Diego and I are the same." Chris: "A knight would say that Chris is a knight."
+Elliot: "Emma and I are the same." Emma: "Exactly one of us is a knight." Matthew: "Matthew and I are different." Arianna: "This is all highly unusual."
+Arianna: "The first and last of us are knights." Lucero: "More of us are knaves than not." Seth: "Either Arianna and I are different or this puzzle is unsolvable, but not both." Grecia: "Arianna and Lucero are the same."
+Ariel: "A knight would say that Laura is a knave if and only if the first and last of us are knaves." Diego: "Felix is a knave if and only if exactly one of us is a knight." Laura: "...[silence]..." Elliot: "Ariel and Elliot are different." Felix: "Elliot and I are different."
+You meet three inhabitants: A, B and C. You ask A: “Are you a knight or a knave?” A answers, but so indistinctly that you can not understand what he said. You then ask B: “What did he say?” B replies: “He said that he is a knave.” C pipes up and says: “Don’t believe that; it’s a lie!” Is C a knight or a knave?
+You meet two inhabitants: A and B. A makes the following statement: “Both of us are knaves.” What is A and what is B?
+You meet two inhabitants: A and B. A makes the following statement: “At least one of us is a knave.” What is A and what is B?
+You meet two inhabitants: A and B. A makes the following statement: “We are of the same type—that is, we are either both knights or both knaves.” What is A and what is B?
+You come across just one native who is lazily lying in the sun. You ask the native his name, and the native replies: “John.” Is the native a knight or a knave?
+You meet one inhabitant: Al. He says: “My father once said that he and I are of different types—that one of us is a knight and the other a knave.” Is it possible that the father really said that? (The father is also an inhabitant of the island.)

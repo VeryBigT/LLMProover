@@ -1,0 +1,131 @@
+Attempt 1:
+
+To solve this, we can analyze the statements:
+
+1. Felix says: "Emma is a knight."
+   If Felix is a knight, then Emma is indeed a knight. 
+   If Felix is a knave, then Emma is a knave.
+
+2. Elliot says: "Either at least one of us is a knave or a knave would say that Emma is a knight, but not both."
+   If Elliot is a knight, then at least one of them is a knave (either Felix or Emma). 
+   This implies that Elliot is also telling the truth, which means both Felix and Emma cannot be knights.
+   Therefore, Elliot is a knight if Felix is a knave.
+   Elliot is a knight if Felix is a knight.
+   Elliot cannot be a knight if Felix is a knight, because then he would say that at least one of them is a knave, which would be false.
+
+3. Emma says: "There are a prime number of knights."
+   If Emma is a knight, then the number of knights is indeed prime.
+   If Emma is a knave, then the number of knights is not prime.
+
+From Elliot's statement, we can conclude that Felix is a knight, because if Felix were a knave, Elliot would say that at least one of them is a knave, which would be false. 
+
+Now, we know that Felix is a knight. So, Felix's statement is true, which means Emma is indeed a knight.
+
+Since there is only one knight (Felix), the number of knights is 1, which is not prime. Therefore, Emma's statement is false, which means the number of knights is not prime.
+
+So, Felix is a knight, Emma is a knight, and Elliot is a knight.
+
+
+Attempt 2:
+
+Let's analyze the statements:
+
+1. Felix: "Emma is a knight."
+   - If Felix is a knight, then Emma is indeed a knight.
+   - If Felix is a knave, then Emma is not a knight.
+
+2. Elliot: "Either at least one of us is a knave or a knave would say that Emma is a knight, but not both."
+   - If Elliot is a knight, then he is telling the truth. This means that either at least one of them is a knave, or a knave would say that Emma is a knight, but not both. This is a self-fulfilling prophecy, so it must be true.
+   - If Elliot is a knave, then he is lying. This means that neither of them is a knave, and a knave would say that Emma is a knight. However, since Elliot is a knave, he would say that at least one of them is a knave, which is not true.
+
+From Elliot's statement, we can conclude that Elliot is a knight.
+
+3. Emma: "There are a prime number of knights."
+   - If Emma is a knight, then there are indeed a prime number of knights. Since we already know that Elliot is a knight, and there is only one other inhabitant (Felix), the only prime number of knights is 1, which is not possible. Therefore, Emma must be a knave.
+
+From Emma's statement, we can conclude that Emma is a knave.
+
+So, the inhabitants are:
+
+- Felix: knave
+- Elliot: knight
+- Emma: knave
+
+
+Attempt 3:
+
+Let's analyze the statements:
+
+1. Felix: "Emma is a knight."
+   - If Felix is a knight, then Emma is indeed a knight.
+   - If Felix is a knave, then Emma is not a knight (Felix lies about Emma).
+
+2. Elliot: "Either at least one of us is a knave or a knave would say that Emma is a knight, but not both."
+   - If Elliot is a knight, then either:
+     - At least one of them (Felix) is a knave.
+     - Or, a knave (Felix) would say that Emma is a knight, but not both.
+   - If Elliot is a knave, then:
+     - At least one of them (Felix) is a knight.
+     - Or, a knave (Elliot) would say that Emma is a knight, but not both.
+
+   However, Elliot's statement is actually false because if Elliot is a knave, then a knave (Felix) would say that Emma is a knight, which is true. So, Elliot must be a knight.
+
+3. Emma: "There are a prime number of knights."
+   - If Emma is a knight, then there are indeed a prime number of knights.
+   - If Emma is a knave, then there are not a prime number of knights (a prime number of knights would be 2, 3, 5, etc.).
+
+Now we have the following possibilities:
+
+- If Emma is a knight, then there are a prime number of knights. We know from Elliot's statement that Elliot is a knight. If Emma is a knight, then the only possible prime number of knights is 2 (Felix and Emma). However, Felix says that Emma is a knight, which would make Felix a knight as well, and we already know that Elliot is a knight. This creates a contradiction. So, Emma cannot be a knight.
+
+- If Emma is a knave, then there are not a prime number of knights. Since we know that there are at least two knights (Elliot and Felix), there are indeed not a prime number of knights.
+
+Therefore, the inhabitants are:
+- Felix: knave
+- Elliot: knight
+- Emma: knave
+
+
+Attempt 4:
+
+Let's analyze the statements:
+
+1. Felix: "Emma is a knight."
+   If Felix is a knight, then Emma is indeed a knight. 
+   If Felix is a knave, then Emma is not a knight, which means Felix is lying, and therefore, Felix is a knight.
+
+2. Elliot: "Either at least one of us is a knave or a knave would say that Emma is a knight, but not both."
+   If Elliot is a knight, then either at least one of them is a knave, or a knave would say that Emma is a knight. 
+   However, Elliot is saying that a knave would say that Emma is a knight, which means Elliot is lying, and therefore, Elliot is a knight.
+   This statement is self-contradictory, which means Elliot is a knight.
+
+3. Emma: "There are a prime number of knights."
+   If Emma is a knight, then there are indeed a prime number of knights. 
+   If Emma is a knave, then there is not a prime number of knights, which means there are at least two knights (Felix and Elliot), and therefore, Emma is lying, and therefore, Emma is a knight.
+
+So, Felix is a knight, Elliot is a knight, and Emma is a knight.
+
+
+Attempt 5:
+
+Let's analyze the statements:
+
+1. Felix: "Emma is a knight."
+   - If Felix is a knight, then Emma is indeed a knight.
+   - If Felix is a knave, then Emma is not a knight (he would lie).
+
+2. Elliot: "Either at least one of us is a knave or a knave would say that Emma is a knight, but not both."
+   - If Elliot is a knight, then either at least one of them is a knave, or he would say that Emma is a knight (because knaves lie about Emma being a knight). This means that Elliot is a knight.
+   - If Elliot is a knave, then he would lie about at least one of them being a knave. But he would say that Emma is a knight (because knaves lie about Emma being a knight), so this statement is false. However, we know that knaves lie, so Elliot's statement is true. This is a paradox, so Elliot must be a knight.
+
+3. Emma: "There are a prime number of knights."
+   - If Emma is a knight, then there are indeed a prime number of knights. The smallest prime number is 2, so there could be 2 knights.
+   - If Emma is a knave, then there is not a prime number of knights. The smallest non-prime number is 4, so there could be 4 knights.
+
+We have determined that Elliot is a knight. Now, let's go back to Felix's statement. If Felix is a knight, then Emma is a knight, and there are indeed a prime number of knights (2). So, Felix is a knight.
+
+Now, we know that Emma is a knight, and there are 2 knights. This means that there are 2 knaves.
+
+We have not directly determined the number of knights, but we have determined the roles of all inhabitants.
+
+

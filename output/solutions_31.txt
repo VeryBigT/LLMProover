@@ -1,0 +1,77 @@
+Attempt 1:
+
+Let's analyze the situation:
+
+A said that he is a knight or a knave, but Abercrombie couldn't understand what he said. This means A is a knave because if A were a knight, he would tell the truth about his role.
+
+B said that A said he is a knave. If B were a knight, he would tell the truth about A's statement. However, we know A is a knave, so B's statement is actually a lie. This means B is a knave.
+
+C said that B's statement is a lie. If C were a knight, he would tell the truth about B's statement. Since B is a knave, C's statement is actually true. Therefore, C is a knight.
+
+
+Attempt 2:
+
+Let's break down the statements:
+
+1. A: A said he was either a knight or a knave. If A were a knight, he would tell the truth, so he would say "I am a knight." If A were a knave, he would lie, so he would say "I am a knight." In either case, A's statement is true, so A is a knight.
+
+2. B: B said that A said he was a knave. If B were a knight, he would tell the truth, so he would say "He said he was a knave." If B were a knave, he would lie, so he would say "He said he was a knight." In either case, B's statement is false, so B is a knave.
+
+3. C: C said that B's statement was a lie. If C were a knight, he would tell the truth, so he would say that B's statement was false. If C were a knave, he would lie, so he would say that B's statement was true. In either case, C's statement is true, so C is a knight.
+
+So, C is a knight.
+
+
+Attempt 3:
+
+To solve this, let's analyze the statements:
+
+1. A said something indistinct, so we can't determine what he said.
+2. B said that A said he is a knave. If B is a knight, then A indeed said he is a knave. But if B is a knave, then A said he is a knight.
+3. C said that B's statement is a lie. If C is a knight, then B's statement is indeed a lie, which means A said he is a knight. But if C is a knave, then B's statement is true, which means A said he is a knave.
+
+Now, let's look at the possibilities:
+
+- If C is a knight, then A said he is a knight (because B's statement is a lie). But this means that A would have told the truth when asked, which contradicts the fact that A's statement was indistinct. Therefore, C cannot be a knight.
+
+- If C is a knave, then B's statement is true, which means A said he is a knave. But this means that A would have told the truth when asked, which contradicts the fact that A's statement was indistinct. Therefore, C cannot be a knave.
+
+However, we can't determine the exact nature of A's statement, but we can determine the nature of C's statement. Since C said that B's statement is a lie, and C's statement is true (because C is a knight), then B's statement is indeed a lie. This means A said he is a knight.
+
+Therefore, C is a knight.
+
+
+Attempt 4:
+
+To solve this, let's break down the possibilities and the statements made by the inhabitants.
+
+1. A said: "I am a knave." (This is a lie, since A is a knight and knights always tell the truth.)
+2. B said: "He said that he is a knave." (If A is a knight, then A would say he is a knave, which is a lie. So, B's statement is true, meaning A indeed said he is a knave.)
+3. C said: "Don't believe that; it's a lie!" (If C is a knight, then C's statement is true, and A's statement is indeed a lie. However, if C is a knave, then C's statement is a lie, and A's statement is true.)
+
+Considering C's statement, we can conclude that C must be a knight. If C were a knave, C would be lying about A's statement being a lie, which would mean A's statement is actually true, making A a knave. However, we know A is a knight.
+
+Therefore, C is a knight.
+
+
+Attempt 5:
+
+Let's analyze the statements:
+
+- A said that he is a knave, but Abercrombie couldn't understand what he said. This means A is either a knight who tells the truth about being a knave (but Abercrombie can't understand him) or a knave who lies about being a knave (but Abercrombie can't understand him).
+
+- B said that A said he is a knave. If B is a knight, then A indeed said he is a knave. But if B is a knave, then A said he is a knight (because knaves lie).
+
+- C said that B's statement is a lie. If C is a knight, then B's statement is indeed a lie, meaning A said he is a knight. But if C is a knave, then B's statement is true, meaning A said he is a knave.
+
+Now, let's consider the possibilities:
+
+1. A is a knight: Then A said he is a knave. B is a knight, so A said he is a knave, and B told the truth. C is a knight, so C said B's statement is a lie, but it's actually true.
+
+2. A is a knave: Then A said he is a knight. B is a knight, so A said he is a knight, and B told the truth. C is a knight, so C said B's statement is a lie, but it's actually true.
+
+However, in both cases, we get a contradiction. C's statement must be true, but in both scenarios, C's statement is a lie. Therefore, we have a paradox.
+
+In this specific scenario, we can't determine if C is a knight or a knave. The statements are too ambiguous and contradictory.
+
+

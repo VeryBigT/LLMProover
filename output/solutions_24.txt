@@ -1,0 +1,114 @@
+Attempt 1:
+
+To solve this, let's break down the statements:
+
+1. Chris says: "A knight would say that Chris is a knave if and only if Felix is a knave."
+   - If Chris is a knight, then a knight would say that Chris is a knave if and only if Felix is a knave.
+   - This means that if Chris is a knight, then Felix must be a knave, because a knight would only say Chris is a knave if Felix is a knave.
+   - However, if Chris is a knave, then a knight would not say that Chris is a knave if and only if Felix is a knave, because a knight would say Chris is a knave regardless of Felix's role.
+   - Therefore, Chris can only be a knight if Felix is a knave.
+
+2. Felix says: "The first and last of us are knights."
+   - If Felix is a knight, then the first and last inhabitants of the island are indeed knights.
+   - This means that Chris is a knight (as the first inhabitant) and Chris's statement would be true.
+   - However, we know that Chris can only be a knight if Felix is a knave, which contradicts Felix's statement that he is a knight.
+   - Therefore, Felix must be a knave.
+
+Now that we know Felix is a knave, we can go back to Chris's statement. Since Chris is a knight and Felix is a knave, Chris's statement "A knight would say that Chris is a knave if and only if Felix is a knave" is true.
+
+So, Chris is a knight, and Felix is a knave.
+
+
+Attempt 2:
+
+Let's analyze the statements:
+
+1. Chris: "A knight would say that Chris is a knave if and only if Felix is a knave."
+   - If Chris is a knight, he would say that he is a knave if and only if Felix is a knave. 
+   - If Felix is a knight, then Chris is a knave.
+   - If Felix is a knave, then Chris is a knight.
+
+2. Felix: "The first and last of us are knights."
+   - If Felix is a knight, then he is the first and last of the inhabitants, which means there is only one inhabitant, and he is the knight.
+   - If Felix is a knave, then he is lying, and the first and last inhabitants are not knights.
+
+Now, let's combine the information:
+
+- If Felix is a knight, then Chris is a knave, and there is only one knight, which means Chris is a knave (as the other inhabitants are knaves).
+- If Felix is a knave, then Chris is a knight, and Chris is telling the truth, which means Felix is a knave.
+
+Therefore, Felix is a knight, and Chris is a knave.
+
+
+Attempt 3:
+
+Let's analyze the statements:
+
+Chris says: "A knight would say that Chris is a knave if and only if Felix is a knave."
+
+- If Chris is a knight, then Chris would tell the truth, so Chris would say that Chris is a knave if and only if Felix is a knave. This means that if Chris is a knight, then Felix is also a knight (since Chris is a knave and Chris says Chris is a knave if and only if Felix is a knave).
+- If Chris is a knave, then Chris would lie, so Chris would say that Chris is not a knave if and only if Felix is a knave. This means that if Chris is a knave, then Felix is not a knave (since Chris says Chris is not a knave if and only if Felix is a knave).
+
+Felix says: "The first and last of us are knights."
+
+- If Felix is a knight, then Felix would tell the truth, so Felix would say that the first and last of them are knights. This means that Felix is referring to himself (the first and last) and Chris (the other person). So, if Felix is a knight, then both Felix and Chris are knights.
+- If Felix is a knave, then Felix would lie, so Felix would say that the first and last of them are not knights. This means that Felix is referring to himself (the first and last) and Chris (the other person). So, if Felix is a knave, then both Felix and Chris are not knights.
+
+Now, let's combine the results:
+
+- If Chris is a knight, then Felix is a knight, and both are knights.
+- If Chris is a knave, then Felix is not a knave, and both are not knights.
+
+However, Felix says that the first and last of them are knights, which means that Felix is referring to himself and Chris. If Chris is a knave, then Felix would say that the first and last of them are not knights, which contradicts Felix's statement. Therefore, Felix must be a knight.
+
+Since Felix is a knight, Chris is also a knight.
+
+
+Attempt 4:
+
+Let's analyze the statements:
+
+1. Chris: "A knight would say that Chris is a knave if and only if Felix is a knave."
+   - If Chris is a knight, then Chris says the truth. 
+   - According to Chris, a knight would say that Chris is a knave if and only if Felix is a knave. 
+   - Since Chris is a knight, Chris would say that Chris is a knave if and only if Felix is a knave. 
+   - But Chris says that Chris is a knave if and only if Felix is a knave, which means that Felix is a knave.
+   - Therefore, if Chris is a knight, then Felix is a knave.
+
+2. Felix: "The first and last of us are knights."
+   - If Felix is a knight, then Felix tells the truth.
+   - According to Felix, the first and last of us are knights. 
+   - Since there are only two inhabitants, Chris and Felix, this means that Chris is a knight and Felix is a knight.
+   - But we already concluded that if Chris is a knight, then Felix is a knave. 
+   - Therefore, Felix cannot be a knight.
+
+Since Felix is not a knight, Felix must be a knave.
+
+Now, we can re-evaluate Chris's statement:
+- Chris says that Chris is a knave if and only if Felix is a knave.
+- Since Felix is a knave, Chris is not a knave.
+
+Therefore, Chris is a knight.
+
+
+Attempt 5:
+
+Let's analyze the statements:
+
+1. Chris: "A knight would say that Chris is a knave if and only if Felix is a knave."
+   - If Chris is a knight, then Chris would say that Chris is a knave only if Felix is a knave.
+   - So, if Chris is a knight, then Felix must be a knave.
+   - If Chris is a knave, then Chris would say that Chris is a knave regardless of Felix's role.
+   - So, if Chris is a knave, then Felix can be either a knight or a knave.
+
+2. Felix: "The first and last of us are knights."
+   - If Felix is a knight, then the first and last inhabitants are indeed knights.
+   - If Felix is a knave, then the first and last inhabitants cannot both be knights, because knaves always lie.
+
+Since Felix says that the first and last inhabitants are knights, and Felix is a knight, we can conclude that the first and last inhabitants are indeed knights.
+
+From Chris's statement, we know that if Chris is a knight, then Felix must be a knave. However, since Felix is a knight, Chris cannot be a knight. Therefore, Chris must be a knave.
+
+Now we have determined the roles of Chris and Felix.
+
+

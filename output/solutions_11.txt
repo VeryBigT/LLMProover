@@ -1,0 +1,186 @@
+Attempt 1:
+
+Let's analyze the statements:
+
+1. Sue says, "I and Alice are not the same."
+   - If Sue is a knight, she is telling the truth. This means she and Alice are not the same.
+   - If Sue is a knave, she is lying. This means she and Alice are the same.
+   - We know that Sue and Alice are not the same if Sue is a knight, but we don't know if they are the same if Sue is a knave.
+
+2. Alice claims that both Ted is a knight and Sue is a knave.
+   - If Alice is a knight, she is telling the truth. This means Ted is a knight and Sue is a knave.
+   - If Alice is a knave, she is lying. This means Ted is not a knight and Sue is a knight.
+   - We can conclude that if Alice is a knight, Ted is a knight and Sue is a knave.
+
+3. Homer claims, "I am a knight or Alice is a knave."
+   - If Homer is a knight, he is telling the truth. This means he is a knight or Alice is a knave.
+   - If Homer is a knave, he is lying. This means he is not a knight and Alice is not a knave.
+   - We can conclude that if Homer is a knight, he is a knight or Alice is a knave, which means Homer is a knight.
+
+4. Ted tells you, "Sue and Homer are not the same."
+   - If Ted is a knight, he is telling the truth. This means Sue and Homer are not the same.
+   - If Ted is a knave, he is lying. This means Sue and Homer are the same.
+   - We can conclude that if Ted is a knight, Sue and Homer are not the same.
+
+Now, let's combine the information:
+- If Homer is a knight, he is a knight or Alice is a knave. Since Homer is a knight, Alice must be a knave.
+- If Homer is a knave, he is not a knight and Alice is not a knave. This means Homer is not a knight, and Alice is a knight.
+- If Alice is a knight, Ted is a knight and Sue is a knave.
+- If Homer and Alice are not the same (which is true), Homer is not a knight and Alice is a knight.
+- If Ted is a knight, Sue and Homer are not the same.
+- If Homer and Sue are not the same, Homer is not a knight and Sue is a knight.
+
+Now, we can conclude that:
+- Homer is not a knight.
+- Alice is a knight.
+- Ted is a knight.
+- Sue is a knave.
+
+This is the only possible solution.
+
+
+Attempt 2:
+
+Let's analyze the statements:
+
+1. Sue: "I and Alice are not the same."
+   - If Sue is a knight, she is telling the truth, so Alice and Sue are not the same.
+   - If Sue is a knave, she is lying, so Alice and Sue are the same (which contradicts the statement).
+
+2. Alice: "Both Ted is a knight and Sue is a knave."
+   - If Alice is a knight, she is telling the truth, so Ted is a knight and Sue is a knave.
+   - If Alice is a knave, she is lying, so either Ted is not a knight or Sue is not a knave (or both).
+
+3. Homer: "I am a knight or Alice is a knave."
+   - If Homer is a knight, he is telling the truth, so he is a knight or Alice is a knave. This statement is true, so Homer must be a knight.
+   - If Homer is a knave, he is lying, so he is not a knight and Alice is not a knave. This statement is false, so Homer must be a knight.
+
+4. Ted: "Sue and Homer are not the same."
+   - If Ted is a knight, he is telling the truth, so Sue and Homer are not the same.
+   - If Ted is a knave, he is lying, so Sue and Homer are the same (which contradicts the statement).
+
+Now we have some information:
+
+- Homer is a knight (from statement 3).
+- Since Homer is a knight, Alice is a knave (from statement 3).
+- Since Sue and Homer are not the same (from statement 4), and Homer is a knight, Sue must be a knave (from statement 1).
+- Since Sue is a knave, Ted is a knight (from Alice's statement).
+
+So, the inhabitants are:
+
+- Homer: Knight
+- Alice: Knave
+- Sue: Knave
+- Ted: Knight
+
+
+Attempt 3:
+
+Let's analyze the statements:
+
+1. Sue: "I and Alice are not the same."
+   - If Sue is a knight, then she is telling the truth. This means she and Alice are indeed not the same (i.e., they are different).
+   - If Sue is a knave, then she is lying. This means she and Alice are actually the same (i.e., they are the same person).
+
+2. Alice: "Both Ted is a knight and Sue is a knave."
+   - If Alice is a knight, then she is telling the truth. This means Ted is a knight, and Sue is a knave.
+   - If Alice is a knave, then she is lying. This means either Ted is a knave or Sue is a knight (or both).
+
+3. Homer: "I am a knight or Alice is a knave."
+   - If Homer is a knight, then he is telling the truth. This means he is a knight or Alice is a knave. If Homer is a knave, then he is lying, which means he is not a knight and Alice is a knight.
+
+4. Ted: "Sue and Homer are not the same."
+   - If Ted is a knight, then he is telling the truth. This means Sue and Homer are indeed not the same.
+   - If Ted is a knave, then he is lying. This means Sue and Homer are actually the same.
+
+From Alice's statement, we know that Ted is a knight (because Alice says so). If Ted is a knight, then Sue is a knave (because Alice says so). Now, let's analyze Homer's statement. If Homer is a knight, then he is telling the truth, which means he is a knight or Alice is a knave. But we know that Ted is a knight, so Homer must be a knight.
+
+Now, let's look at Ted's statement. Since Ted is a knight, he is telling the truth. This means Sue and Homer are not the same. But we know that Homer is a knight, so Sue and Homer must be the same person (i.e., they are the same person). This means Sue is also a knight.
+
+So, the inhabitants are:
+
+- Sue: Knight
+- Alice: Knight
+- Homer: Knight
+- Ted: Knight
+
+
+Attempt 4:
+
+Let's analyze the statements:
+
+1. Sue says, "I and Alice are not the same."
+   - If Sue is a knight, then she is telling the truth, and she and Alice are indeed not the same (i.e., they are different).
+   - If Sue is a knave, then she is lying, and she and Alice are actually the same (i.e., they are the same person).
+
+2. Alice claims that both Ted is a knight and Sue is a knave.
+   - If Alice is a knight, then she is telling the truth, and Ted is indeed a knight, and Sue is indeed a knave.
+   - If Alice is a knave, then she is lying, and Ted is not a knight, and Sue is not a knave.
+
+3. Homer claims, "I am a knight or Alice is a knave."
+   - If Homer is a knight, then he is telling the truth, and he is indeed a knight or Alice is indeed a knave.
+   - If Homer is a knave, then he is lying, and he is not a knight, but Alice is indeed a knave.
+
+4. Ted tells you, "Sue and Homer are not the same."
+   - If Ted is a knight, then he is telling the truth, and Sue and Homer are indeed not the same.
+   - If Ted is a knave, then he is lying, and Sue and Homer are actually the same.
+
+From Ted's statement, we know that Sue and Homer are not the same.
+
+Now, let's analyze the possible combinations:
+
+- If Sue is a knight, then Alice is not a knight (from Sue's statement). But Alice claims that Ted is a knight and Sue is a knave, which is a contradiction.
+- If Sue is a knave, then Alice is a knight (from Alice's statement). But Ted's statement "Sue and Homer are not the same" is true, which means Sue and Homer are not the same. This is consistent with Sue being a knave.
+
+Therefore, we can conclude that:
+
+- Sue is a knave.
+- Alice is a knight.
+- Homer is a knight (because Homer's statement "I am a knight or Alice is a knave" is true).
+- Ted is a knight (because Ted's statement "Sue and Homer are not the same" is true, and Ted is not a knave).
+
+So, the inhabitants are:
+
+- Sue: knave
+- Alice: knight
+- Homer: knight
+- Ted: knight
+
+
+Attempt 5:
+
+To determine who is a knight and who is a knave, let's analyze the statements:
+
+1. Sue says, "I and Alice are not the same."
+   - If Sue is a knight, she is telling the truth. This means Sue and Alice are not the same (one is a knight and the other is a knave).
+   - If Sue is a knave, she is lying. This means Sue and Alice are the same (both are knaves).
+
+2. Alice claims that both Ted is a knight and Sue is a knave.
+   - If Alice is a knight, she is telling the truth. This means Ted is a knight and Sue is a knave.
+   - If Alice is a knave, she is lying. This means either Ted is a knave or Sue is a knight.
+
+3. Homer claims, "I am a knight or Alice is a knave."
+   - If Homer is a knight, he is telling the truth. This means Homer is a knight or Alice is a knave. Since Homer is a knight, this statement is true.
+   - If Homer is a knave, he is lying. This means Homer is not a knight and Alice is not a knave. Since Homer is a knave, this statement is false.
+
+4. Ted tells you, "Sue and Homer are not the same."
+   - If Ted is a knight, he is telling the truth. This means Sue and Homer are not the same (one is a knight and the other is a knave).
+   - If Ted is a knave, he is lying. This means Sue and Homer are the same (both are knaves).
+
+Let's combine the information:
+
+- If Homer is a knight, he is telling the truth, so Homer is a knight or Alice is a knave. Since Homer is a knight, this statement is true, so Alice must be a knave.
+- If Homer is a knave, he is lying, so Homer is not a knight and Alice is not a knave. This means Homer is a knave and Alice is a knight.
+- Since Homer is a knave and Alice is a knight, Sue and Alice are not the same (one is a knight and the other is a knave).
+- Since Sue and Alice are not the same, Sue must be a knight.
+- Since Sue is a knight, Alice is a knave.
+- Since Alice is a knave, Ted is a knight (according to Alice's statement).
+- Since Ted is a knight, Sue is a knave (according to Alice's statement).
+
+The inhabitants are:
+- Sue: knight
+- Alice: knave
+- Homer: knave
+- Ted: knight
+
+

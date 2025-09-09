@@ -1,0 +1,86 @@
+Attempt 1:
+
+Let's analyze the statement made by Abercrombie: "At least one of us is a knave."
+
+If Abercrombie is a knight, then he is telling the truth. This means that either A or B (or both) must be a knave. 
+
+If Abercrombie is a knave, then he is lying. This means that neither A nor B can be a knave (because a knave always lies). So, both A and B must be knights.
+
+Now, let's examine the possible combinations:
+
+1. If A is a knight, then B must be a knave (because if B were also a knight, then A would be lying).
+2. If B is a knight, then A must be a knave (because if A were also a knight, then A would be telling the truth, but that's not possible).
+
+In both cases, we can conclude that A is a knight and B is a knave.
+
+So, the solution is:
+
+A (the speaker) is a knight.
+B is a knave.
+
+
+Attempt 2:
+
+To solve this, let's analyze the statement made by Abercrombie.
+
+If Abercrombie is a knight, then his statement "At least one of us is a knave" must be true. This means that either A or B (or both) must be a knave. 
+
+Now, let's consider the possibilities:
+- If A is a knight, then B must be a knave (because at least one of them is a knave). 
+- If B is a knight, then A must be a knave (because at least one of them is a knave).
+- If A is a knave, then B must be a knight (because at least one of them is a knave).
+
+In all cases, if Abercrombie is a knight, then B must be a knave, and if Abercrombie is a knave, then B must be a knight.
+
+However, we need to consider the fact that the inhabitants know of the roles of all inhabitants. This means that A and B must know the roles of each other as well. 
+
+Since A and B know each other's roles, they can deduce that if Abercrombie is a knight, then B must be a knave. But if B is a knave, then A must be a knight (because A knows that B is a knave).
+
+So, if Abercrombie is a knight, then B must be a knave, and if Abercrombie is a knave, then B must be a knight.
+
+The only way this works is if both A and B are knights. If either A or B were a knave, then the other would not be able to deduce the other's role correctly.
+
+Therefore, Abercrombie is a knight, and both A and B are knights.
+
+
+Attempt 3:
+
+Let's analyze the statement made by Abercrombie. 
+
+If A is a knight, then A tells the truth, so at least one of them is a knave. This would mean that B is a knave. 
+
+However, if B is a knight, then B would say that at least one of them is a knave. But since B is a knight, B would say that A is a knave. This is a lie, so B cannot be a knight. 
+
+Therefore, A is a knight, and B is a knave.
+
+
+Attempt 4:
+
+To solve this, let's analyze the statement made by Abercrombie.
+
+If Abercrombie is a knight, then he is telling the truth. In that case, at least one of A and B must be a knave. 
+
+However, if Abercrombie is a knave, then he is lying. In that case, neither A nor B can be a knave, which means both A and B must be knights.
+
+Now, let's examine the possible scenarios:
+
+1. If Abercrombie is a knight, then A is a knight, and B is a knave. 
+2. If Abercrombie is a knave, then A is a knight, and B is a knight.
+
+In both cases, the statement "At least one of us is a knave" is true.
+
+However, if A is a knave, then A would say that at least one of them is a knave, which is a lie. But since A is a knave, A would actually be saying the truth, which is not possible.
+
+So, the only possibility is that Abercrombie is a knight, A is a knight, and B is a knave.
+
+
+Attempt 5:
+
+To solve this, let's analyze A's statement:
+
+- If A is a knight, then A's statement is true. This means at least one of A or B is a knave. Since A is a knight, B must be a knave.
+- If A is a knave, then A's statement is false. This means neither A nor B is a knave. Since A is a knave, B must be a knight.
+
+So, A is a knight and B is a knave.
+
+

@@ -1,0 +1,94 @@
+Attempt 1:
+
+Let's analyze A's statement:
+
+A says: "We are of the same type葉hat is, we are either both knights or both knaves."
+
+If A is a knight, then A is telling the truth. In this case, A's statement is true, which means A and B are indeed of the same type (either both knights or both knaves).
+
+If A is a knave, then A is lying. In this case, A's statement is false, which means A and B are not of the same type (one is a knight and the other is a knave).
+
+Now, let's consider the possibilities:
+
+1. A is a knight and B is a knight: In this case, A's statement is true, and A and B are indeed of the same type.
+2. A is a knight and B is a knave: In this case, A's statement is false, and A and B are not of the same type.
+3. A is a knave and B is a knight: In this case, A's statement is false, and A and B are not of the same type.
+4. A is a knave and B is a knave: In this case, A's statement is false, but it's also true that A and B are of the same type (both are knaves).
+
+However, if A and B are both knaves, then A's statement "We are of the same type" would be a lie, which contradicts the fact that A and B are both knaves.
+
+Therefore, the only possible conclusion is that A is a knight and B is a knight.
+
+
+Attempt 2:
+
+To determine the roles of A and B, let's analyze A's statement.
+
+If A is a knight, then A's statement is true. Since A is a knight, A must be telling the truth. This means that A and B are either both knights or both knaves.
+
+If A is a knave, then A's statement is false. Since A is a knave, A must be lying. This means that A and B are not both knights or both knaves. In this case, A and B must be of different types, which means one is a knight and the other is a knave.
+
+Now, let's consider the possibilities:
+
+1. A is a knight: A and B are either both knights or both knaves. This is consistent with A's statement.
+2. A is a knave: A and B are not both knights or both knaves. This is inconsistent with A's statement.
+
+Therefore, A must be a knight. Since A and B are either both knights or both knaves, and A is a knight, B must also be a knight.
+
+So, A is a knight, and B is also a knight.
+
+
+Attempt 3:
+
+Let's analyze the statement made by Abercrombie. If Abercrombie is a knight, then he is telling the truth. In that case, the statement "We are of the same type葉hat is, we are either both knights or both knaves" would be true. 
+
+However, if Abercrombie is a knave, then he is lying. In that case, the statement "We are of the same type葉hat is, we are either both knights or both knaves" would be false.
+
+We know that the inhabitants know of the roles of all inhabitants. If Abercrombie is a knight, then he knows that he is a knight and that B is either a knight or a knave. If Abercrombie is a knave, then he knows that he is a knave and that B is either a knight or a knave.
+
+Now, let's analyze the possibilities:
+
+- If Abercrombie is a knight, then B is also a knight.
+- If Abercrombie is a knave, then B is a knave.
+
+In both cases, the statement made by Abercrombie is true.
+
+However, we know that the inhabitants know of the roles of all inhabitants. If Abercrombie is a knight, then he knows that B is also a knight. But then, B would know that Abercrombie is a knight and that he is telling the truth. Therefore, B would know that they are both knights. But then, B would know that they are of the same type, which means they are both knights. This would be a contradiction.
+
+Therefore, Abercrombie must be a knave. If Abercrombie is a knave, then B is a knave.
+
+So, Abercrombie is a knave, and B is also a knave.
+
+
+Attempt 4:
+
+Let's analyze the statement made by Abercrombie:
+
+"We are of the same type葉hat is, we are either both knights or both knaves."
+
+If Abercrombie is a knight, then he is telling the truth. In this case, he would know that he and the other person (B) are either both knights or both knaves. However, if Abercrombie is a knight, then B must be a knight as well, because they are of the same type.
+
+On the other hand, if Abercrombie is a knave, then he is lying. In this case, he would claim that he and B are of the same type, but actually, they are not. Since Abercrombie is a knave, he is not of the same type as B. If B is a knight, then Abercrombie is a knave, and if B is a knave, then Abercrombie is a knight.
+
+So, in either case, Abercrombie is a knight, and B is also a knight.
+
+Answer: A is a knight, and B is a knight.
+
+
+Attempt 5:
+
+Let's analyze A's statement. Since A is trying to convince us that they are either both knights or both knaves, we can conclude the following:
+
+- If A is a knight, then A is telling the truth, and A is indeed either both knights or both knaves.
+- If A is a knave, then A is lying, and A is actually not both knights or both knaves.
+
+Now, let's look at the possibilities for B:
+
+- If B is a knight, then B is telling the truth, and B would agree with A's statement.
+- If B is a knave, then B is lying, and B would disagree with A's statement.
+
+Since A's statement is true (because A is a knight), B must also be a knight. If B were a knave, B would lie and say that A and B are not both knights or both knaves, which would contradict A's statement.
+
+Therefore, A is a knight, and B is also a knight.
+
+

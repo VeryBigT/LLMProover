@@ -1,0 +1,77 @@
+Attempt 1:
+
+Let's analyze the statements:
+
+Peggy says: "Of Zippy and I, exactly one is a knight."
+If Peggy is a knight, she is telling the truth. This means that either Zippy is a knight, or Peggy is a knight, but not both. This would mean that Peggy is also a knight, which contradicts the statement. Therefore, Peggy cannot be a knight.
+
+If Peggy is a knave, she is lying. This means that either Zippy is a knave, or Peggy is a knave, but not both. This would mean that Peggy is also a knave, which contradicts the statement. Therefore, Peggy must be a knave.
+
+Now, let's look at Zippy's statement: "Only a knave would say that Peggy is a knave."
+
+If Zippy is a knight, he is telling the truth. This means that Peggy is indeed a knave. But we already concluded that Peggy is a knave, so this statement is true.
+
+If Zippy is a knave, he is lying. This means that Peggy is not a knave, which contradicts the statement. Therefore, Zippy must be a knight.
+
+So, Peggy is a knave, and Zippy is a knight.
+
+
+Attempt 2:
+
+Let's analyze the statements:
+
+Peggy says: "Exactly one of Zippy and you is a knight."
+If Peggy is a knight, then she is telling the truth. This means that either Zippy is a knight and you are a knave, or Zippy is a knave and you are a knight.
+
+Zippy says: "Only a knave would say that Peggy is a knave."
+If Zippy is a knight, then he is telling the truth, which means that Peggy is not a knave. Since Peggy is a knight, this means that Zippy is also a knight.
+
+However, if Zippy is a knave, then he is lying, which means that Peggy is a knave. But then, Peggy's statement "Exactly one of Zippy and you is a knight" would be a lie, which means that either both Zippy and you are knaves or both are knights. But since Zippy is a knave, this would mean that you are also a knave, which is a contradiction.
+
+Therefore, Zippy must be a knight, and Peggy must also be a knight.
+
+
+Attempt 3:
+
+Let's analyze the statements:
+
+Peggy says: "Of Zippy and I, exactly one is a knight."
+If Peggy is a knight, then she is telling the truth. This means that either Zippy is a knight and you are a knave, or Zippy is a knave and you are a knight. However, this would mean that Peggy is a knight, which contradicts the statement.
+
+If Peggy is a knave, then she is lying. This means that either Zippy is a knave and you are a knight, or Zippy is a knight and you are a knave. Again, this would mean that Peggy is a knave, which is consistent with the statement.
+
+Now, let's analyze Zippy's statement: "Only a knave would say that Peggy is a knave."
+If Zippy is a knight, then he is telling the truth. This means that Peggy is indeed a knave.
+
+However, if Zippy is a knave, then he is lying. This means that Peggy is not a knave, which is a contradiction.
+
+So, we can conclude that Zippy is a knight and Peggy is a knave.
+
+
+Attempt 4:
+
+Let's analyze the statements:
+
+Peggy says: "Of Zippy and I, exactly one is a knight."
+- If Peggy is a knight, then she is telling the truth. This means that Zippy and you are both knaves, which contradicts Peggy's statement. So, Peggy cannot be a knight.
+- If Peggy is a knave, then she is lying. This means that either both Zippy and you are knights or both are knaves. However, if Zippy is a knight, then he would say that only a knave would say Peggy is a knave, which is true. But if Zippy is a knave, then he would lie and say Peggy is a knight, which contradicts Peggy's statement. So, Zippy must be a knight.
+
+Now that we know Zippy is a knight, let's analyze his statement: "Only a knave would say that Peggy is a knave."
+- If Zippy is a knight, then he is telling the truth. This means that Peggy is indeed a knave.
+
+Therefore, Peggy is a knave, and Zippy is a knight.
+
+
+Attempt 5:
+
+Let's analyze the statements:
+
+Peggy says that exactly one of you is a knight. If Peggy is a knight, she is telling the truth, which means that either you are a knight or Zippy is a knight. However, if Peggy is a knight, then the other person (you or Zippy) must be a knave, which means that Peggy's statement is false. But Peggy is a knight, so her statement must be true, which means that exactly one of you is a knight. This creates a paradox, so Peggy cannot be a knight.
+
+On the other hand, if Peggy is a knave, she is lying, which means that neither you nor Zippy is a knight. However, if Peggy is a knave, then her statement "exactly one of you is a knight" is false, which means that both you and Zippy are knaves. But then Zippy's statement "only a knave would say that Peggy is a knave" would be true, which is a contradiction.
+
+The only possibility is that Peggy is a knave, and Zippy is a knight. As a knight, Zippy is telling the truth, which means that Peggy is indeed a knave.
+
+So, Peggy is a knave, and Zippy is a knight.
+
+

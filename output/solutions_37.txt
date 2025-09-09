@@ -1,0 +1,93 @@
+Attempt 1:
+
+Let's analyze the situation:
+
+1. Andrew said: "Both of us are knights." If Andrew is a knight, then he would be telling the truth, which means both Andrew and Bernard are knights. However, this is impossible because Bernard would then know that Andrew is a knight and that both of them are knights, which means Bernard would know his own role and would not be a knight. Therefore, Andrew is a knave.
+
+2. Andrew is a knave, so he is lying when he says "Both of us are knights." This means that Andrew and Bernard are not both knights.
+
+3. Since Andrew is a knave, his statement "Both of us are knights" is false, which means that at least one of them is a knave.
+
+4. Bernard knows that Andrew is a knave, so he knows that Andrew's statement is false. If Bernard were a knight, he would know that his own statement is true, which means that Bernard is a knight.
+
+Therefore, Andrew is a knave and Bernard is a knight.
+
+
+Attempt 2:
+
+Let's analyze the situation:
+
+1. Andrew said: "Both of us are knights." If Andrew is a knight, then both Andrew and Bernard must be knights. If Andrew is a knave, then Andrew is lying, and at least one of them is a knave.
+
+2. Abercrombie asked Bernard: "Is that really true?" If Bernard is a knight, then he will tell the truth, and Andrew is indeed a knight. If Bernard is a knave, then he will lie, and Andrew is not a knight.
+
+There are two possible scenarios:
+
+Scenario 1: Andrew is a knight, and Bernard is also a knight.
+
+In this case, Andrew tells the truth that both of them are knights, and Bernard also tells the truth that Andrew is a knight.
+
+Scenario 2: Andrew is a knave, and Bernard is a knight.
+
+In this case, Andrew lies that both of them are knights, and Bernard tells the truth that Andrew is a knave.
+
+Since we know the type of each, we can conclude:
+
+- Andrew is a knave.
+- Bernard is a knight.
+
+
+Attempt 3:
+
+Let's break down the situation:
+
+1. Andrew said: "Both of us are knights." 
+   If Andrew is a knight, then both Andrew and Bernard must be knights, and Andrew's statement is true.
+   If Andrew is a knave, then Andrew's statement is false, and at least one of them must be a knave.
+
+2. Bernard's response to Abercrombie's question: "Is that really true?"
+   If Bernard is a knight, then Bernard's response would be true, and Andrew's statement is indeed true.
+   If Bernard is a knave, then Bernard's response would be false, and Andrew's statement is false.
+
+Now, let's analyze the possibilities:
+
+- If Andrew is a knight, then Bernard must also be a knight, and their response to Abercrombie's question would both be true, which is a contradiction.
+- If Andrew is a knave, then Bernard must also be a knave, and their response to Abercrombie's question would both be false, which is consistent.
+
+Therefore, Andrew is a knave, and Bernard is a knight.
+
+
+Attempt 4:
+
+Let's analyze the situation:
+
+1. Andrew said: "Both of us are knights." If Andrew is a knight, then both he and Bernard are indeed knights. However, this would mean that Bernard is also a knight and cannot lie, which means Bernard would say "yes" to Andrew's statement. But since Abercrombie knows the truth, Bernard's response would confirm Andrew's statement, which would mean both are knights. This creates a contradiction.
+
+2. If Andrew is a knave, then Andrew is lying about both of them being knights. This means that Andrew is actually a knave and Bernard is a knight. As a knight, Bernard would tell the truth and say "no" to Andrew's statement.
+
+So, Andrew is a knave, and Bernard is a knight.
+
+
+Attempt 5:
+
+Let's analyze the situation:
+
+Andrew said: "Both of us are knights." 
+If Andrew is a knight, then he is telling the truth, and both Andrew and Bernard are knights.
+If Andrew is a knave, then he is lying, and at least one of them is not a knight.
+
+Now, let's consider Bernard's response to Abercrombie's question: "Is that really true?"
+
+If Bernard is a knight, then he is telling the truth, and Andrew's statement is indeed true. In this case, both Andrew and Bernard are knights.
+
+If Bernard is a knave, then he is lying, and Andrew's statement is false. In this case, at least one of them is not a knight.
+
+However, if Bernard is a knave, then his statement "That's really true" must be false, because a knave always lies. This means that Andrew's statement "Both of us are knights" is actually true, which contradicts the assumption that Bernard is a knave.
+
+Therefore, Bernard must be a knight, and Andrew must also be a knight, because if Andrew were a knave, then Bernard would be lying, and Andrew's statement would be false.
+
+So, the types are:
+- Andrew: Knight
+- Bernard: Knight
+
+

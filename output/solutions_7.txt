@@ -1,0 +1,139 @@
+Attempt 1:
+
+Let's analyze the statements:
+
+1. Sue says, "I could say that Mel is a knave." 
+   - If Sue is a knight, she would be telling the truth. In that case, she would indeed be a knight, and she would be telling the truth about Mel being a knave.
+   - If Sue is a knave, she would be lying. In that case, she would not be a knight, and she would be lying about Mel being a knave. So, Mel would actually be a knight.
+
+2. Bozo claims, "Only a knave would say that Mel is a knave."
+   - If Bozo is a knight, he would be telling the truth. In that case, Mel would indeed be a knave, and only a knave would say that Mel is a knave.
+   - If Bozo is a knave, he would be lying. In that case, Mel would actually be a knight, and a knight would not say that Mel is a knave.
+
+3. Mel says, "Sue and I are not the same."
+   - If Mel is a knight, he would be telling the truth. In that case, Sue and Mel would indeed be different, as they have different statements about Mel's identity.
+   - If Mel is a knave, he would be lying. In that case, Sue and Mel would actually be the same, as Mel would be lying about their differences.
+
+Now, let's analyze the possibilities:
+
+- If Mel is a knight, then Bozo must be a knave, as he claims only a knave would say that Mel is a knave. This is consistent with Mel's statement that Sue and he are not the same.
+- If Mel is a knave, then Bozo must be a knight, as he claims only a knave would say that Mel is a knave. This is consistent with Mel's statement that Sue and he are not the same.
+
+However, if Mel is a knave, then Sue would be a knight, and she would be telling the truth about Mel being a knave. This would contradict Mel's statement that Sue and he are not the same.
+
+Therefore, the only possibility is that Mel is a knight. This means that Sue is also a knight, and Bozo is a knave.
+
+
+Attempt 2:
+
+Let's analyze the statements:
+
+1. Sue says, "I could say that Mel is a knave." 
+   If Sue is a knight, then she's telling the truth, and she would say that Mel is a knave. 
+   If Sue is a knave, then she's lying, and she would say that Mel is a knight (since knaves always lie). 
+
+   So, if Sue is a knight, then Mel is a knave, and if Sue is a knave, then Mel is a knight.
+
+2. Bozo claims, "Only a knave would say that Mel is a knave." 
+   If Bozo is a knight, then he's telling the truth, and the statement is true. 
+   If Bozo is a knave, then he's lying, and the statement is false.
+
+   Since Mel says that Sue and he are not the same, and Mel is not a knight (from the first statement), Mel must be a knave. 
+
+   If Mel is a knave, then Bozo's statement is true, and Bozo is a knight.
+
+   Now we have:
+   - Sue: unknown
+   - Bozo: knight
+   - Mel: knave
+
+3. Mel says, "Sue and I are not the same." 
+   Since Mel is a knave, he's lying, and Mel and Sue are actually the same.
+
+   So, Sue is also a knave.
+
+Now we have:
+- Sue: knave
+- Bozo: knight
+- Mel: knave
+
+
+Attempt 3:
+
+Let's analyze the statements:
+
+1. Sue says, "I could say that Mel is a knave." 
+   - If Sue is a knight, she would be telling the truth, which means she could indeed say that Mel is a knave.
+   - If Sue is a knave, she would be lying, which means she couldn't say that Mel is a knave.
+
+2. Bozo claims, "Only a knave would say that Mel is a knave."
+   - If Bozo is a knight, he would be telling the truth, which means only a knave would say that Mel is a knave.
+   - If Bozo is a knave, he would be lying, which means someone other than a knave (i.e., a knight) would say that Mel is a knave.
+
+3. Mel says, "Sue and I are not the same."
+   - If Mel is a knight, he would be telling the truth, which means Sue and Mel are not the same.
+   - If Mel is a knave, he would be lying, which means Sue and Mel are the same.
+
+Now, let's combine the information:
+
+- If Sue is a knight, then Mel is a knave (from Sue's statement).
+- If Sue is a knave, then Mel is a knight (from Bozo's statement).
+- Since Mel says Sue and Mel are not the same, if Mel is a knight, then Sue must be a knave.
+
+So, the possible combinations are:
+- Sue is a knight, and Mel is a knave.
+- Sue is a knave, and Mel is a knight.
+
+However, if Mel is a knight, then Bozo must also be a knight (from Bozo's statement), but this contradicts Mel's statement that Sue and Mel are not the same. 
+
+Therefore, the only possible solution is:
+- Sue is a knight, and Mel is a knave.
+
+So, Sue is a knight, and Mel is a knave.
+
+
+Attempt 4:
+
+Let's analyze the statements:
+
+1. Sue says, "I could say that Mel is a knave." If Sue is a knight, she is telling the truth, which means she can indeed say that Mel is a knave. However, if Sue is a knave, she is lying, which means she cannot say that Mel is a knave. Since Sue is saying that she can say that Mel is a knave, she must be a knight.
+
+2. Bozo claims, "Only a knave would say that Mel is a knave." If Bozo is a knight, he is telling the truth, which means that only a knave would say that Mel is a knave. However, if Bozo is a knave, he is lying, which means that someone could say that Mel is a knave. Since Bozo is saying that only a knave would say that Mel is a knave, he must be a knight.
+
+3. Mel says, "Sue and I are not the same." If Mel is a knight, he is telling the truth, which means Sue and Mel are not the same. However, if Mel is a knave, he is lying, which means Sue and Mel are the same. Since Mel is saying that Sue and he are not the same, he must be a knight.
+
+So, the inhabitants are:
+- Sue: Knight
+- Bozo: Knight
+- Mel: Knight
+
+
+Attempt 5:
+
+To solve this puzzle, let's analyze the statements:
+
+1. Sue says, "I could say that Mel is a knave." 
+   - If Sue is a knight, she is telling the truth. This means she is indeed a knight, and her statement is true, which implies Mel is a knave.
+   - If Sue is a knave, she is lying. This means she is a knave, and her statement is false, which implies Mel is a knight.
+
+2. Bozo claims, "Only a knave would say that Mel is a knave."
+   - If Bozo is a knight, his statement is true. This means that if Sue is a knight, Mel is indeed a knave. But if Sue is a knave, Mel is a knight. Therefore, Bozo's statement is true only if Mel is a knave.
+   - If Bozo is a knave, his statement is false. This means that if Sue is a knight, Mel is not a knave (which contradicts the initial assumption), and if Sue is a knave, Mel is a knave.
+
+3. Mel says, "Sue and I are not the same."
+   - If Mel is a knight, his statement is true. This means Sue and Mel are indeed different, which could be either true (if Mel is a knight and Sue is a knave) or false (if Mel is a knight and Sue is a knight).
+   - If Mel is a knave, his statement is false. This means Sue and Mel are actually the same, which is impossible since they have different roles.
+
+Now, let's combine the information:
+
+- If Mel is a knight (and thus, different from Sue), Bozo's statement is true, and Sue is a knight (because her statement is true). This creates a contradiction, as Mel cannot be a knight and different from Sue.
+- If Mel is a knave, his statement is false, and Sue and Mel are the same. However, this would mean Sue is a knave, and her statement about Mel being a knave is false. This is consistent with Bozo's statement being true (since a knave would say Mel is a knave).
+
+Therefore, Mel is a knave. Since Mel is a knave, Sue and Mel are the same, and Sue is also a knave. Bozo's statement is true, which means he is a knight.
+
+So, the inhabitants are: 
+- Sue: knave
+- Bozo: knight
+- Mel: knave
+
+

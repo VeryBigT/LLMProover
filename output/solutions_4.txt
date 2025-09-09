@@ -1,0 +1,101 @@
+Attempt 1:
+
+Let's analyze the statements:
+
+1. Sally claims, "I and Zippy are not the same." If Sally is a knight, she's telling the truth, so Zippy and Sally must be different. If Sally is a knave, she's lying, so Zippy and Sally must be the same.
+
+2. Zippy says, "Of I and Sally, exactly one is a knight." If Zippy is a knight, he's telling the truth, which means either Sally is a knight and Zippy is a knave, or Sally is a knave and Zippy is a knight. If Zippy is a knave, he's lying, which means both Sally and Zippy are knights (since a knave would say that both are knights).
+
+Now, let's combine the information:
+
+- If Sally is a knight, then Zippy must be a knave (from Sally's statement). But Zippy says that exactly one of them is a knight, which means Zippy is indeed a knight (contradicting our initial assumption). This is a contradiction, so Sally cannot be a knight.
+- If Sally is a knave, then Zippy must be a knight (from Zippy's statement). But Sally says that Zippy and she are not the same, which means Zippy is indeed a knight (consistent with Zippy's statement). This is consistent with our assumption.
+
+Therefore, Sally is a knave, and Zippy is a knight.
+
+
+Attempt 2:
+
+Let's analyze the statements:
+
+1. Sally claims, "I and Zippy are not the same." If Sally is a knight, she would tell the truth, which means Zippy and Sally are not the same. If Sally is a knave, she would lie, which means Zippy and Sally are the same.
+
+2. Zippy says, "Of I and Sally, exactly one is a knight." If Zippy is a knight, he would tell the truth, which means either Sally is a knight and Zippy is a knave, or Sally is a knave and Zippy is a knight. If Zippy is a knave, he would lie, which means either Sally is a knight and Zippy is a knight, or Sally is a knave and Zippy is a knave.
+
+From the statements, we can conclude that:
+
+- If Sally is a knight, then Zippy must be a knave (because Zippy says exactly one of them is a knight).
+- If Sally is a knave, then Zippy must be a knight (because Zippy says exactly one of them is a knight).
+
+However, if Sally is a knave, then Zippy must be a knight, which means Sally's statement "I and Zippy are not the same" would be true, which is a contradiction. Therefore, Sally cannot be a knave.
+
+So, Sally must be a knight, and Zippy must be a knave.
+
+The conclusion is: Sally is a knight, and Zippy is a knave.
+
+
+Attempt 3:
+
+Let's analyze the statements:
+
+1. Sally says, "I and Zippy are not the same."
+   - If Sally is a knight, then she is telling the truth. This means Sally and Zippy are indeed not the same (i.e., one is a knight and the other is a knave).
+   - If Sally is a knave, then she is lying. This means Sally and Zippy are actually the same (i.e., both are knaves).
+
+2. Zippy says, "Of I and Sally, exactly one is a knight."
+   - If Zippy is a knight, then he is telling the truth. This means either Sally is a knight and Zippy is a knave, or Sally is a knave and Zippy is a knight.
+   - If Zippy is a knave, then he is lying. This means neither Sally nor Zippy is a knight (i.e., both are knaves).
+
+Now, let's combine the information:
+
+- If Sally is a knight, then Zippy must be a knave (as per Sally's statement). But Zippy says exactly one of them is a knight, which means Zippy is actually a knight. This is a contradiction, so Sally cannot be a knight.
+- If Sally is a knave, then Zippy must be a knight (as per Zippy's statement). But Zippy says exactly one of them is a knight, which means Sally is actually a knight. This is also a contradiction, so Sally cannot be a knave.
+
+The only possibility left is that Sally is a knave and Zippy is a knight.
+
+
+Attempt 4:
+
+Let's analyze the statements:
+
+1. Sally claims, “I and Zippy are not the same.”
+   - If Sally is a knight, then she is telling the truth, which means she and Zippy are not the same.
+   - If Sally is a knave, then she is lying, which means she and Zippy are the same.
+
+2. Zippy says, “Of I and Sally, exactly one is a knight.”
+   - If Zippy is a knight, then he is telling the truth, which means exactly one of them is a knight. This means Sally is a knight, and Zippy is a knave.
+   - If Zippy is a knave, then he is lying, which means neither Sally nor Zippy is a knight. This contradicts Zippy's statement, so Zippy cannot be a knave.
+
+From Zippy's statement, we can conclude that Zippy is a knight. Now, let's analyze Sally's statement.
+
+Since Zippy is a knight, Sally's statement, “I and Zippy are not the same,” is true. This means Sally and Zippy are not the same.
+
+Therefore, Sally is a knight, and Zippy is also a knight.
+
+
+Attempt 5:
+
+Let's analyze the statements:
+
+1. Sally claims, "I and Zippy are not the same."
+   If Sally is a knight, then she is telling the truth, which means Sally and Zippy are indeed not the same. 
+   If Sally is a knave, then she is lying, which means Sally and Zippy are actually the same (i.e., both are knaves).
+
+2. Zippy says, "Of I and Sally, exactly one is a knight."
+   If Zippy is a knight, then he is telling the truth, which means exactly one of Sally and Zippy is a knight. 
+   If Zippy is a knave, then he is lying, which means both Sally and Zippy are knights (since a knave would claim the opposite).
+
+Now, let's combine the information:
+
+- If Sally is a knight, then Sally and Zippy are not the same (from Sally's statement).
+- If Sally is a knight, then Zippy is a knave (from Zippy's statement, since exactly one of them is a knight).
+- If Sally is a knave, then Sally and Zippy are the same (from Sally's statement).
+- If Sally is a knave, then Zippy is a knight (from Zippy's statement, since exactly one of them is a knight).
+
+Now we have a paradox. If Sally is a knight, then Zippy is a knave, which means Sally and Zippy are not the same. But if Sally is a knave, then Sally and Zippy are the same, which contradicts Zippy's statement.
+
+Therefore, Sally cannot be a knight. Since Sally is a knave, then Sally and Zippy are the same. This means Zippy is also a knight.
+
+So, Sally is a knave and Zippy is a knight.
+
+

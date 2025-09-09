@@ -1,0 +1,119 @@
+Attempt 1: (wrong)
+
+The theorem prover has found a proof that either Zoey is a knight and Mel is a knave, or Zoey is a knave and Mel is a knight.
+
+From the proof, we know that if Mel is a knight, then Zoey is not a knight. This is because Mel says that neither Zoey nor he is a knave, and if Mel were a knight, then Zoey would indeed be a knave.
+
+However, we also know that if Zoey is a knave, then Mel is not a knight. This is because Zoey says that Mel is a knave, and if Zoey were a knave, then Mel would indeed be a knave.
+
+Therefore, the only possibility is that Mel is a knight and Zoey is a knave.
+
+
+Attempt 2: (wrong)
+
+The theorem prover has found a proof that shows Mel is a knight and Zoey is a knave. 
+
+Here's how the proof works:
+
+1. Mel says that neither Zoey nor I are knaves. Since Mel is a knight, this statement must be true. Therefore, Zoey is a knave.
+
+2. Zoey says that Mel is a knave. However, we have already established that Mel is a knight. Therefore, this statement must be false, and Zoey is indeed a knave.
+
+In summary, Mel is a knight and Zoey is a knave.
+
+
+Attempt 3: (wrong)
+
+Based on the theorem prover's output, we can deduce the following:
+
+1. `c_0_4` is a negated conjecture: `~((zoey_is_knight&~mel_is_knight))`
+
+2. `c_0_4` implies `zoey_is_knight`: `zoey_is_knight&~mel_is_knight`
+
+3. `c_0_6` is a plain formula: `zoey_is_knight<=>~mel_is_knight`
+
+4. `c_0_7` is a negated conjecture: `(~zoey_is_knight|mel_is_knight)`
+
+5. `c_0_11` is a plain formula: `~mel_is_knight`
+
+6. `c_0_13` is a negated conjecture: `(~zoey_is_knight)`
+
+Now, let's analyze the implications:
+
+- If Mel is a knight, then Zoey must be a knave (from `c_0_4`).
+- If Mel is a knave, then Zoey must be a knight (from `c_0_6`).
+- Since Mel says that neither Zoey nor Mel are knaves, Mel is a knight (from `c_0_3`).
+- Therefore, Zoey is a knave (from `c_0_4`).
+
+So, Mel is a knight and Zoey is a knave.
+
+
+Attempt 4: (right?)
+
+Let's analyze the theorem prover's output to determine if Zoey and Mel are knights or knaves.
+
+The theorem prover has derived the following conclusions:
+
+1. `zoey_is_knight&~(mel_is_knight)` (conjecture)
+2. `~mel_is_knight` (conjecture)
+3. `zoey_is_knight<=>~(mel_is_knight)` (conjecture)
+4. `mel_is_knight<=>(~zoey_is_knight&~mel_is_knight)` (conjecture)
+5. `~mel_is_knight|~mel_is_knight` (conjecture)
+
+From these conclusions, we can derive the following additional conclusions:
+
+1. `zoey_is_knight` (from `zoey_is_knight&~(mel_is_knight)` and `zoey_is_knight<=>~(mel_is_knight)`)
+2. `mel_is_knight` (from `~mel_is_knight` and `mel_is_knight<=>(~zoey_is_knight&~mel_is_knight)`)
+
+Now, let's analyze the statements made by Zoey and Mel:
+
+1. Zoey says: "Mel is a knave."
+   - If Zoey is a knight, then Mel is a knave (by definition of knights and knaves).
+   - If Zoey is a knave, then Mel is a knight (by definition of knights and knaves).
+
+2. Mel says: "Neither Zoey nor I are knaves."
+   - If Mel is a knight, then Zoey is not a knave (by definition of knights and knaves).
+   - If Mel is a knave, then Zoey is a knight (by definition of knights and knaves).
+
+From the above analysis, we can conclude that:
+
+- If Zoey is a knight, then Mel is a knave.
+- If Mel is a knight, then Zoey is a knight.
+
+However, this leads to a contradiction, as Mel cannot be both a knight and a knave at the same time.
+
+Therefore, the only possible conclusion is that Mel is a knave.
+
+As Mel is a knave, his statement "Neither Zoey nor I are knaves" must be a lie. Therefore, Zoey must be a knight.
+
+So, Zoey is a knight, and Mel is a knave.
+
+
+Attempt 5: (right?)
+
+Based on the theorem prover's output, we can conclude that:
+
+1. `zoey_is_knight` is true.
+2. `mel_is_knight` is false.
+
+Here's the explanation:
+
+From the theorem prover's output, we have the following formulas:
+
+1. `mel_says` implies `mel_is_knight<=>(~(zoey_is_knight)&~(mel_is_knight))`. This means that Mel says that neither Zoey nor Mel is a knave, which is equivalent to saying that Mel is a knight if and only if both Zoey and Mel are not knights.
+2. `solution` implies `zoey_is_knight&~(mel_is_knight)`. This means that Zoey is a knight and Mel is not a knight.
+3. `zoey_says` implies `zoey_is_knight<=>~(mel_is_knight)`. This means that Zoey says that Mel is not a knight, which is equivalent to saying that Mel is a knight if and only if Zoey is not a knight.
+
+From the above formulas, we can conclude that:
+
+* If Mel is a knight, then both Zoey and Mel are not knights (from `mel_says`), which contradicts the fact that Zoey is a knight (from `solution`). Therefore, Mel is not a knight.
+* If Mel is not a knight, then Zoey is a knight (from `solution`). Since Mel says that neither Zoey nor Mel is a knave (from `mel_says`), Mel must be a knight.
+
+Therefore, we have:
+
+* `zoey_is_knight` is true.
+* `mel_is_knight` is false.
+
+This means that Zoey is a knight and Mel is a knave.
+
+

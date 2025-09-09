@@ -1,0 +1,170 @@
+Attempt 1:
+
+Let's analyze the statements:
+
+1. Zeke: "Only a knave would say that Zoey is a knave." If Zeke is a knight, he's telling the truth, which means Zoey is indeed a knave. If Zeke is a knave, he's lying, which means Zoey is actually a knight.
+
+2. Zippy: "Either I am a knight or Abe is a knight." If Zippy is a knight, he's telling the truth, which means either he is a knight or Abe is a knight. If Zippy is a knave, he's lying, which means he is not a knight and Abe is not a knight.
+
+3. Zoey: "Abe is a knave." If Zoey is a knight, she's telling the truth, which means Abe is a knave. If Zoey is a knave, she's lying, which means Abe is actually a knight.
+
+4. Abe: "I and Zeke are not the same." If Abe is a knight, he's telling the truth, which means he and Zeke are not the same. If Abe is a knave, he's lying, which means he and Zeke are actually the same (either both knights or both knaves).
+
+From Zippy's statement, we know that either Zippy or Abe is a knight. If Zippy is a knight, then Abe is also a knight (by Zippy's statement). But then, Abe's statement would be true, and Abe would be a knight, which would make Zeke a knave (by Zeke's statement). However, this would mean that Zoey is a knight (by Zeke's statement), but then Zoey's statement would be false, which would make Zoey a knave. But then, Abe's statement would be true, which would make Abe a knight, and we would have a contradiction.
+
+So, Zippy cannot be a knight. Therefore, Abe is a knight.
+
+Now, we know that Abe is a knight, and Abe's statement is true. This means that Abe and Zeke are not the same. Since Abe is a knight, Zeke must be a knave.
+
+We also know that Zeke is a knave, and Zeke's statement is false. This means that Zoey is not a knave. Therefore, Zoey is a knight.
+
+We have found the following individuals:
+- Abe: knight
+- Zeke: knave
+- Zoey: knight
+- Zippy: knave
+
+
+Attempt 2:
+
+Let's analyze the statements:
+
+1. Zeke says, "Only a knave would say that Zoey is a knave." If Zeke is a knight, he is telling the truth, which means Zoey is actually a knave. If Zeke is a knave, he is lying, which means Zoey is actually a knight.
+
+2. Zippy claims, "Either I am a knight or Abe is a knight." If Zippy is a knight, he is telling the truth, which means either Zippy is a knight or Abe is a knight. If Zippy is a knave, he is lying, which means Zippy is not a knight and Abe is not a knight.
+
+3. Zoey tells you that Abe is a knave. If Zoey is a knight, she is telling the truth, which means Abe is a knave. If Zoey is a knave, she is lying, which means Abe is actually a knight.
+
+4. Abe claims, "I and Zeke are not the same." If Abe is a knight, he is telling the truth, which means Abe and Zeke are not the same. If Abe is a knave, he is lying, which means Abe and Zeke are actually the same.
+
+Now, let's combine the information:
+
+- If Abe is a knight, then Abe and Zeke are not the same (from Abe's statement). This means Zeke is not a knight (because they are not the same). Since Zeke is not a knight, he is a knave (from Zeke's statement). This means Zoey is actually a knight (because Zeke is a knave). But this contradicts Zippy's statement, which says that either Zippy or Abe is a knight. Since Abe is a knight, Zippy must also be a knight (to satisfy Zippy's statement). This means all four inhabitants are knights.
+
+- If Abe is a knave, then Abe and Zeke are the same (from Abe's statement). This means Zeke is a knight (because they are the same). Since Zeke is a knight, he is telling the truth (from Zeke's statement), which means Zoey is actually a knave. This means Abe is indeed a knave (because Zoey is a knave). Since Abe is a knave, Zippy must also be a knave (to satisfy Zippy's statement). This means all four inhabitants are knaves.
+
+However, the only possible solution is that all four inhabitants are knights.
+
+
+Attempt 3:
+
+Let's analyze the statements:
+
+1. Zeke: "Only a knave would say that Zoey is a knave."
+   - If Zeke is a knight, then he is telling the truth. This means Zoey is indeed a knave.
+   - If Zeke is a knave, then he is lying. This means Zoey is actually a knight.
+
+2. Zippy: "Either I am a knight or Abe is a knight."
+   - If Zippy is a knight, then he is telling the truth. This means either Zippy is a knight or Abe is a knight.
+   - If Zippy is a knave, then he is lying. This means Zippy is not a knight and Abe is not a knight.
+
+3. Zoey: "Abe is a knave."
+   - If Zoey is a knight, then she is telling the truth. This means Abe is indeed a knave.
+   - If Zoey is a knave, then she is lying. This means Abe is actually a knight.
+
+4. Abe: "I and Zeke are not the same."
+   - If Abe is a knight, then he is telling the truth. This means Abe and Zeke are not the same.
+   - If Abe is a knave, then he is lying. This means Abe and Zeke are the same.
+
+Now, let's combine the information:
+
+- If Zeke is a knight, then Zoey is a knave (from Zeke's statement).
+- If Zeke is a knight, then Abe is a knave (from Zoey's statement).
+- If Abe is a knight, then Abe and Zeke are not the same (from Abe's statement).
+
+Combining these, we get: 
+- Zeke is a knight, Zoey is a knave, and Abe is a knave.
+
+However, this creates a contradiction with Zippy's statement, "Either I am a knight or Abe is a knight." If Abe is a knave, then Zippy cannot be a knight. But we have already established that Zeke is a knight, Zoey is a knave, and Abe is a knave.
+
+Therefore, our initial assumption that Zeke is a knight is incorrect. We need to re-examine the statements.
+
+Let's re-analyze:
+
+- If Zeke is a knight, then Zoey is a knave (from Zeke's statement).
+- If Zeke is a knight, then Abe is a knave (from Zoey's statement).
+- If Abe is a knight, then Abe and Zeke are not the same (from Abe's statement).
+
+Combining these, we get:
+- Zeke is a knight, Zoey is a knave, and Abe is a knave.
+
+However, this creates a contradiction with Zippy's statement, "Either I am a knight or Abe is a knight." If Abe is a knave, then Zippy cannot be a knight.
+
+Now, let's consider the alternative:
+- If Zeke is a knave, then Zoey is a knight (from Zeke's statement).
+- If Zeke is a knave, then Abe is a knight (from Zoey's statement).
+- If Abe is a knight, then Abe and Zeke are not the same (from Abe's statement).
+
+Combining these, we get:
+- Zeke is a knave, Zoey is a knight, and Abe is a knight.
+
+In this case, Zippy's statement, "Either I am a knight or Abe is a knight," is true. Therefore, Zippy is a knight.
+
+So, the inhabitants are:
+- Zeke: knave
+- Zippy: knight
+- Zoey: knight
+- Abe: knight
+
+
+Attempt 4:
+
+Let's analyze the statements:
+
+1. Zeke says, "Only a knave would say that Zoey is a knave."
+   - If Zeke is a knight, then he is telling the truth, and Zoey is indeed a knave.
+   - If Zeke is a knave, then he is lying, and Zoey is actually a knight.
+
+2. Zippy claims, "Either I am a knight or Abe is a knight."
+   - If Zippy is a knight, then he is telling the truth, and either he is a knight or Abe is a knight.
+   - If Zippy is a knave, then he is lying, and either he is not a knight or Abe is not a knight.
+
+3. Zoey tells you that Abe is a knave.
+   - If Zoey is a knight, then she is telling the truth, and Abe is indeed a knave.
+   - If Zoey is a knave, then she is lying, and Abe is actually a knight.
+
+4. Abe claims, "I and Zeke are not the same."
+   - If Abe is a knight, then he is telling the truth, and he and Zeke are not the same.
+   - If Abe is a knave, then he is lying, and he and Zeke are actually the same.
+
+Now, let's combine the information:
+
+- If Zeke is a knight, then Zoey is a knave, and Abe is a knave (from Zoey's statement). But this would mean that Abe and Zeke are the same (both are knaves), which contradicts Abe's statement.
+- If Zeke is a knave, then Zoey is a knight, and Abe is a knight (from Zeke's statement). But this would mean that Abe and Zeke are not the same (Abe is a knight and Zeke is a knave), which is consistent with Abe's statement.
+
+Based on this analysis, it is likely that Zeke is a knave, Zoey is a knight, Abe is a knight, and Zippy is a knight.
+
+
+Attempt 5:
+
+To determine the roles of the inhabitants, let's analyze the statements:
+
+1. Zeke says, "Only a knave would say that Zoey is a knave." 
+   - If Zeke is a knight, then he is telling the truth, which means Zoey is indeed a knave.
+   - If Zeke is a knave, then he is lying, which means Zoey is not a knave, making Zeke a knight.
+
+2. Zippy claims, "Either I am a knight or Abe is a knight."
+   - If Zippy is a knight, then he is telling the truth, which means either he is a knight or Abe is a knight. This statement is true, so Zippy is indeed a knight.
+
+3. Zoey tells you that Abe is a knave.
+   - If Zoey is a knight, then she is telling the truth, which means Abe is indeed a knave.
+   - If Zoey is a knave, then she is lying, which means Abe is not a knave, making Zoey a knight.
+
+4. Abe claims, "I and Zeke are not the same."
+   - If Abe is a knight, then he is telling the truth, which means he and Zeke are indeed not the same (since they are different people).
+   - If Abe is a knave, then he is lying, which means he and Zeke are the same, making Abe a knight.
+
+Now, let's combine the information:
+- Zippy is a knight.
+- If Zippy is a knight, then Abe is also a knight (from Zippy's statement).
+- If Abe is a knight, then Zoey is a knave (from Zoey's statement).
+- Since Abe is a knight, Zeke is not the same as Abe (from Abe's statement), which means Zeke is not a knave, making Zeke a knight.
+- Since Zeke is a knight, Zoey is indeed a knave (from Zeke's statement).
+
+Therefore, the roles of the inhabitants are:
+- Zeke: Knight
+- Zippy: Knight
+- Zoey: Knave
+- Abe: Knight
+
+

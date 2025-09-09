@@ -1,0 +1,153 @@
+Attempt 1:
+
+To solve this, we can analyze the statements of each inhabitant:
+
+1. Mel says, "It's not the case that Bart is a knave."
+   - If Mel is a knight, then Bart is indeed a knave (because knights tell the truth).
+   - If Mel is a knave, then Bart is actually a knight (because knaves lie).
+   So, Mel's statement can be true if Bart is a knight, or false if Bart is a knave.
+
+2. Joe says, "Bart and Mel are the same."
+   - If Joe is a knight, then he's telling the truth, so Bart and Mel must be the same (either both knights or both knaves).
+   - If Joe is a knave, then he's lying, so Bart and Mel are not the same (one is a knight and the other is a knave).
+
+3. Zed claims, "Both Mel is a knave and Joe is a knight."
+   - If Zed is a knight, then his statement is true, and Mel is indeed a knave, and Joe is a knight.
+   - If Zed is a knave, then his statement is false, so Mel is not a knave, and Joe is not a knight.
+
+4. Bart says, "Joe is a knave."
+   - If Bart is a knight, then Joe is indeed a knave.
+   - If Bart is a knave, then Joe is actually a knight.
+
+Now, let's analyze the statements together:
+
+- If Mel is a knight, Bart is a knave (from Mel's statement). But then, Joe's statement "Bart and Mel are the same" is false, because a knave and a knight are not the same. This means Joe is a knave, and Zed's statement "Both Mel is a knave and Joe is a knight" is false. This leaves Bart as a knight, which contradicts Mel's statement that Bart is not a knave.
+
+- If Mel is a knave, Bart is a knight (from Mel's statement). But then, Joe's statement "Bart and Mel are the same" is true, because a knight and a knave are the same. This means Joe is a knight, and Zed's statement "Both Mel is a knave and Joe is a knight" is true. This leaves Bart as a knight, which is consistent with Mel's statement.
+
+Therefore, we can conclude that:
+
+- Mel is a knave.
+- Joe is a knight.
+- Zed is a knight (because his statement is true).
+- Bart is a knight (because his statement is true, and he and Joe are the same).
+
+So, the inhabitants are:
+
+- Mel: Knave
+- Joe: Knight
+- Zed: Knight
+- Bart: Knight
+
+
+Attempt 2:
+
+To solve this, let's analyze each statement and the implications of each possibility:
+
+1. Mel says, "It's not the case that Bart is a knave." If Mel is a knight, then Bart must be a knave. If Mel is a knave, then Bart must be a knight.
+
+2. Joe says, "Bart and Mel are the same." If Joe is a knight, then Mel and Bart must be the same, i.e., both knights or both knaves. If Joe is a knave, then Mel and Bart must be different, i.e., one is a knight and the other is a knave.
+
+3. Zed claims, "Both Mel is a knave and Joe is a knight." If Zed is a knight, then Mel is indeed a knave, and Joe is a knight. If Zed is a knave, then Mel is a knight, and Joe is not a knight.
+
+4. Bart says, "Joe is a knave." If Bart is a knight, then Joe must be a knave. If Bart is a knave, then Joe must be a knight.
+
+Now, let's combine the information:
+
+- If Mel is a knight, then Bart must be a knave (from Mel's statement). But if Bart is a knave, then Joe must be a knight (from Bart's statement), which contradicts Zed's statement that Joe is a knight. Therefore, Mel cannot be a knight.
+
+- If Mel is a knave, then Bart must be a knight (from Mel's statement). But if Bart is a knight, then Joe must be a knight (from Bart's statement), which contradicts Zed's statement that Joe is a knight. Therefore, Mel cannot be a knave.
+
+We have reached a contradiction in both cases. This means that the initial assumption that either Mel or Joe is a knight must be false. Therefore, both Mel and Joe must be knaves.
+
+Now, let's re-evaluate the statements:
+
+- Since Mel is a knave, Bart must be a knight (from Mel's statement).
+- Since Joe is a knave, Bart and Mel are not the same (from Joe's statement).
+- Since Mel is a knave, Zed's statement that both Mel and Joe are knaves is true.
+- Since Bart is a knight, his statement that Joe is a knave is true.
+
+Therefore, the inhabitants are:
+
+- Mel: knave
+- Joe: knave
+- Zed: knight
+- Bart: knight
+
+
+Attempt 3:
+
+To solve this, we can analyze the statements and look for contradictions.
+
+1. Mel says, "It's not the case that Bart is a knave." This means that Mel is a knight, because knights always tell the truth.
+
+2. Joe says, "Bart and Mel are the same." This statement can be true or false, but since we already know Mel is a knight, we can assume Joe is also a knight (because knights always tell the truth).
+
+3. Zed claims, "Both Mel is a knave and Joe is a knight." This statement is false, because Mel is a knight and Joe is a knight. So, Zed must be a knave.
+
+4. Bart says, "Joe is a knave." This statement is false, because Joe is a knight. So, Bart must be a knave.
+
+So, the inhabitants are:
+- Mel: Knight
+- Joe: Knight
+- Zed: Knave
+- Bart: Knave
+
+
+Attempt 4:
+
+To determine the roles of the inhabitants, let's analyze the statements:
+
+1. Mel says, "It's not the case that Bart is a knave."
+   If Mel is a knight, then she must be telling the truth. Therefore, Bart is not a knave. If Mel is a knave, then she is lying. Therefore, Bart is a knave.
+   So, Mel is a knight.
+
+2. Joe says, "Bart and Mel are the same."
+   If Joe is a knight, then he is telling the truth. Therefore, Bart and Mel are indeed the same. If Joe is a knave, then he is lying. Therefore, Bart and Mel are not the same.
+   Since Mel is a knight (from statement 1), and Joe says that Bart and Mel are the same, Joe must also be a knight.
+
+3. Zed claims, "Both Mel is a knave and Joe is a knight."
+   If Zed is a knight, then he is telling the truth. Therefore, Mel is a knave and Joe is a knight. However, this contradicts our previous conclusion that Mel is a knight and Joe is also a knight. Therefore, Zed must be a knave.
+
+4. Bart says, "Joe is a knave."
+   If Bart is a knight, then he is telling the truth. Therefore, Joe is a knave. However, we already concluded that Joe is a knight. Therefore, Bart must be a knave.
+
+So, the inhabitants are:
+- Mel: Knight
+- Joe: Knight
+- Zed: Knave
+- Bart: Knave
+
+
+Attempt 5:
+
+Let's analyze the statements:
+
+1. Mel: "It's not the case that Bart is a knave."
+   - If Mel is a knight, then Bart is not a knave (which is true).
+   - If Mel is a knave, then Bart is a knave (which is false, because Mel says it's not the case).
+   So, Mel is a knight.
+
+2. Joe: "Bart and Mel are the same."
+   - If Joe is a knight, then Bart and Mel are indeed the same (either both knights or both knaves).
+   - If Joe is a knave, then Bart and Mel are not the same (one is a knight and the other is a knave).
+   So, Joe is a knight.
+
+3. Zed: "Both Mel is a knave and Joe is a knight."
+   - If Zed is a knight, then both Mel and Joe are indeed the same (both knights or both knaves).
+   - If Zed is a knave, then both Mel and Joe are not the same (one is a knight and the other is a knave).
+   Since Mel is a knight, Zed must be a knave.
+
+4. Bart: "Joe is a knave."
+   - If Bart is a knight, then Joe is a knave (which is false, because Joe is a knight).
+   - If Bart is a knave, then Joe is a knight (which is true).
+   So, Bart is a knave.
+
+In summary:
+
+- Mel is a knight.
+- Joe is a knight.
+- Zed is a knave.
+- Bart is a knave.
+
+

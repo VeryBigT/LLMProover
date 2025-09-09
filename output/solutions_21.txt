@@ -1,0 +1,212 @@
+Attempt 1:
+
+To solve this problem, we need to analyze the statements and deduce the roles of each inhabitant. 
+
+First, let's consider A's statement: "E is a knight, if and only if B is a knave." 
+- If E is a knight, then B must be a knave. 
+- If B is a knave, then E must be a knight. 
+
+This means A is a knight because A's statement is true.
+
+Now, let's consider B's statement: "If D is a knight, then E is a knave."
+- If D is a knight, then E must be a knave (by B's statement). 
+- If D is a knave, then E must be a knight (by B's statement). 
+
+Since A is a knight, A's statement implies that if E is a knight, B must be a knave. 
+However, B's statement also implies that if D is a knight, E must be a knave. 
+
+Considering the two implications together, if E is a knight, D must be a knave, and if E is a knave, D must be a knight. 
+
+Now, let's consider C's statement: "B is a knight, if and only if E is a knave."
+- If E is a knight, then B must be a knave (by C's statement). 
+- If E is a knave, then B must be a knight (by C's statement). 
+
+Since A is a knight, A's statement implies that if E is a knight, B must be a knave. 
+However, C's statement also implies that if E is a knight, B must be a knave, and if E is a knave, B must be a knight. 
+
+Considering the two implications together, E cannot be a knight. 
+So, E must be a knave.
+
+Now, let's consider D's statement: "C is a knave or E is a knave."
+- Since E is a knave, D's statement is true. 
+
+Since D's statement is true, D must be a knight.
+
+Now, let's consider B's statement again: "If D is a knight, then E is a knave."
+- Since D is a knight, E must be a knave (by B's statement). 
+
+However, we already know that E is a knave. 
+
+So, B's statement is true. 
+This means B is a knight.
+
+The roles of the inhabitants are: 
+- A: Knight 
+- B: Knight 
+- C: Knave 
+- D: Knight 
+- E: Knave
+
+
+Attempt 2:
+
+To determine the roles of the inhabitants, we will analyze the statements given by each of them.
+
+1. A: E is a knight, if and only if B is a knave.
+   - If A is a knight, then E is a knight, and B is a knave.
+   - If A is a knave, then E is a knave, and B is a knight.
+
+2. B: If D is a knight, then E is a knave.
+   - If B is a knight, then D is a knight, and E is a knave (contradiction, since E is a knight).
+   - If B is a knave, then D can be either a knight or a knave.
+
+3. C: B is a knight, if and only if E is a knave.
+   - If C is a knight, then B is a knight, and E is a knave.
+   - If C is a knave, then B is a knave, and E is a knight.
+
+4. D: C is a knave or E is a knave.
+   - If D is a knight, then C is a knave.
+   - If D is a knave, then C is a knight.
+
+From statement 4, if D is a knight, then C is a knave. If C is a knave, then E is a knight (from statement 3). So, if D is a knight, E is a knight.
+
+Now, let's analyze the possible roles of B. If B is a knight, then D is a knight (from statement 2), and E is a knight (from the analysis above). But this contradicts statement 1, which says that if A is a knight, then E is a knight, and B is a knave. Therefore, B cannot be a knight.
+
+If B is a knave, then D can be either a knight or a knave. If D is a knight, then C is a knave (from statement 4), and E is a knight (from the analysis above). But this contradicts statement 1, which says that if A is a knight, then E is a knight, and B is a knave. Therefore, D cannot be a knight.
+
+So, D must be a knave. Since D is a knave, C is a knight (from statement 4).
+
+Now, we know that C is a knight, and E is a knight (from the analysis above). From statement 1, if A is a knight, then E is a knight, and B is a knave. Therefore, A must be a knight.
+
+Finally, we know that B is a knave.
+
+In summary:
+- A is a knight.
+- B is a knave.
+- C is a knight.
+- D is a knave.
+- E is a knight.
+
+
+Attempt 3:
+
+To solve this problem, we need to analyze the statements given by each inhabitant and use the information to determine the roles of A, B, C, D, and E.
+
+From A's statement, if E is a knight, then B is a knave. If E is a knave, then B is a knight.
+
+From B's statement, if D is a knight, then E is a knave. This implies that if E is a knave, D must be a knight.
+
+From C's statement, if E is a knave, then B is a knight. This implies that if B is a knight, E must be a knave.
+
+From D's statement, C is a knave or E is a knave. If D is a knight, then E must be a knave. 
+
+Now, let's analyze the possibilities:
+
+1. If E is a knight, then B is a knave (A's statement). 
+   - If D is a knight, then E is a knave (B's statement), which contradicts our assumption that E is a knight. 
+   - If D is a knave, then E is a knight (B's statement), which is consistent with our assumption. 
+   - If D is a knight, then C is a knave or E is a knave (D's statement). Since E is a knight, C must be a knave.
+   - Since C is a knave, B is a knight (C's statement), which contradicts our assumption that B is a knave.
+   - Therefore, our initial assumption that E is a knight is incorrect.
+
+2. If E is a knave, then B is a knight (A's statement). 
+   - If D is a knight, then E is a knave (B's statement), which is consistent with our assumption.
+   - If D is a knave, then E is a knight (B's statement), which contradicts our assumption that E is a knave.
+   - If D is a knight, then C is a knave or E is a knave (D's statement). Since E is a knave, C must be a knave.
+   - Since C is a knave, B is a knight (C's statement), which is consistent with our assumption.
+
+Therefore, the inhabitants are:
+
+- E is a knave
+- B is a knight
+- C is a knave
+- D is a knight
+- A is a knight
+
+
+Attempt 4:
+
+To determine the roles of the inhabitants, let's analyze the statements given:
+
+1. A: E is a knight, if and only if B is a knave.
+   - If A is a knight, then E is a knight and B is a knave.
+   - If A is a knave, then E is a knave and B is a knight.
+
+2. B: If D is a knight, then E is a knave.
+   - If B is a knight, then D is a knight and E is a knave.
+   - If B is a knave, then D is a knave (by D's statement), and E is a knight (by A's statement).
+
+3. C: B is a knight, if and only if E is a knave.
+   - If C is a knight, then B is a knight and E is a knave.
+   - If C is a knave, then B is a knave and E is a knight.
+
+4. D: C is a knave or E is a knave.
+   - If D is a knight, then C is a knave.
+   - If D is a knave, then C is a knight.
+
+Now, let's analyze the statements:
+
+- If A is a knight, then E is a knight and B is a knave. 
+  - Then C is a knave (by C's statement), and D is a knave (by D's statement).
+  - This contradicts B's statement that if D is a knight, then E is a knave. 
+  - So, A cannot be a knight.
+
+- If A is a knave, then E is a knave and B is a knight.
+  - Then C is a knight (by C's statement), and D is a knave (by D's statement).
+  - This contradicts B's statement that if D is a knight, then E is a knave. 
+  - So, A cannot be a knave either.
+
+Since A's statement cannot be true or false, we have a contradiction. This means that the inhabitants are not following the rules, and there's no way to determine their roles. The statements given by the inhabitants are self-contradictory, and we cannot deduce the roles of A, B, C, D, and E.
+
+
+Attempt 5:
+
+Let's analyze the statements:
+
+1. A: E is a knight, if and only if B is a knave.
+   - If A is a knight, then E is a knight, and B is a knave.
+   - If A is a knave, then E is a knave, and B is a knight.
+
+2. B: If D is a knight, then E is a knave.
+   - If B is a knight, then D is a knight, and E is a knave.
+   - If B is a knave, then D is a knave, and E is a knight.
+
+3. C: B is a knight, if and only if E is a knave.
+   - If C is a knight, then B is a knight, and E is a knave.
+   - If C is a knave, then B is a knave, and E is a knight.
+
+4. D: C is a knave or E is a knave.
+   - If D is a knight, then E is a knave.
+   - If D is a knave, then C is a knave.
+
+From statement 4, if D is a knight, then E is a knave.
+
+Now, let's analyze the possibilities:
+
+- If D is a knight, then E is a knave (from statement 4). 
+  - If D is a knight, then B is a knave (from statement 1, since E is a knave).
+  - If B is a knave, then C is a knight (from statement 3, since E is a knave).
+  - Since C is a knight, then D is a knave (from statement 4).
+
+- If D is a knave, then C is a knave (from statement 4). 
+  - If D is a knave, then E is a knight (from statement 4, since C is a knave).
+  - If E is a knight, then B is a knight (from statement 1, since E is a knight).
+  - Since B is a knight, then C is a knight (from statement 3, since E is a knight).
+
+We have two possible scenarios:
+
+Scenario 1:
+- D is a knight
+- E is a knave
+- B is a knave
+- C is a knave
+
+Scenario 2:
+- D is a knave
+- E is a knight
+- B is a knight
+- C is a knight
+
+Since we have two possible scenarios, we can conclude that we cannot determine the roles of all inhabitants.
+
+

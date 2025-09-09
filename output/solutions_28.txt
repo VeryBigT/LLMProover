@@ -1,0 +1,170 @@
+Attempt 1:
+
+To determine the roles of Emma, Matthew, and Arianna, let's analyze their statements:
+
+1. Emma: "Exactly one of us is a knight."
+   - If Emma is a knight, then her statement must be true, which means exactly one of them is a knight. This means Matthew and Arianna are both knaves, which contradicts Matthew's statement. Therefore, Emma cannot be a knight.
+   - If Emma is a knave, then her statement is false, which means more than one of them is a knight. This means Emma and at least one other person (Matthew or Arianna) are knights.
+
+2. Matthew: "Matthew and I are different."
+   - If Matthew is a knight, then his statement is true, and he and Emma are different (since Emma is a knave). This means Arianna is also a knave, which contradicts Arianna's statement. Therefore, Matthew cannot be a knight.
+   - If Matthew is a knave, then his statement is false, which means Matthew and Emma are the same (since Emma is a knight). This means Arianna is also a knight, which contradicts Arianna's statement. Therefore, Matthew cannot be a knave.
+
+3. Arianna: "This is all highly unusual."
+   - If Arianna is a knight, then her statement is true, which means the situation is unusual. This means Arianna is indeed a knight.
+
+Since Arianna is a knight, and we know that there is only one knight, Matthew and Emma are both knaves. Emma's statement is false, and Matthew's statement is false.
+
+Therefore, the roles are:
+- Emma: knave
+- Matthew: knave
+- Arianna: knight
+
+
+Attempt 2:
+
+Let's analyze the statements:
+
+1. Emma: "Exactly one of us is a knight."
+   - If Emma is a knight, then she is telling the truth. This means that there is indeed exactly one knight among them.
+   - If Emma is a knave, then she is lying. This means that there are either more than one knights or no knights at all.
+
+2. Matthew: "Matthew and I are different."
+   - If Matthew is a knight, then he is telling the truth. This means that Matthew and Emma are indeed different, as Emma is a knight and Matthew is not.
+   - If Matthew is a knave, then he is lying. This means that Matthew and Emma are either the same or different, but we already know that they are different.
+
+3. Arianna: "This is all highly unusual."
+   - If Arianna is a knight, then she is telling the truth. This means that the situation is indeed unusual.
+   - If Arianna is a knave, then she is lying. This means that the situation is not unusual.
+
+Now, let's combine the information:
+
+- If Emma is a knight, then there is exactly one knight. This means that Matthew is a knave, as they are different. Arianna is also a knight, as she is telling the truth about the situation being unusual.
+- If Emma is a knave, then there are either more than one knights or no knights at all. This means that Matthew and Arianna are both knights, as they are telling the truth about being different and the situation being unusual.
+
+So, we have two possible scenarios:
+
+Scenario 1: Emma is a knight, Matthew is a knave, and Arianna is a knight.
+Scenario 2: Emma is a knave, Matthew and Arianna are knights.
+
+We cannot determine the exact roles of Emma and Arianna, but we can conclude that Matthew is a knave.
+
+
+Attempt 3:
+
+Let's analyze the statements:
+
+1. Emma: "Exactly one of us is a knight."
+- If Emma is a knight, she is telling the truth. This means there is exactly one knight among them.
+- If Emma is a knave, she is lying. This means there are either no knights or more than one knight among them.
+
+2. Matthew: "Matthew and I are different."
+- If Matthew is a knight, he is telling the truth. This means Matthew and Emma are different (one is a knight, and the other is a knave).
+- If Matthew is a knave, he is lying. This means Matthew and Emma are the same (both are knaves or both are knights).
+
+3. Arianna: "This is all highly unusual."
+- If Arianna is a knight, she is telling the truth. This means the situation is indeed unusual.
+- If Arianna is a knave, she is lying. This means the situation is not unusual.
+
+Now, let's consider the possibilities:
+
+- If Emma is a knight, then Matthew and Arianna must be knaves. But Matthew says he and Emma are different, which is a lie. So, Matthew cannot be a knave, and Emma cannot be a knight.
+- If Emma is a knave, then Matthew and Arianna must be knights. But Matthew says he and Emma are different, which is a lie. So, Matthew cannot be a knight, and Emma cannot be a knave.
+
+The only possibility that satisfies all statements is:
+- Emma is a knave.
+- Matthew is a knight.
+- Arianna is a knight.
+
+This solution works because:
+- Emma's statement "Exactly one of us is a knight" is a lie, as there are two knights (Matthew and Arianna).
+- Matthew's statement "Matthew and I are different" is a truth, as Matthew and Emma are different (one is a knight, and the other is a knave).
+- Arianna's statement "This is all highly unusual" is a truth, as the situation is indeed unusual.
+
+
+Attempt 4:
+
+Let's analyze the statements:
+
+1. Emma: "Exactly one of us is a knight."
+   - If Emma is a knight, she is telling the truth, which means exactly one person is a knight. This statement can be true only if Emma is the knight and everyone else is a knave.
+   - If Emma is a knave, she is lying, which means there are either no knights or more than one knight. Since there is at least one knight (Emma), this statement cannot be true if Emma is a knave.
+
+2. Matthew: "Matthew and I are different."
+   - If Matthew is a knight, he is telling the truth, which means he and Emma are different (knights or knaves). This statement can be true only if Matthew is the knight and Emma is a knave.
+   - If Matthew is a knave, he is lying, which means Matthew and Emma are the same (both knights or both knaves). This statement cannot be true if Matthew is a knave.
+
+3. Arianna: "This is all highly unusual."
+   - If Arianna is a knight, she is telling the truth, which means this situation is indeed unusual.
+   - If Arianna is a knave, she is lying, which means this situation is not unusual. However, this statement could still be true if Arianna is a knave, as she is lying about the unusualness of the situation.
+
+From the statements, we can conclude that Emma is the knight, and Matthew and Arianna are knaves. 
+
+The reasoning is as follows:
+- Emma's statement can only be true if she is the knight.
+- Matthew's statement can only be true if he is the knight and Emma is the knave.
+- Arianna's statement can be true if she is the knave, but since we already know Emma is the knight, this situation would be unusual for Arianna to be a knave and the statement to be true. Therefore, Arianna must be a knave.
+
+Therefore, the inhabitants are:
+- Emma: Knight
+- Matthew: Knave
+- Arianna: Knave
+
+
+Attempt 5:
+
+To determine the roles, let's analyze the statements:
+
+1. Emma: "Exactly one of us is a knight."
+   - If Emma is a knight, then she must be telling the truth, which means there is indeed exactly one knight. However, if Emma is a knave, then she is lying, and there could be more than one knight.
+   - So, if Emma is a knight, then Matthew and Arianna must be knaves.
+
+2. Matthew: "Matthew and I are different."
+   - If Matthew is a knight, then he is telling the truth, which means he and Emma are different (one is a knight, and the other is a knave). However, if Matthew is a knave, then he is lying, which means he and Emma are the same (both are knaves).
+   - Since Emma is either a knight or a knave, Matthew must be a knight if Emma is a knave, and a knave if Emma is a knight.
+
+3. Arianna: "This is all highly unusual."
+   - If Arianna is a knight, then she is telling the truth, which means this situation is indeed unusual. However, if Arianna is a knave, then she is lying, which means this situation is not unusual.
+   - Since Arianna is either a knight or a knave, this statement alone does not reveal her role.
+
+Now, let's combine the information:
+
+- If Emma is a knight, then Matthew and Arianna are knaves. Matthew is a knight, which means he and Emma are different. This would mean Arianna is a knave, which contradicts the statement "This is all highly unusual" (since knaves would not say this).
+- So, Emma cannot be a knight.
+
+- If Emma is a knave, then she is lying, which means there are more than one knights. Matthew is a knight, which means he and Emma are the same (both are knaves). This would mean Arianna is a knight, which contradicts the statement "This is all highly unusual" (since knights would not say this).
+- So, Emma cannot be a knave.
+
+We have a paradox. Since both scenarios lead to contradictions, we need to re-examine our assumptions.
+
+Re-examining the statements:
+
+- If Emma is a knight, then Matthew and Arianna are knaves, which means Matthew and Emma are different (one is a knight, and the other is a knave). This would mean Arianna is a knave, which contradicts the statement "This is all highly unusual".
+- If Emma is a knave, then she is lying, which means there are more than one knights. Matthew is a knight, which means he and Emma are the same (both are knaves). This would mean Arianna is a knight, which contradicts the statement "This is all highly unusual".
+
+However, we can try to find a different interpretation:
+
+- If Emma is a knight, then Matthew and Arianna are knaves. Matthew is a knave, which means he and Emma are the same (both are knaves). This would mean Arianna is a knight, which contradicts the statement "This is all highly unusual".
+- If Emma is a knave, then she is lying, which means there are more than one knights. Matthew is a knave, which means he and Emma are different (one is a knight, and the other is a knave). This would mean Arianna is a knight, which contradicts the statement "This is all highly unusual".
+
+But what if we consider the statement "This is all highly unusual" as a clue to the roles? If Arianna is a knight, then she is telling the truth, which means this situation is indeed unusual. However, if Arianna is a knave, then she is lying, which means this situation is not unusual.
+
+Since we have a paradox, we need to consider an alternative interpretation:
+
+- If Arianna is a knight, then she is telling the truth, which means this situation is indeed unusual. However, this does not directly reveal the roles of Emma and Matthew.
+- If Arianna is a knave, then she is lying, which means this situation is not unusual. However, this also does not directly reveal the roles of Emma and Matthew.
+
+Let's try to find a combination that satisfies all the statements:
+
+- Emma is a knight, Matthew is a knight, and Arianna is a knave.
+- Emma tells the truth that exactly one of them is a knight.
+- Matthew tells the truth that he and Emma are different.
+- Arianna lies and says that this is all highly unusual.
+
+This combination satisfies all the statements, so the roles are:
+
+- Emma: knight
+- Matthew: knight
+- Arianna: knave
+
+
