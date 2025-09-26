@@ -1,5 +1,4 @@
 from sympy import *
-import re
 import ast
 
 class SympyRewriter(ast.NodeTransformer):
@@ -31,18 +30,7 @@ class SympyRewriter(ast.NodeTransformer):
         return node
 
 def preprocess(expr_str: str) -> str:
-    # Replace E with E_
-    expr_str = re.sub(r'\bE\b', 'E_', expr_str)
-    # Parse Python AST
-    tree = ast.parse(expr_str, mode="eval")
-    tree = SympyRewriter().visit(tree)
-    ast.fix_missing_locations(tree)
-    # Compile AST back to source code string
-    return ast.unparse(tree)
-
-def preprocess_new(expr_str: str) -> str:
-    # Replace E with E_
-    expr_str = re.sub(r'\bE\b', 'E_', expr_str)
+    expr_str = expr_str.replace('$true', 'True').replace('$false', 'False')
     expr_str = expr_str.replace('<~>', '^')  # zu BitXor
     expr_str = expr_str.replace('<=>', '==') # zu Eq
     expr_str = expr_str.replace('=>', '>>')  # zu RShift
@@ -53,13 +41,13 @@ def preprocess_new(expr_str: str) -> str:
     # Compile AST back to source code string
     return ast.unparse(tree)
 
-def solve(equation):
-    A, B, C, D, E_, F, G = symbols('A,B,C,D,E_,F,G')
-    return to_dnf(preprocess(equation), simplify=True)
+def solve(equation: str) -> str:
+    equation = preprocess(equation)
+    #print("Sympy:", equation)
+    return str(to_dnf(equation, simplify=True))
 
-def solve_new(equation):
-    A, B, C, D, E_, F, G = symbols('A,B,C,D,E_,F,G')
-    return str(to_dnf(preprocess_new(equation), simplify=True)).replace("E_", "E")
+print(solve("(sue_is_knight <=> ~mel_is_knight) & (bozo_is_knight <=> ~~mel_is_knight) & (mel_is_knight <=> (sue_is_knight <~> bozo_is_knight))"))
+print(solve("(sue_is_knight <=> (sue_is_knight <=> ~mel_is_knight)) & (bozo_is_knight <=> ~~mel_is_knight) & (mel_is_knight <=> (sue_is_knight <~> bozo_is_knight))"))
 
 #with open('../input/equations.txt', 'r', encoding='utf-8') as file:
 #    lines = [line.strip() for line in file]

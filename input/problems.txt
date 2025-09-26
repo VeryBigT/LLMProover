@@ -23,7 +23,7 @@ You meet six inhabitants: A, B, C, D, E and F. A: D is a knight or E is a knave.
 You meet six inhabitants: A, B, C, D, E and F. A: C is a knave, if and only if D is a knight. B: A is a knave or F is a knave. C: E is a knave, if and only if D is a knight. D: F is a knave and E is a knave. E: C is a knave and B is a knight.
 Chris: "A knight would say that Chris is a knave if and only if Felix is a knave." Felix: "The first and last of us are knights."
 Chris: "A knave would say that Evelyn is a knight." Evelyn: "This puzzle is unsolvable."
-Felix: "Emma is a knight." Elliot: "Either at least one of us is a knave or a knave would say that Emma is a knight, but not both. "Emma: "There are a prime number of knights."
+Felix: "Emma is a knight." Elliot: "Either at least one of us is a knave or a knave would say that Emma is a knight, but not both." Emma: "There are a prime number of knights."
 Felix: "This puzzle is solvable." Diego: "Diego and I are the same." Chris: "A knight would say that Chris is a knight."
 Elliot: "Emma and I are the same." Emma: "Exactly one of us is a knight." Matthew: "Matthew and I are different." Arianna: "This is all highly unusual."
 Arianna: "The first and last of us are knights." Lucero: "More of us are knaves than not." Seth: "Either Arianna and I are different or this puzzle is unsolvable, but not both." Grecia: "Arianna and Lucero are the same."
@@ -34,3 +34,4 @@ You meet two inhabitants: A and B. A makes the following statement: “At least 
 You meet two inhabitants: A and B. A makes the following statement: “We are of the same type—that is, we are either both knights or both knaves.” What is A and what is B?
 You come across just one native who is lazily lying in the sun. You ask the native his name, and the native replies: “John.” Is the native a knight or a knave?
 You meet one inhabitant: Al. He says: “My father once said that he and I are of different types—that one of us is a knight and the other a knave.” Is it possible that the father really said that? (The father is also an inhabitant of the island.)
+Suppose you visit the island of knights and knaves and wish to find out some information such as whether there is gold on the island. You meet a native and ask him whether there is gold on the island. All he replies is: “If I am a knight, then there is gold on the island.” From this, is it possible to tell whether there is gold, and whether he is a knight or a knave?

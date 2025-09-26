@@ -1,66 +1,44 @@
 Attempt 1:
 
-To solve this, we need to consider the statements of the native and Abercrombie.
+Since the native is lying, and he said his name is John, we can infer that he is actually a knave. 
 
-If the native is a knight, he would tell the truth and his name would be John. 
-If the native is a knave, he would lie and his name would not be John.
+Knights always tell the truth, so if he were a knight, he would have told his true name. 
 
-However, we are also told that Abercrombie asked the native his name, and the native replied "John". If the native is a knight, he would tell the truth, which means his name is indeed John. But if the native is a knave, he would lie, which means his name is not John.
-
-Since the native is lying, we can conclude that the native is a knave. 
-
-So, the native is a knave.
+Since he's lying, he must be a knave.
 
 
 Attempt 2:
 
-To determine whether the native is a knight or a knave, we need to consider the information provided.
-
-If the native is a knight, he would tell the truth, so his name would indeed be "John". However, this would mean that the native is lying about his own identity as a knight, which is a contradiction.
-
-If the native is a knave, he would lie about his name, so he would say "John" even though his actual name is not "John". This would mean that the native is telling the truth about his name, which is also a contradiction.
-
-Therefore, the native cannot be either a knight or a knave, as both possibilities lead to a contradiction. This is a classic example of the Liar Paradox, where a statement cannot be definitively classified as true or false.
-
-In this case, we can conclude that the native is a liar, but we cannot determine his name.
+Since the native is lying, and we know that knaves always lie, the native must be a knave.
 
 
 Attempt 3:
 
-Since the native is lying, we need to determine if he is a knight or a knave. 
+Since the native is lying, and we know that knaves always lie, the native cannot be a knight. However, we also know that knights always tell the truth. 
 
-The native said his name is "John." If he is a knight, he would tell the truth and his name would indeed be "John." However, since he is lying, his name cannot be "John." 
-
-So, the native must be a knave, because as a knave, he is lying about his name.
+Given that the native is lying about his name, it means that the native is a knave.
 
 
 Attempt 4:
 
-To solve this, let's analyze the situation:
+Let's analyze the situation:
 
-1. The native is lying, as he claims his name is "John."
-2. Knights always tell the truth, so if the native were a knight, he would tell the truth about his name being "John."
-3. Since the native is lying, he must be a knave.
+- The native claims his name is "John."
+- Since the native is lying, he must be a knave.
+- As a knave, the native always lies, which means he does not actually have a name.
+- However, since he knows the roles of all inhabitants and the inhabitants know the roles of all inhabitants, the native must know that he is a knave.
+- As a knave, the native cannot truthfully claim to be a knight or a knave, because knights always tell the truth and knaves always lie.
+- Therefore, the native cannot truthfully claim to have a name, because if he did, he would be a knight.
 
-Therefore, the native is a knave.
+So, the native is a knave, and he does not have a name.
 
 
 Attempt 5:
 
-To solve this, let's analyze the situation:
+If the native is a knight, he would be telling the truth, so his name would indeed be "John." 
 
-1. The native is lying in the sun, which could mean he's either a knight (not telling the truth about lying) or a knave (telling the truth about lying).
-2. The native says his name is "John."
-3. Knights always tell the truth, and knaves always lie.
+If the native is a knave, he would be lying, so his name would not be "John." 
 
-If the native is a knight, then he would tell the truth about his name being "John." However, this would mean that the native is actually a knight, which is a contradiction, since the native is lying about his name.
-
-If the native is a knave, then he would lie about his name being "John." But, since the native is lying about lying, it means that he's actually telling the truth about his name. This is also a contradiction.
-
-However, we can make an observation: if the native were a knight, he would say his name is not "John" (since knights tell the truth). If the native were a knave, he would say his name is not "John" (since knaves lie). 
-
-In both cases, the native would say his name is not "John." 
-
-Since the native actually says "John," we can conclude that the native is a knave.
+Since the native is lying, and his name is "John," he must be a knave.
 
 

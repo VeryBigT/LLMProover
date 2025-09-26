@@ -9,12 +9,10 @@ pipe = pipeline(
     device_map="cuda:0",
 )
 messages = [
-    {"role": "user", "content": """ Suppose you visit the island of knights and knaves and wish to find out some 
-    information such as whether there is gold on the island. You meet a native and ask him whether there is gold on the 
-    island. All he replies is: “If I am a knight, then there is gold on the island.” From this, is it possible to tell 
-    whether there is gold, and whether he is a knight or a knave?
+    {"role": "user", "content": """what is 11 * 11?
 """}
 ]
 
-output = pipe(messages,max_new_tokens=1024)
-print(output[0]["generated_text"][-1]["content"])
+for i in range(10):
+    output = pipe(messages,max_new_tokens=1024)
+    print(f"Attempt {i+1}:", output[0]["generated_text"][-1]["content"])

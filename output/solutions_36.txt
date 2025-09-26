@@ -1,65 +1,66 @@
 Attempt 1:
 
-To determine if it's possible that the father really said that, let's analyze Al's statement.
+To determine whether Al's father really said that, we need to analyze Al's statement.
 
-If Al is a knight, then his statement is true, and his father is indeed a knight and Al is a knave, or his father is a knave and Al is a knight.
+If Al is a knight, then his father is indeed a knight and a knave, as Al stated. This would mean that Al's father said that Al is a knave and Al is a knight, which is a contradictory statement.
 
-If Al is a knave, then his statement is false, and his father is either a knight and Al is a knight, or a knave and Al is a knave.
+On the other hand, if Al is a knave, then his father is indeed a knave and a knave, as Al stated. This would mean that Al's father said that Al is a knave and Al is a knave, which is a true statement.
 
-Since the inhabitants know of the roles of all inhabitants, Al's father must also be an inhabitant of the island. 
-
-So, if Al is a knight, then Al's father is either a knight and Al is a knave, or a knave and Al is a knight. 
-
-However, if Al is a knave, then Al's father is either a knight and Al is a knight, or a knave and Al is a knave.
-
-In both cases, Al's father is a knight and Al is a knave, or Al is a knight and his father is a knave. 
-
-Therefore, it is possible that the father really said that.
+Therefore, it is possible that Al's father really said that.
 
 
 Attempt 2:
 
-Let's analyze the statement made by Al.
+Let's analyze Al's statement.
 
-If Al is a knight, then his statement is true. This means that his father is indeed a knight and his son (Al) is a knave. 
+If Al is a knight, then his father said that Al and his father are of different types, which means Al's father is a knave. But knights always tell the truth, so Al's father would not have said that Al and his father are of different types. This contradicts the statement, so Al cannot be a knight.
 
-However, if Al is a knave, then his statement is false. This means that his father is a knave and his son (Al) is a knight.
+If Al is a knave, then his father said that Al and his father are of different types, which means Al's father is a knight. But knaves always lie, so Al's father would have said that Al and his father are of the same type, which is a lie. This means Al's father is actually a knave, which is consistent with Al's statement.
 
-In both cases, the father is indeed a knight (as per Al's statement), but the types of Al and his father are different. 
+However, this creates a paradox. If Al is a knave, then his father must be a knave, and Al's father would have said that Al and his father are of the same type. But then Al would not be a knave, as he is saying that his father is a knave.
 
-So, it is possible that the father really said that.
+Therefore, Al's statement is a lie, and Al is a knave.
 
 
 Attempt 3:
 
-Let's analyze the statement made by Al.
+Let's break down the situation:
 
-If Al is a knight, then his father is indeed a knight, and Al's statement is true. However, this would mean that Al's father also knows that Al is a knight, which would make Al's father a knave. But Al stated that his father is a knight, which is a lie. This creates a contradiction, so Al cannot be a knight.
+- Al claims that his father said he and Al are of different types, with one being a knight and the other a knave.
+- Al is a knight, so he always tells the truth.
+- If Al's father is a knight, then Al's father would indeed say that Al and his father are of different types, with Al being a knave and his father being a knight.
+- If Al's father is a knave, then Al's father would lie about saying that Al and his father are of different types, which would mean Al's father is actually a knight (since Al's father is lying, and the statement implies that Al's father is a knight).
 
-On the other hand, if Al is a knave, then his statement is false. This means that Al's father is not a knight and not a knave, which is impossible since Al's father is an inhabitant of the island. Therefore, Al's father must be a knight.
-
-So, it is possible that the father really said that Al is a knave.
+In either case, Al's statement is true, and it's possible that the father really said that.
 
 
 Attempt 4:
 
-Let's analyze the situation.
+Let's analyze the statement made by Al.
 
-If Al is a knight, then he is telling the truth. In this case, his father must be a knave, because Al said they are of different types. However, a knave cannot say that his father is a knave, because that would be a lie. So, Al cannot be a knight.
+If Al is a knight, then he is telling the truth. In this case, his father is indeed a knight and a knave, or a knave and a knight.
 
-If Al is a knave, then he is lying. In this case, his father must be a knight, because Al said they are of different types. However, a knight cannot say that his father is a knave, because that would be a lie. So, Al cannot be a knave either.
+If Al is a knave, then he is lying. In this case, his father is actually the same type (either both knights or both knaves).
 
-This creates a paradox. Al cannot be either a knight or a knave, according to the statements he made. Therefore, it is not possible for Al's father to have said that Al and his father are of different types.
+However, we can notice that if Al is a knight, then his father must be a knave. But if Al's father is a knave, then Al's statement would be a lie, which contradicts the assumption that Al is a knight.
+
+Therefore, Al cannot be a knight. He must be a knave.
+
+As a knave, Al's statement is a lie. This means that his father and he are actually of the same type, which is not possible according to Al's statement.
+
+So, it is not possible for Al's father to have said that Al and his father are of different types.
 
 
 Attempt 5:
 
-Let's analyze the statement made by Al.
+Let's analyze the situation:
 
-If Al is a knight, then he is telling the truth. This means that his father is indeed a knight and Al is a knave, or his father is a knave and Al is a knight. However, this creates a contradiction, since if Al's father is a knight, then Al cannot be a knight. Therefore, Al cannot be a knight.
+- Al says that his father said he and Al are of different types, meaning one is a knight and the other is a knave.
+- If Al is a knight, then his father must be a knave because knights always tell the truth. A knave would lie about their relationship.
+- If Al is a knave, then his father must be a knight because knaves always lie. A knight would tell the truth about their relationship.
+- In either case, Al's statement that his father said they are of different types must be true, because knights tell the truth and knaves lie.
+- Since Al is a knight and his statement is true, his father indeed said that he and Al are of different types.
 
-On the other hand, if Al is a knave, then he is lying. This means that his father is not of different types (i.e., both are knights or both are knaves). But if Al's father is also an inhabitant of the island, then he must be a knight or a knave. If Al's father is a knight, then Al is a knave, and if Al's father is a knave, then Al is a knight. In both cases, Al's statement is true.
-
-Therefore, the only possibility is that Al is a knave, and his statement is true. This means that Al's father is indeed a knight, and Al is a knave.
+So, it is possible that the father really said that.
 
 
