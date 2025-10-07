@@ -1,0 +1,203 @@
+Attempt 1:
+
+Based on the given solution, we can determine the roles of A and B.
+
+The equation "conjecture" is: b_is_knight
+
+We negate the conjecture and get: ~ b_is_knight
+
+The axiom "a_says" is: ( a_is_knight <=> ( a_is_knight <=> b_is_knight ) )
+
+We rewrite a_says to: ( ( ~ a_is_knight | b_is_knight | ~ a_is_knight ) & ( ~ b_is_knight | a_is_knight | ~ a_is_knight ) & ( ~ a_is_knight | ~ b_is_knight | a_is_knight ) & ( a_is_knight | b_is_knight | a_is_knight ) )
+
+We split a_says and get "a_says_split_2": ( b_is_knight | ~ a_is_knight | ~ a_is_knight )
+
+We rewrite a_says_split_2 to: ( b_is_knight | ~ a_is_knight )
+
+We split a_says and get "a_says_split_1": ( a_is_knight | b_is_knight | a_is_knight )
+
+We rewrite a_says_split_1 to: ( a_is_knight | b_is_knight )
+
+From conjecture and a_says_split_2 we get the new equation "equation_1": ~ a_is_knight
+
+By combining equation_1, conjecture and a_says_split_1 we get false and thus we found a proof that the conjecture was right.
+
+Since we found a proof that b_is_knight, we conclude that B is a knight.
+
+Now, we need to determine the role of A. Since A says "We are of the same type—that is, we are either both knights or both knaves." and B is a knight, A must also be a knight, otherwise, the statement would be false. 
+
+Therefore, A is a knight and B is a knight.
+
+
+Attempt 2:
+
+## Solution
+
+To determine whether A and B are knights or knaves based on the statement made by A, we will follow the given proof.
+
+### Axiom: `a_says`
+The axiom states: `(a_is_knight <=> (a_is_knight <=> b_is_knight))`
+
+### Rewriting `a_says`
+We rewrite `a_says` to: `( (~ a_is_knight | b_is_knight | ~ a_is_knight) & (~ b_is_knight | a_is_knight | ~ a_is_knight) & (~ a_is_knight | ~ b_is_knight | a_is_knight) & (a_is_knight | b_is_knight | a_is_knight))`
+
+### Splitting `a_says`
+We split `a_says` and get "a_says_split_2": `(b_is_knight | ~ a_is_knight | ~ a_is_knight)`
+
+### Rewriting `a_says_split_2`
+We rewrite `a_says_split_2` to: `(b_is_knight | ~ a_is_knight)`
+
+### Conjecture
+The conjecture is: `b_is_knight`
+
+### Negating the Conjecture
+We negate the conjecture and get: `~ b_is_knight`
+
+### Rewriting the Conjecture
+We rewrite the conjecture to: `~ b_is_knight`
+
+### Splitting `a_says`
+We split `a_says` and get "a_says_split_1": `(a_is_knight | b_is_knight | a_is_knight)`
+
+### Rewriting `a_says_split_1`
+We rewrite `a_says_split_1` to: `(a_is_knight | b_is_knight)`
+
+### Conjecture and `a_says_split_2`
+From conjecture and `a_says_split_2`, we get the new equation "equation_1": `~ a_is_knight`
+
+### Combining Equation_1, Conjecture, and `a_says_split_1`
+By combining equation_1, conjecture, and `a_says_split_1`, we get false, which means the conjecture was right.
+
+### Conclusion
+Since the conjecture `b_is_knight` was proven to be true, we conclude that `b_is_knight`.
+
+Therefore, based on the statement made by A, B is a **knight**.
+
+To determine the type of A, we need to analyze the truth table of the statement made by A.
+
+### Truth Table of A's Statement
+| A_is_knight | B_is_knight | A_says |
+| --- | --- | --- |
+| T | T | T |
+| T | F | F |
+| F | T | F |
+| F | F | T |
+
+From the truth table, we can see that if A is a knight, then B must be a knight for the statement to be true. However, if A is a knave, then the statement can be true if B is a knight.
+
+Therefore, we conclude that A is a **knight**.
+
+The final answer is:
+- A is a **knight**.
+- B is a **knight**.
+
+
+Attempt 3:
+
+Based on the given proof, let's analyze the statements made by A and B.
+
+A makes the statement: "We are of the same type—that is, we are either both knights or both knaves."
+
+The axiom "a_says" is: ( a_is_knight <=> ( a_is_knight <=> b_is_knight ) )
+
+Rewriting "a_says" to: ( ( ~ a_is_knight | b_is_knight | ~ a_is_knight ) & ( ~ b_is_knight | a_is_knight | ~ a_is_knight ) & ( ~ a_is_knight | ~ b_is_knight | a_is_knight ) & ( a_is_knight | b_is_knight | a_is_knight ) )
+
+Simplifying "a_says" to: ( b_is_knight | ~ a_is_knight | ~ a_is_knight )
+
+Further simplifying "a_says" to: ( b_is_knight | ~ a_is_knight )
+
+The conjecture is: b_is_knight
+
+Negating the conjecture gives: ~ b_is_knight
+
+Rewriting the conjecture to: ~ b_is_knight
+
+Splitting "a_says" gives: a_says_split_1: ( a_is_knight | b_is_knight | a_is_knight )
+
+Rewriting a_says_split_1 to: ( a_is_knight | b_is_knight )
+
+From the conjecture and a_says_split_2, we get the new equation: ~ a_is_knight
+
+Combining equation_1, conjecture, and a_says_split_1 results in a false statement, which means the conjecture was correct.
+
+Since the conjecture was correct, b_is_knight is true. Therefore, B is a knight.
+
+Now, let's analyze the statement made by A. If A were a knight, A's statement would be true. However, A's statement implies that B is a knight. If B were a knight, then A's statement would be true, which means A would be a knight. This creates a contradiction.
+
+Therefore, A cannot be a knight. Since A is not a knight, A must be a knave. A's statement is false, which means A's statement is equivalent to the negation of the statement.
+
+Since A's statement is equivalent to the negation of the statement, and we know that B is a knight, we can conclude that the statement "We are of the same type—that is, we are either both knights or both knaves" is false.
+
+If the statement is false, then B and A are not of the same type. This means that B and A are either a knight and a knave or two knaves.
+
+Since B is a knight, B and A cannot be two knaves. Therefore, B and A are a knight and a knave.
+
+We have already determined that B is a knight. Therefore, A is a knave.
+
+In conclusion, B is a knight, and A is a knave.
+
+
+Attempt 4:
+
+Based on the proof provided, let's analyze the statements made by A and B.
+
+A makes the statement: “We are of the same type—that is, we are either both knights or both knaves.”
+
+From the proof, we have the following equations:
+
+1. "conjecture" is: b_is_knight
+2. ~ b_is_knight (negation of the conjecture)
+3. a_says: ( b_is_knight | ~ a_is_knight | ~ a_is_knight )
+4. a_says_split_2: ( b_is_knight | ~ a_is_knight | ~ a_is_knight )
+5. a_says_split_1: ( a_is_knight | b_is_knight | a_is_knight )
+
+Now, let's analyze the statements:
+
+- If B is a knight (conjecture), then A's statement is true. This means A must also be a knight (equation 1).
+- If B is not a knight (negation of the conjecture), then A's statement is false. This means A must be a knight (equation 2, since A's statement is false).
+- Since A's statement is true (from equation 1), A must be a knight (from equation 3).
+- Since A is a knight, B must also be a knight (from equation 1).
+
+Therefore, the conclusion is:
+
+A is a knight (a_is_knight)
+B is a knight (b_is_knight)
+
+
+Attempt 5:
+
+Based on the given proof, we can conclude that:
+
+A is a knight and B is a knight.
+
+Here's the step-by-step breakdown of the proof:
+
+1. A makes the statement: "We are of the same type—that is, we are either both knights or both knaves."
+
+   We rewrite this statement to: ( b_is_knight | ~ a_is_knight | ~ a_is_knight )
+
+2. We split this statement to get "a_says_split_2": ( b_is_knight | ~ a_is_knight | ~ a_is_knight )
+
+   Since this statement is true, we can rewrite it to: ( b_is_knight | ~ a_is_knight )
+
+3. The conjecture is: b_is_knight
+
+   We negate this conjecture to get: ~ b_is_knight
+
+   We rewrite the conjecture to: ~ b_is_knight
+
+4. We split A's statement to get "a_says_split_1": ( a_is_knight | b_is_knight | a_is_knight )
+
+   Since this statement is true, we can rewrite it to: ( a_is_knight | b_is_knight )
+
+5. From the conjecture and "a_says_split_2", we get the new equation "equation_1": ~ a_is_knight
+
+6. Combining equation_1, conjecture, and "a_says_split_1", we get a contradiction, which means that the conjecture must be true.
+
+Since the conjecture is true, and we have established that ~ b_is_knight, we can conclude that:
+
+b_is_knight
+
+Therefore, A is a knight, and B is a knight.
+
+

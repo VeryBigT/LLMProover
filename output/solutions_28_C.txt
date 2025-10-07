@@ -1,0 +1,119 @@
+Attempt 1:
+
+To determine whether Elliot, Emma, Matthew, and Arianna are knights or knaves, we analyze the given statements.
+
+From the proof provided, we can conclude the following:
+
+1. Elliot is a knave (equation_6: ~ elliot_is_knight )
+2. Emma is a knight (equation_4: emma_is_knight )
+3. Arianna is a knight (equation_8: arianna_is_knight )
+4. Matthew is a knave (equation_7: arianna_is_knight | elliot_is_knight ) - Since Elliot is a knave, Matthew must be a knave.
+
+Therefore, the solution is:
+
+- Elliot is a knave
+- Emma is a knight
+- Matthew is a knave
+- Arianna is a knight
+
+
+Attempt 2:
+
+Based on the given proof, we can determine the roles of Elliot, Emma, Matthew, and Arianna.
+
+From the equation "equation_5": variable_1
+
+From equation_5 and equation_1_split_2 we get the new equation "equation_6": ~ elliot_is_knight
+
+From equation_4, matthew_says and conjecture we get the new equation "equation_7": ( arianna_is_knight | elliot_is_knight )
+
+From equation_7 and equation_6 we get the new equation "equation_8": arianna_is_knight
+
+By combining equation_4, equation_8, equation_5 and equation_1_split_1 we get false and thus we found a proof that the conjecture was right.
+
+Now we can substitute the values of equation_4, equation_5, equation_6, equation_7, equation_8 into the conjecture:
+
+emma_is_knight & ~ arianna_is_knight & ~ elliot_is_knight & ~ matthew_is_knight
+
+So, the roles of Elliot, Emma, Matthew, and Arianna are:
+
+- Elliot is a knave (since ~ elliot_is_knight is true)
+- Emma is a knight (since emma_is_knight is true)
+- Matthew is a knave (since ~ matthew_is_knight is true)
+- Arianna is a knight (since arianna_is_knight is true)
+
+
+Attempt 3:
+
+Based on the proof provided, we can determine the roles of the inhabitants as follows:
+
+1. Elliot: Since equation_4 and equation_8 are both true, Elliot is a knight.
+2. Emma: Since equation_4 is true, Emma is a knight.
+3. Matthew: Since equation_7 is true, Matthew is a knight.
+4. Arianna: Since equation_8 is true, Arianna is a knight.
+
+Therefore, the inhabitants of the island are:
+
+- Elliot: Knight
+- Emma: Knight
+- Matthew: Knight
+- Arianna: Knight
+
+
+Attempt 4:
+
+Based on the proof provided, we can determine the roles of the inhabitants as follows:
+
+1. Elliot: ~elliot_is_knight (Elliot is not a knight)
+2. Emma: emma_is_knight (Emma is a knight)
+3. Matthew: ~matthew_is_knight (Matthew is not a knight)
+4. Arianna: arianna_is_knight (Arianna is a knight)
+
+Therefore, the roles of the inhabitants are:
+
+- Elliot: Knave
+- Emma: Knight
+- Matthew: Knave
+- Arianna: Knight
+
+
+Attempt 5:
+
+Based on the given proof, the solution to the problem is:
+
+Emma is a knight.
+Elliot is a knave.
+Matthew is a knave.
+Arianna is a knight.
+
+Here's the step-by-step reasoning from the proof:
+
+1. From equation_3_split_2 and elliot_says_split_1, we get the new equation "equation_4": emma_is_knight.
+   This means Emma is a knight.
+
+2. From equation_4 and equation_2_split_1, we get the new equation "equation_5": variable_1.
+   Since variable_1 is a universal quantifier, it represents the entire set of inhabitants. Since equation_2_split_1 is true, we can conclude that variable_1 is true, but we need to consider the other inhabitants.
+
+3. From equation_4, matthew_says and conjecture, we get the new equation "equation_7": ( arianna_is_knight | elliot_is_knight ).
+   Since we know that Emma is a knight (from equation_4), we can substitute this into equation_7 to get: ( arianna_is_knight | elliot_is_knight ) -> arianna_is_knight.
+   This means that if Arianna is a knight, then Elliot must be a knight.
+
+4. From equation_6, we get: ~ elliot_is_knight.
+   This means that Elliot is a knave.
+
+5. Since Elliot is a knave (from equation_6), we can substitute this into equation_7 to get: ( arianna_is_knight | knave ) -> arianna_is_knight.
+   This means that if Arianna is a knight, then the statement is true regardless of the value of Elliot.
+
+6. From equation_4, we know that Emma is a knight.
+7. From equation_7, we know that if Arianna is a knight, then Elliot is a knight. Since we know that Elliot is a knave (from equation_6), we can conclude that Arianna must be a knight.
+
+8. From equation_5, we know that variable_1 is true, which means that the entire set of inhabitants must be true. Since we know that Emma is a knight (from equation_4) and Elliot is a knave (from equation_6), we can conclude that Matthew must be a knave.
+
+Therefore, the solution to the problem is:
+
+Emma is a knight.
+Elliot is a knave.
+Matthew is a knave.
+Arianna is a knight.
+
+

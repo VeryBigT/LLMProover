@@ -1,0 +1,186 @@
+Attempt 1:
+
+Let's analyze the statements:
+
+1. Elliot: "Emma and I are the same."
+   - If Elliot is a knight, then he's telling the truth. This means Emma is either a knight or a knave. But if Elliot is a knave, then he's lying. This means Emma can't be the same as Elliot.
+   - So, Elliot can be a knight if Emma is a knave, or Elliot can be a knave if Emma is a knight.
+
+2. Emma: "Exactly one of us is a knight."
+   - If Emma is a knight, then she's telling the truth. This means there's exactly one knight among them. Since Elliot can be a knight or a knave, this statement is true only if Emma is a knave.
+   - If Emma is a knave, then she's lying. This means there are either more than one knight or no knights at all. But we know there's at least one knight (Elliot), so this statement is false.
+
+3. Matthew: "Matthew and I are different."
+   - If Matthew is a knight, then he's telling the truth. This means Matthew and Elliot are different (since Elliot is a knight). This statement is true.
+   - If Matthew is a knave, then he's lying. This means Matthew and Elliot are the same (since Elliot is a knight). This statement is false.
+
+4. Arianna: "This is all highly unusual."
+   - If Arianna is a knight, then she's telling the truth. This means the situation is indeed unusual.
+   - If Arianna is a knave, then she's lying. This means the situation is not unusual.
+
+Now, let's analyze the solution:
+`emma_is_knight & ~arianna_is_knight & ~elliot_is_knight & ~matthew_is_knight`
+
+* If Emma is a knight (true), then the statement is true.
+* If Arianna is a knight (false), then the statement is false.
+* If Elliot is a knight (false), then the statement is false.
+* If Matthew is a knight (false), then the statement is false.
+
+Since the statement is true only when Emma is a knight and Arianna is a knave, Elliot is a knave, and Matthew is a knave, the solution is correct.
+
+Therefore, the solution is:
+`emma_is_knight & ~arianna_is_knight & ~elliot_is_knight & ~matthew_is_knight`
+
+
+Attempt 2:
+
+To determine the roles of the inhabitants, let's analyze the statements:
+
+1. Elliot: "Emma and I are the same."
+   - If Elliot is a knight, then he's telling the truth. This means Emma and Elliot are indeed the same.
+   - If Elliot is a knave, then he's lying. This means Emma and Elliot are not the same.
+
+2. Emma: "Exactly one of us is a knight."
+   - If Emma is a knight, then she's telling the truth. This means either Elliot is a knight and they're the same, or Elliot is a knave and they're different.
+   - If Emma is a knave, then she's lying. This means either Elliot is a knave and they're the same, or Elliot is a knight and they're different.
+
+3. Matthew: "Matthew and I are different."
+   - If Matthew is a knight, then he's telling the truth. This means Matthew and Elliot are indeed different.
+   - If Matthew is a knave, then he's lying. This means Matthew and Elliot are the same.
+
+4. Arianna: "This is all highly unusual."
+   - If Arianna is a knight, then she's telling the truth. This means the situation is unusual.
+   - If Arianna is a knave, then she's lying. This means the situation is not unusual.
+
+Now, let's consider the possibilities:
+
+- If Elliot is a knight, then Emma is also a knight (from Elliot's statement). But then, according to Emma's statement, only one of them can be a knight. This is a contradiction.
+- If Elliot is a knave, then Emma is also a knave (from Elliot's statement). But then, according to Emma's statement, only one of them can be a knave. This is also a contradiction.
+- If Elliot is a knave, then Emma is a knight (from Elliot's statement). But then, according to Emma's statement, only one of them can be a knight. This is not a contradiction.
+- If Elliot is a knight, then Emma is a knave (from Elliot's statement). But then, according to Emma's statement, only one of them can be a knave. This is a contradiction.
+- If Elliot is a knight, then Emma is a knight (from Elliot's statement). But then, according to Emma's statement, only one of them can be a knight. This is a contradiction.
+- If Elliot is a knave, then Emma is a knight (from Elliot's statement). This is not a contradiction.
+- If Elliot is a knave, then Emma is a knight (from Elliot's statement). But then, according to Emma's statement, only one of them can be a knight. This is a contradiction.
+- If Elliot is a knave, then Emma is a knight (from Elliot's statement). But then, according to Emma's statement, only one of them can be a knight. This is a contradiction.
+- If Elliot is a knave, then Emma is a knight (from Elliot's statement). But then, according to Emma's statement, only one of them can be a knight. This is a contradiction.
+
+After analyzing the statements, we can conclude that:
+
+- Elliot is a knave (because if he's a knight, it leads to contradictions).
+- Emma is a knight (because if Elliot is a knave, it's the only possibility that satisfies all the statements).
+- Matthew is a knave (because if he's a knight, it would mean Matthew and Elliot are the same, which is a contradiction).
+- Arianna is a knight (because if she's a knave, it would mean the situation is not unusual, which is a contradiction).
+
+Therefore, the solution is:
+
+emma_is_knight & ~arianna_is_knight & ~elliot_is_knight & ~matthew_is_knight
+
+
+Attempt 3:
+
+Let's analyze the statements:
+
+1. Elliot: "Emma and I are the same."
+   - If Elliot is a knight, then Emma and Elliot are the same, meaning Elliot and Emma are both knights. But then Emma's statement "Exactly one of us is a knight" would be false, which contradicts the fact that Elliot is a knight.
+   - If Elliot is a knave, then Emma and Elliot are not the same, meaning Elliot is a knave and Emma is a knight. This statement is true, so Elliot is indeed a knave.
+
+2. Emma: "Exactly one of us is a knight."
+   - If Emma is a knight, then exactly one of them is a knight, which means Elliot is a knave. But then Elliot's statement "Emma and I are the same" would be false, which contradicts the fact that Elliot is a knave.
+   - If Emma is a knave, then not exactly one of them is a knight, which means both Elliot and Emma are knights. But then Emma's statement "Exactly one of us is a knight" would be false, which contradicts the fact that Emma is a knave.
+
+3. Matthew: "Matthew and I are different."
+   - If Matthew is a knight, then Matthew and Elliot are different, which means Elliot is a knave. But then Elliot's statement "Emma and I are the same" would be false, which contradicts the fact that Elliot is a knave.
+   - If Matthew is a knave, then Matthew and Elliot are the same, which means Elliot is a knight. But then Elliot's statement "Emma and I are the same" would be true, which contradicts the fact that Elliot is a knave.
+
+4. Arianna: "This is all highly unusual."
+   - This statement is true or false, but it doesn't provide any direct information about Arianna's role.
+
+Now, let's combine the information:
+
+- Elliot is a knave.
+- Emma is a knight.
+- Matthew is a knave.
+- Arianna is a knave.
+
+So, the correct solution is:
+
+Emma_is_knight & ~Arianna_is_knight & ~Elliot_is_knight & ~Matthew_is_knight
+
+
+Attempt 4:
+
+Let's break down the statements:
+
+1. Elliot: "Emma and I are the same."
+   - If Elliot is a knight, then Emma and Elliot must be the same role (either both knights or both knaves). 
+   - If Elliot is a knave, then Emma and Elliot must be different roles (one knight and one knave).
+
+2. Emma: "Exactly one of us is a knight."
+   - If Emma is a knight, then there is exactly one knight among them (Emma or Elliot). 
+   - If Emma is a knave, then there is exactly one knave among them (Emma or Elliot).
+
+3. Matthew: "Matthew and I are different."
+   - If Matthew is a knight, then Matthew and Elliot must be different roles (one knight and one knave). 
+   - If Matthew is a knave, then Matthew and Elliot must be the same role (both knights or both knaves).
+
+4. Arianna: "This is all highly unusual."
+   - If Arianna is a knight, then she is observing an unusual situation (one knight and three knaves). 
+   - If Arianna is a knave, then she is lying about an unusual situation (two knights and two knaves).
+
+Now, let's analyze the given solution:
+
+Emma_is_knight & ~arianna_is_knight & ~elliot_is_knight & ~matthew_is_knight
+
+- If Emma is a knight, then there is exactly one knight among them (Emma). 
+- If Arianna is not a knight, then there are two knaves among them (Emma and Elliot). 
+- If Elliot is not a knight, then Elliot and Matthew are both knaves (since Matthew says they are different). 
+- If Matthew is not a knight, then Matthew and Elliot are both knaves (since Elliot says they are the same).
+
+This solution satisfies all the conditions:
+
+- There is exactly one knight (Emma).
+- There are two knaves (Arianna and Elliot).
+- Arianna is not a knight (since she says the situation is unusual).
+- Elliot is not a knight (since he says Emma and Elliot are the same).
+- Matthew is not a knight (since he says Matthew and Elliot are different).
+
+Therefore, the solution is correct:
+
+Emma_is_knight & ~arianna_is_knight & ~elliot_is_knight & ~matthew_is_knight
+
+
+Attempt 5:
+
+Let's analyze the statements:
+
+1. Elliot: "Emma and I are the same." 
+   - If Elliot is a knight, then Emma and Elliot are indeed the same (either both knights or both knaves).
+   - If Elliot is a knave, then Emma and Elliot are not the same (one is a knight and the other is a knave).
+   
+   Since Elliot claims that Emma and he are the same, and we are trying to find out whether Elliot is a knight or a knave, we can't directly conclude Elliot's role from this statement alone.
+
+2. Emma: "Exactly one of us is a knight."
+   - If Emma is a knight, then exactly one of them is a knight (Emma is a knight, and Elliot is a knave).
+   - If Emma is a knave, then exactly one of them is a knight (Emma is a knave, and Elliot is a knight).
+   
+   Since Emma claims that exactly one of them is a knight, we can conclude that either Elliot is a knight and Emma is a knave, or Elliot is a knave and Emma is a knight.
+
+3. Matthew: "Matthew and I are different."
+   - If Matthew is a knight, then Matthew and Elliot are indeed different (one is a knight and the other is a knave).
+   - If Matthew is a knave, then Matthew and Elliot are not different (both are either knights or knaves).
+   
+   Since Matthew claims that Matthew and Elliot are different, we can conclude that Matthew is a knight (if Matthew were a knave, then Elliot would be a knight, and Emma would be a knave, which contradicts Emma's statement).
+
+4. Arianna: "This is all highly unusual."
+   - This statement is a lie, as the inhabitants know of the roles of all inhabitants. Therefore, Arianna is a knave.
+
+Now, let's combine the conclusions:
+- Matthew is a knight.
+- Arianna is a knave.
+- Emma is a knight (since if Elliot were a knight, Emma would be a knave, but Matthew is a knight, so Elliot must be a knave).
+- Elliot is a knave (since if Elliot were a knight, Emma would be a knight, but Matthew is a knight, so Emma must be a knave).
+
+Therefore, the correct solution is: 
+emma_is_knight & ~arianna_is_knight & ~elliot_is_knight & ~matthew_is_knight
+
+

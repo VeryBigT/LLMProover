@@ -1,0 +1,126 @@
+Attempt 1:
+
+Let's analyze the statements:
+
+1. Sally claims, “I and Zippy are not the same.”
+
+   - If Sally is a knight, she's telling the truth. So, Sally and Zippy must be different (knight and knave, or knave and knave).
+   - If Sally is a knave, she's lying. So, Sally and Zippy must be the same (both knaves).
+
+2. Zippy says, “Of I and Sally, exactly one is a knight.”
+
+   - If Zippy is a knight, he's telling the truth. So, exactly one of Sally and Zippy is a knight. This means either Sally is a knight and Zippy is a knave, or Sally is a knave and Zippy is a knight.
+   - If Zippy is a knave, he's lying. So, neither Sally nor Zippy is a knight. This is a contradiction, since we know that exactly one of them must be a knight.
+
+From the second statement, we can conclude that Zippy is a knight.
+
+Now, let's analyze the first statement again:
+
+- If Sally is a knight, Zippy must be a knave (from the first statement). But we know Zippy is a knight. This is a contradiction.
+- If Sally is a knave, Zippy must be a knight (from the first statement). This is consistent with the second statement.
+
+Therefore, the solution is:
+
+~sally_is_knight & ~zippy_is_knight
+
+This means Sally is a knave and Zippy is a knight.
+
+
+Attempt 2:
+
+Let's break down the statements:
+
+1. Sally claims, "I and Zippy are not the same."
+   - If Sally is a knight (T), then she is telling the truth. In this case, Zippy must be a knave (F), because if Zippy were also a knight, they would be the same.
+   - If Sally is a knave (F), then she is lying. In this case, Zippy must be a knight (T), because if Zippy were also a knave, Sally's statement would be true.
+
+2. Zippy says, "Of I and Sally, exactly one is a knight."
+   - If Zippy is a knight (T), then he is telling the truth. In this case, Sally must be a knave (F), because if Sally were also a knight, then there would be two knights, which contradicts Zippy's statement.
+   - If Zippy is a knave (F), then he is lying. In this case, Sally must be a knight (T), because if Sally were also a knave, Zippy's statement would be true.
+
+Now, let's combine the possibilities:
+
+- If Sally is a knight (T) and Zippy is a knave (F), then the statement `sally_is_knight & ~zippy_is_knight` is true.
+
+- If Sally is a knave (F) and Zippy is a knight (T), then the statement `sally_is_knight & ~zippy_is_knight` is false.
+
+Therefore, the solution is:
+
+`sally_is_knight & ~zippy_is_knight`
+
+
+Attempt 3:
+
+To determine the roles of Sally and Zippy, let's analyze their statements:
+
+1. Sally claims, “I and Zippy are not the same.”
+   - If Sally is a knight, she's telling the truth, so Sally and Zippy must be different (knight and knave or knave and knave).
+   - If Sally is a knave, she's lying, so Sally and Zippy must be the same (both knights or both knaves).
+
+2. Zippy says, “Of I and Sally, exactly one is a knight.”
+   - If Zippy is a knight, he's telling the truth, so either Sally is a knight and Zippy is a knave, or Sally is a knave and Zippy is a knight.
+   - If Zippy is a knave, he's lying, so both Sally and Zippy must be knights.
+
+Now, let's combine the information:
+
+- If Sally is a knight and Zippy is a knave, then Sally's statement is true, and Zippy's statement is false.
+- If Sally is a knight and Zippy is a knight, then Sally's statement is true, and Zippy's statement is true (which is impossible, since exactly one of them must be a knight).
+- If Sally is a knave and Zippy is a knight, then Sally's statement is false, and Zippy's statement is true.
+- If Sally is a knave and Zippy is a knave, then Sally's statement is true, and Zippy's statement is false.
+
+Considering all cases, we get the following solution:
+~sally_is_knight & ~zippy_is_knight
+
+This solution is equivalent to saying "Sally is a knave and Zippy is a knave."
+
+
+Attempt 4:
+
+Let's break down the statements:
+
+1. Sally claims, "I and Zippy are not the same."
+   - If Sally is a knight, she is telling the truth, so Zippy must be a knave.
+   - If Sally is a knave, she is lying, so Zippy must be a knight.
+
+2. Zippy says, "Of I and Sally, exactly one is a knight."
+   - If Zippy is a knight, he is telling the truth, so either Sally is a knight and Zippy is a knave, or Sally is a knave and Zippy is a knight.
+   - If Zippy is a knave, he is lying, so either Sally is a knight and Zippy is a knight, or Sally is a knave and Zippy is a knave.
+
+Now, let's analyze the possibilities:
+
+- If Sally is a knight and Zippy is a knave, then Sally's statement is true, and Zippy's statement is false.
+- If Sally is a knave and Zippy is a knight, then Sally's statement is false, and Zippy's statement is true.
+
+However, the only way for both statements to be true is if Sally is a knight and Zippy is a knave. This is because if Zippy were a knight, his statement would be true regardless of Sally's status, which would make Sally's statement false.
+
+Therefore, the solution is:
+
+~sally_is_knight & ~zippy_is_knight
+
+This means that Sally is a knight, and Zippy is a knave.
+
+
+Attempt 5:
+
+Let's analyze the statements:
+
+1. Sally claims, "I and Zippy are not the same."
+   - If Sally is a knight (T), then she is telling the truth. This means she and Zippy are indeed not the same.
+   - If Sally is a knave (F), then she is lying. This means she and Zippy are actually the same.
+
+2. Zippy says, "Of I and Sally, exactly one is a knight."
+   - If Zippy is a knight (T), then he is telling the truth. This means either Sally is a knight and Zippy is a knave, or Sally is a knave and Zippy is a knight.
+   - If Zippy is a knave (F), then he is lying. This means both Sally and Zippy are either knights or knaves, but this contradicts the statement that exactly one of them is a knight.
+
+Now, let's combine the possibilities:
+
+- If Sally is a knight (T) and Zippy is a knave (F), then we have: T & F = ~sally_is_knight & ~zippy_is_knight
+- If Sally is a knave (F) and Zippy is a knight (T), then we have: F & T = ~sally_is_knight & ~zippy_is_knight
+
+In both cases, we get the same result: ~sally_is_knight & ~zippy_is_knight.
+
+Therefore, the solution is indeed:
+
+~sally_is_knight & ~zippy_is_knight
+
+

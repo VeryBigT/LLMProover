@@ -1,0 +1,151 @@
+Attempt 1:
+
+Let's analyze the statements:
+
+1. Homer says that Zed and Betty are not the same. 
+   - If Homer is a knight, then Zed and Betty are indeed different.
+   - If Homer is a knave, then Zed and Betty are the same (because knaves always lie).
+
+2. Joe says that Zed could claim that Betty is a knave.
+   - If Joe is a knight, then Zed is a knight and Zed can indeed claim that Betty is a knave (because knights always tell the truth).
+   - If Joe is a knave, then Zed is a knave and Zed cannot claim that Betty is a knave (because knaves always lie).
+
+3. Zed tells you that either Joe is a knight or Homer is a knave.
+   - If Zed is a knight, then Joe is a knight or Homer is a knave. This statement must be true, so Homer cannot be a knight (because then Zed would be lying).
+   - If Zed is a knave, then Joe is a knave (because knaves always lie), but this contradicts the previous statement that Zed could claim that Betty is a knave (which is only possible if Joe is a knight).
+
+4. Betty says, “I and Homer are different.”
+   - If Betty is a knight, then she is indeed different from Homer.
+   - If Betty is a knave, then she is the same as Homer (because knaves always lie), but this contradicts the previous statement that Zed and Betty are not the same (which is only possible if Homer is a knave).
+
+Now, let's analyze the possible cases:
+
+- If Homer is a knight, then Zed and Betty are different (from Homer's statement), and Zed is a knight (because he can claim that Betty is a knave, as Joe says). This means that Betty is also a knight (because she is different from Homer). Therefore, Betty is a knight, Zed is a knight, Homer is a knight, and Joe is a knave.
+- If Homer is a knave, then Zed and Betty are the same (from Homer's statement), and Zed is a knave (because he cannot claim that Betty is a knave, as Joe says). This means that Betty is also a knave (because she is the same as Zed). Therefore, Betty is a knave, Zed is a knave, Homer is a knave, and Joe is a knight.
+
+In both cases, we get the solution:
+
+betty_is_knight & zed_is_knight & ~homer_is_knight & ~joe_is_knight
+
+
+Attempt 2:
+
+Let's analyze the statements:
+
+1. Homer says Zed and Betty are not the same. If Homer is a knight, then Zed and Betty must be different. If Homer is a knave, then Zed and Betty must be the same.
+
+2. Joe says that Zed could claim that Betty is a knave. If Joe is a knight, then Zed's statement must be true, which means Zed is telling the truth that Betty is a knave. If Joe is a knave, then Zed's statement must be false, which means Zed is lying and Betty is not a knave.
+
+3. Zed tells you that either Joe is a knight or Homer is a knave. If Zed is a knight, then his statement must be true. This means either Joe is a knight or Homer is a knave. If Zed is a knave, then his statement must be false, which means Joe is a knave and Homer is a knight.
+
+4. Betty says, “I and Homer are different.” If Betty is a knight, then her statement must be true, which means she and Homer are different. If Betty is a knave, then her statement must be false, which means she and Homer are the same.
+
+From the analysis, we can conclude:
+
+- If Betty is a knight, then Homer is a knave (from Betty's statement).
+- If Betty is a knight, then Zed is a knight (from Zed's statement).
+- If Betty is a knight, then Joe is a knave (from Zed's statement).
+- If Betty is a knight, then the statement "betty_is_knight & zed_is_knight & ~homer_is_knight & ~joe_is_knight" is true.
+
+Therefore, the solution is indeed:
+
+betty_is_knight & zed_is_knight & ~homer_is_knight & ~joe_is_knight
+
+
+Attempt 3:
+
+Let's analyze the statements:
+
+1. Homer says that Zed and Betty are not the same.
+   - If Homer is a knight, then Zed and Betty must be different. This is consistent with Betty's statement that she and Homer are different.
+   - If Homer is a knave, then Zed and Betty must be the same. This contradicts Betty's statement.
+
+2. Joe says that Zed could claim that Betty is a knave.
+   - If Joe is a knight, then Zed's statement is true. Zed cannot claim that Betty is a knave, because Betty would be a knight, and knights tell the truth. Therefore, Zed's statement is false, which means Joe is a knave.
+
+3. Zed tells you that either Joe is a knight or Homer is a knave.
+   - If Zed is a knight, then his statement is true. Since we already know Joe is a knave, Zed must be a knight.
+
+4. Betty says, “I and Homer are different.”
+   - If Betty is a knight, then her statement is true. This is consistent with Homer being a knave.
+
+Now, let's summarize the conclusions:
+
+- Betty is a knight.
+- Zed is a knight.
+- Homer is a knave.
+- Joe is a knave.
+
+So, the solution is:
+
+betty_is_knight & zed_is_knight & ~homer_is_knight & ~joe_is_knight
+
+
+Attempt 4:
+
+To solve this, let's analyze the statements:
+
+1. Homer says Zed and Betty are not the same. If Homer is a knight, then Zed and Betty must be different. If Homer is a knave, then Zed and Betty must be the same.
+
+2. Joe says that Zed could claim that Betty is a knave. If Joe is a knight, then Zed's statement must be true, meaning Zed thinks Betty is a knave. If Joe is a knave, then Zed's statement must be false, meaning Zed thinks Betty is a knight.
+
+3. Zed says that either Joe is a knight or Homer is a knave. If Zed is a knight, then Joe's statement must be true, which means Zed thinks Betty is a knave. If Zed is a knave, then Joe's statement must be false, which means Zed thinks Betty is a knight.
+
+4. Betty says, “I and Homer are different.” If Betty is a knight, then she and Homer must be different. If Betty is a knave, then she and Homer must be the same.
+
+Now, let's combine the information:
+
+- If Homer is a knight, then Zed and Betty must be different (from statement 1). If Homer is a knave, then Zed and Betty must be the same (from statement 1).
+- If Joe is a knight, then Zed thinks Betty is a knave (from statement 2). If Joe is a knave, then Zed thinks Betty is a knight (from statement 2).
+- If Zed is a knight, then Joe's statement must be true, meaning Zed thinks Betty is a knave. If Zed is a knave, then Joe's statement must be false, meaning Zed thinks Betty is a knight.
+- If Betty is a knight, then she and Homer must be different. If Betty is a knave, then she and Homer must be the same.
+
+From the statements, we can deduce the following:
+
+- If Homer is a knight, then Zed is a knave (because Zed and Betty must be different, and Zed cannot think Betty is a knight). This means Joe is a knave (because Joe's statement must be false, and Zed thinks Betty is a knave).
+- If Homer is a knave, then Zed and Betty must be the same. This means Zed is a knight (because Zed's statement must be true, and Zed thinks Betty is a knight). This means Joe is a knight (because Joe's statement must be true, and Zed thinks Betty is a knight).
+- If Betty is a knight, then she and Homer must be different. This means Homer is a knave (because Betty and Homer must be different, and Betty is a knight).
+
+Combining all the deductions, we get:
+
+betty_is_knight & zed_is_knight & ~homer_is_knight & ~joe_is_knight
+
+This solution satisfies all the statements, and we can conclude that:
+
+- Betty is a knight.
+- Zed is a knight.
+- Homer is a knave.
+- Joe is a knave.
+
+
+Attempt 5:
+
+To solve this problem, let's analyze the statements:
+
+1. Homer says that Zed and Betty are not the same. 
+   - If Homer is a knight, then Zed and Betty are indeed different.
+   - If Homer is a knave, then Zed and Betty are the same.
+
+2. Joe says that Zed could claim that Betty is a knave.
+   - If Joe is a knight, then Zed is telling the truth, and Betty is a knave.
+   - If Joe is a knave, then Zed is lying, and Betty is a knight.
+
+3. Zed tells you that either Joe is a knight or Homer is a knave.
+   - If Zed is a knight, then either Joe is a knight or Homer is a knave.
+   - If Zed is a knave, then Joe is a knight (because Zed is lying), and Homer is a knave.
+
+4. Betty says, “I and Homer are different.”
+   - If Betty is a knight, then she is telling the truth, and she and Homer are different.
+   - If Betty is a knave, then she is lying, and she and Homer are the same.
+
+Now, let's combine the information:
+
+- If Betty is a knight, then she and Homer are different (from statement 4).
+- If Betty is a knight, then Zed is a knight (because Zed is telling the truth that either Joe is a knight or Homer is a knave, and Joe is a knight).
+- If Betty is a knight, then Homer is a knave (because Betty and Homer are different).
+- If Betty is a knight, then Joe is a knight (because Joe says that Zed could claim that Betty is a knave, and Zed is a knight).
+
+So, we have the following solution:
+betty_is_knight & zed_is_knight & ~homer_is_knight & ~joe_is_knight
+
+

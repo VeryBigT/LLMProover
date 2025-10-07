@@ -2,100 +2,92 @@ Attempt 1:
 
 Let's analyze the statements:
 
-1. Rex claims that it's false that Zed is a knave.
-   - If Rex is a knight, then he is telling the truth, which means Zed is indeed a knave.
-   - If Rex is a knave, then he is lying, which means Zed is actually a knight.
+1. Rex claims that it's false that Zed is a knave. If Rex is a knight, then he must be telling the truth, which means Zed is not a knave. But if Rex is a knave, then he is lying, which means Zed is indeed a knave.
 
-2. Betty tells you that either Rex is a knight or Zed is a knave.
-   - This statement is true, regardless of whether Rex is a knight or Zed is a knave.
+2. Betty tells you that either Rex is a knight or Zed is a knave. If Betty is a knight, then she must be telling the truth, which means one of Rex or Zed must be a knight. If Betty is a knave, then she is lying, which means both Rex and Zed must be knaves.
 
-3. Zed tells you, “I could say that Rex is a knight.”
-   - If Zed is a knight, then he is telling the truth, which means he can indeed say that Rex is a knight.
-   - If Zed is a knave, then he is lying, which means he cannot say that Rex is a knight.
+3. Zed tells you, "I could say that Rex is a knight." If Zed is a knight, then he must be telling the truth, which means Rex is indeed a knight. If Zed is a knave, then he is lying, which means Rex is not a knight.
 
-From the analysis, we can conclude that:
+Now, let's combine the information:
 
-- Rex is a knight because if he were a knave, he would lie about Zed being a knave, but that would mean Zed is actually a knight, which is a contradiction.
-- Zed is a knight because he can say that Rex is a knight, which is a true statement.
-- Betty is a knight because she is telling the truth about Rex being a knight and Zed being a knight.
+- If Rex is a knight (from statement 1), then Zed is not a knave.
+- If Zed is a knight (from statement 3), then Rex is a knight.
+- If Betty is a knight (from statement 2), then Rex or Zed must be a knight.
 
-Therefore, the inhabitants are:
-- Rex: Knight
-- Betty: Knight
-- Zed: Knight
+Combining all the information, we can conclude that:
+
+- Rex is a knight (because if he is not, then Zed would be a knave, and Zed's statement would be false, which contradicts the fact that Zed is a knight).
+- Zed is a knight (because if he is not, then Rex would be a knave, and Rex's statement would be false, which contradicts the fact that Rex is a knight).
+- Betty is a knight (because if she is not, then both Rex and Zed would be knaves, but Zed's statement would be true, which contradicts the fact that Zed is a knight).
+
+Therefore, Rex, Betty, and Zed are all knights.
 
 
 Attempt 2:
 
-To determine the roles of Rex, Betty, and Zed, we'll analyze their statements.
+Let's break down the statements:
 
-1. Rex claims that it's false that Zed is a knave. 
-   - If Rex is a knight, then he's telling the truth, and Zed must be a knight (because a knight always tells the truth).
-   - If Rex is a knave, then he's lying, and Zed must be a knave (because a knave always lies).
+1. Rex claims that it's false that Zed is a knave.
+   - If Rex is a knight, he would be telling the truth, so Zed would indeed be a knave.
+   - But if Rex is a knight, then his statement "it's false that Zed is a knave" would be a lie, which means Zed would actually be a knight.
+   - So, if Rex is a knight, Zed would be a knight, and Rex's statement would be a lie, which means Rex is a knave.
+   - Therefore, Rex is a knave.
 
 2. Betty tells you that either Rex is a knight or Zed is a knave.
-   - If Betty is a knight, then she's telling the truth, and either Rex is a knight or Zed is a knave (this statement is true).
-   - If Betty is a knave, then she's lying, and both Rex and Zed must be knaves (because a knave always lies).
+   - Since we've already determined that Rex is a knave, this statement must be true.
+   - As a knave, Betty would be lying, but since the statement is true, it means that Zed is indeed a knight.
 
 3. Zed tells you, “I could say that Rex is a knight.”
-   - If Zed is a knight, then he's telling the truth, and he could indeed say that Rex is a knight (this statement is true).
-   - If Zed is a knave, then he's lying, and he couldn't say that Rex is a knight (because a knave always lies).
+   - If Zed is a knight, he would be telling the truth, which means Rex is indeed a knight.
+   - But we've already determined that Rex is a knave, so this statement would be a lie, which means Zed is actually a knave.
+   - Therefore, Zed is a knave.
 
-Now, let's combine the information:
+So, the inhabitants are:
 
-- If Zed is a knight, then he could say that Rex is a knight, which means Rex is indeed a knight.
-- If Zed is a knave, then he couldn't say that Rex is a knight, which means Rex is not a knight.
-- If Rex is not a knight (i.e., he's a knave), then Zed must be a knave (from statement 1).
-- If Rex is a knight, then Zed must be a knight (from statement 1).
-- Betty tells us that either Rex is a knight or Zed is a knave. Since Zed is a knight (from the analysis above), Rex must also be a knight.
-
-Therefore, the roles of the inhabitants are:
-
-- Rex: Knight
-- Betty: Knight
-- Zed: Knight
+- Rex: knave
+- Betty: knight
+- Zed: knave
 
 
 Attempt 3:
 
 Let's analyze the statements:
 
-1. Rex claims that it's false that Zed is a knave. If Rex is a knight, then Zed is indeed a knave. But if Rex is a knight, he must be telling the truth, so Zed cannot be a knave. Therefore, Rex is a knight.
+1. Rex claims that it's false that Zed is a knave. 
+   - If Rex is a knight, he would be telling the truth, so Zed must be a knight.
+   - If Rex is a knave, he would be lying, so Zed must be a knave.
 
-2. Betty says that either Rex is a knight or Zed is a knave. We already know that Rex is a knight, so Zed must be a knave.
+2. Betty tells you that either Rex is a knight or Zed is a knave.
+   - This statement is true, so either Rex is a knight or Zed is a knave.
 
-3. Zed says, "I could say that Rex is a knight." If Zed is a knight, then he is indeed telling the truth. In this case, he can say that Rex is a knight. However, if Zed is a knave, then he would say that Rex is not a knight, which contradicts our previous conclusion that Rex is a knight. Therefore, Zed is a knight.
+3. Zed tells you, “I could say that Rex is a knight.”
+   - If Zed is a knight, he would be telling the truth, so it's possible for him to say that Rex is a knight.
+   - If Zed is a knave, he would be lying, so he could not say that Rex is a knight.
 
-So, the inhabitants are:
-- Rex: Knight
-- Betty: Knave
-- Zed: Knight
+From statement 3, we can conclude that Zed is a knight.
+
+Now, let's look at statement 1. If Zed is a knight, then Rex must be a knight (from statement 1). However, statement 2 says that either Rex is a knight or Zed is a knave. Since we know Zed is a knight, statement 2 implies that Rex is a knight.
+
+Therefore, Rex is a knight.
 
 
 Attempt 4:
 
-Let's analyze the statements:
+To solve this puzzle, we need to analyze the statements given by each inhabitant.
 
 1. Rex claims that it's false that Zed is a knave. 
-   - If Rex is a knight, then Zed must be a knave. (But then Rex's statement is true, which contradicts the fact that it's false that Zed is a knave.)
-   - If Rex is a knave, then Zed must be a knight. (This is consistent with Rex's statement, since it's false that Zed is a knave.)
+   If Rex is a knight, then Zed must be a knave because a knight always tells the truth. However, if Zed is a knave, then the statement "it's false that Zed is a knave" is actually true, which means Zed is indeed a knave. This creates a contradiction, so Rex cannot be a knight.
 
-2. Betty tells you that either Rex is a knight or Zed is a knave.
-   - If Betty is a knight, then her statement must be true. (This means that either Rex is a knight or Zed is a knave.)
-   - If Betty is a knave, then her statement must be false. (This means that either Rex is not a knight or Zed is not a knave.)
+2. Betty tells you that either Rex is a knight or Zed is a knave. 
+   Since Rex is not a knight (as concluded from the previous point), Zed must be a knave.
 
-3. Zed tells you, “I could say that Rex is a knight.”
-   - If Zed is a knight, then his statement must be true. (This means that Zed could indeed say that Rex is a knight.)
-   - If Zed is a knave, then his statement must be false. (This means that Zed could not say that Rex is a knight.)
+3. Zed tells you, “I could say that Rex is a knight.” 
+   If Zed is a knave, then he would be lying, and it's impossible for him to say that he could say something true (i.e., that Rex is a knight). Therefore, Zed must be a knight.
 
-From Betty's statement, we know that either Rex is a knight or Zed is a knave. From Zed's statement, we know that Zed could say that Rex is a knight. This means that Zed must be a knight, since a knave cannot say that Rex is a knight.
-
-Now, let's go back to Rex's statement. We know that Rex is not a knave (since Zed is a knight). Therefore, Rex's statement must be true. This means that it's false that Zed is a knave, which is consistent with the fact that Zed is a knight.
-
-Therefore, the inhabitants are:
-- Rex: Knight
-- Betty: Knight
-- Zed: Knight
+So, the conclusions are:
+- Rex is a knave.
+- Betty is a knight (since she told the truth).
+- Zed is a knight (since he told the truth).
 
 
 Attempt 5:
@@ -103,25 +95,27 @@ Attempt 5:
 Let's analyze the statements:
 
 1. Rex claims that it's false that Zed is a knave. 
-   - If Rex is a knight, then he's telling the truth, which means Zed is not a knave.
-   - If Rex is a knave, then he's lying, which means Zed is actually a knave.
+   - If Rex is a knight, he would tell the truth, so Zed must be a knight.
+   - If Rex is a knave, he would lie, so Zed must be a knave.
 
 2. Betty tells you that either Rex is a knight or Zed is a knave.
-   - This statement is true, but it doesn't give us any information about Betty's role.
+   - If Betty is a knight, she would tell the truth, which means Rex is indeed a knight or Zed is a knave.
+   - If Betty is a knave, she would lie, which means Rex is not a knight and Zed is not a knave.
 
-3. Zed tells you, "I could say that Rex is a knight."
-   - If Zed is a knight, then he's telling the truth, which means it's possible for him to say that Rex is a knight.
-   - If Zed is a knave, then he's lying, which means he couldn't say that Rex is a knight.
+3. Zed tells you, “I could say that Rex is a knight.”
+   - If Zed is a knight, he would tell the truth, which means he could indeed say that Rex is a knight.
+   - If Zed is a knave, he would lie, which means he couldn't say that Rex is a knight.
 
-From Zed's statement, we can conclude that Zed is a knight. If Zed were a knave, he wouldn't be able to say that Rex is a knight.
+From statement 3, we know Zed is a knight because he could say that Rex is a knight.
 
-Now, let's go back to Rex's statement. Since Zed is a knight, Rex's statement that it's false that Zed is a knave is actually true. This means that Zed is not a knave.
+Now, let's look at statement 1. Since Zed is a knight, Rex must indeed be a knight.
 
-So, we can conclude that:
-- Rex is a knight.
-- Zed is a knight.
-- Betty's statement that either Rex is a knight or Zed is a knave is true, which means Betty is also a knight.
+Finally, let's look at statement 2. Since Betty told the truth that either Rex is a knight or Zed is a knave, and we know Zed is a knight, Betty must be a knight.
 
-Therefore, all three inhabitants, Rex, Betty, and Zed, are knights.
+So, the inhabitants are:
+
+- Rex: Knight
+- Betty: Knight
+- Zed: Knight
 
 

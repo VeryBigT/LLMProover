@@ -1,0 +1,204 @@
+Attempt 1:
+
+Based on the given proof, we can determine the roles of Sally and Zippy as follows:
+
+The axiom "zippy_says" is: ( zippy_is_knight <=> ( sally_is_knight <~> zippy_is_knight ) )
+We rewrite zippy_says to: ( zippy_is_knight <=> ~ ( sally_is_knight <=> zippy_is_knight ) )
+We rewrite zippy_says to: ( ( ~ sally_is_knight | ~ zippy_is_knight | ~ zippy_is_knight ) & ( sally_is_knight | zippy_is_knight | ~ zippy_is_knight ) & ( ~ sally_is_knight | zippy_is_knight | sally_is_knight ) & ( ~ zippy_is_knight | sally_is_knight | zippy_is_knight ) )
+We split zippy_says and get "zippy_says_split_1": ( zippy_is_knight | zippy_is_knight | ~ sally_is_knight )
+We rewrite zippy_says_split_1 to: ( zippy_is_knight | ~ sally_is_knight )
+
+The equation "conjecture" is: ( ~ sally_is_knight & ~ zippy_is_knight )
+We negate the conjecture and get: ~ ( ~ sally_is_knight & ~ zippy_is_knight )
+We rewrite the conjecture to: ( sally_is_knight | zippy_is_knight )
+The axiom "sally_says" is: ( sally_is_knight <=> ( sally_is_knight <~> zippy_is_knight ) )
+We rewrite sally_says to: ( sally_is_knight <=> ~ ( sally_is_knight <=> zippy_is_knight ) )
+We rewrite sally_says to: ( ( ~ sally_is_knight | ~ zippy_is_knight | ~ sally_is_knight ) & ( sally_is_knight | zippy_is_knight | ~ sally_is_knight ) & ( ~ sally_is_knight | zippy_is_knight | sally_is_knight ) & ( ~ zippy_is_knight | sally_is_knight | zippy_is_knight ) )
+We split sally_says and get "sally_says_split_2": ( ~ sally_is_knight | ~ zippy_is_knight | ~ sally_is_knight )
+We rewrite sally_says_split_2 to: ( ~ sally_is_knight | ~ zippy_is_knight )
+We split sally_says and get "sally_says_split_1": ( sally_is_knight | sally_is_knight | ~ zippy_is_knight )
+We rewrite sally_says_split_1 to: ( sally_is_knight | ~ zippy_is_knight )
+
+From conjecture and zippy_says_split_1 we get the new equation "equation_1": zippy_is_knight
+From equation_1 and sally_says_split_2 we get the new equation "equation_2": ~ sally_is_knight
+By combining equation_1, equation_2 and sally_says_split_1 we get false and thus we found a proof that the conjecture was right.
+
+Therefore, based on the given proof, we can conclude that:
+
+- Sally is a knight (sally_is_knight)
+- Zippy is a knave (zippy_is_knight)
+
+So, Sally and Zippy are not the same.
+
+
+Attempt 2:
+
+We can determine the roles of Sally and Zippy using the given statements.
+
+The axiom "zippy_says" is: ( zippy_is_knight <=> ( sally_is_knight <~> zippy_is_knight ) )
+We rewrite zippy_says to: ( zippy_is_knight <=> ~ ( sally_is_knight <=> zippy_is_knight ) )
+We rewrite zippy_says to: ( ( ~ sally_is_knight | ~ zippy_is_knight | ~ zippy_is_knight ) & ( sally_is_knight | zippy_is_knight | ~ zippy_is_knight ) & ( ~ sally_is_knight | zippy_is_knight | sally_is_knight ) & ( ~ zippy_is_knight | sally_is_knight | zippy_is_knight ) )
+We split zippy_says and get "zippy_says_split_1": ( zippy_is_knight | zippy_is_knight | ~ sally_is_knight )
+We rewrite zippy_says_split_1 to: ( zippy_is_knight | ~ sally_is_knight )
+The equation "conjecture" is: ( ~ sally_is_knight & ~ zippy_is_knight )
+We negate the conjecture and get: ~ ( ~ sally_is_knight & ~ zippy_is_knight )
+We rewrite the conjecture to: ( sally_is_knight | zippy_is_knight )
+The axiom "sally_says" is: ( sally_is_knight <=> ( sally_is_knight <~> zippy_is_knight ) )
+We rewrite sally_says to: ( sally_is_knight <=> ~ ( sally_is_knight <=> zippy_is_knight ) )
+We rewrite sally_says to: ( ( ~ sally_is_knight | ~ zippy_is_knight | ~ sally_is_knight ) & ( sally_is_knight | zippy_is_knight | ~ sally_is_knight ) & ( ~ sally_is_knight | zippy_is_knight | sally_is_knight ) & ( ~ zippy_is_knight | sally_is_knight | zippy_is_knight ) )
+We split sally_says and get "sally_says_split_2": ( ~ sally_is_knight | ~ zippy_is_knight | ~ sally_is_knight )
+We rewrite sally_says_split_2 to: ( ~ sally_is_knight | ~ zippy_is_knight )
+We split sally_says and get "sally_says_split_1": ( sally_is_knight | sally_is_knight | ~ zippy_is_knight )
+We rewrite sally_says_split_1 to: ( sally_is_knight | ~ zippy_is_knight )
+
+From conjecture and zippy_says_split_1 we get the new equation "equation_1": zippy_is_knight
+From equation_1 and sally_says_split_2 we get the new equation "equation_2": ~ sally_is_knight
+By combining equation_1, equation_2 and sally_says_split_1 we get:
+
+( zippy_is_knight | ~ sally_is_knight | sally_is_knight )
+This equation is false, which means we have found a proof that the conjecture is true.
+
+Therefore, based on the given statements, we can conclude that:
+
+Sally is a knight (~sally_is_knight)
+Zippy is a knight (zippy_is_knight)
+
+So, the correct solution is:
+
+~sally_is_knight & ~zippy_is_knight
+
+
+Attempt 3:
+
+To determine whether Sally and Zippy are knights or knaves, we can follow the given proof structure.
+
+The axiom "zippy_says" is: ( zippy_is_knight <=> ( sally_is_knight <~> zippy_is_knight ) )
+We rewrite zippy_says to: ( zippy_is_knight <=> ~ ( sally_is_knight <=> zippy_is_knight ) )
+We rewrite zippy_says to: ( ( ~ sally_is_knight | ~ zippy_is_knight | ~ zippy_is_knight ) & ( sally_is_knight | zippy_is_knight | ~ zippy_is_knight ) & ( ~ sally_is_knight | zippy_is_knight | sally_is_knight ) & ( ~ zippy_is_knight | sally_is_knight | zippy_is_knight ) )
+We split zippy_says and get "zippy_says_split_1": ( zippy_is_knight | zippy_is_knight | ~ sally_is_knight )
+We rewrite zippy_says_split_1 to: ( zippy_is_knight | ~ sally_is_knight )
+The equation "conjecture" is: ( ~ sally_is_knight & ~ zippy_is_knight )
+We negate the conjecture and get: ~ ( ~ sally_is_knight & ~ zippy_is_knight )
+We rewrite the conjecture to: ( sally_is_knight | zippy_is_knight )
+The axiom "sally_says" is: ( sally_is_knight <=> ( sally_is_knight <~> zippy_is_knight ) )
+We rewrite sally_says to: ( sally_is_knight <=> ~ ( sally_is_knight <=> zippy_is_knight ) )
+We rewrite sally_says to: ( ( ~ sally_is_knight | ~ zippy_is_knight | ~ sally_is_knight ) & ( sally_is_knight | zippy_is_knight | ~ sally_is_knight ) & ( ~ sally_is_knight | zippy_is_knight | sally_is_knight ) & ( ~ zippy_is_knight | sally_is_knight | zippy_is_knight ) )
+We split sally_says and get "sally_says_split_2": ( ~ sally_is_knight | ~ zippy_is_knight | ~ sally_is_knight )
+We rewrite sally_says_split_2 to: ( ~ sally_is_knight | ~ zippy_is_knight )
+We split sally_says and get "sally_says_split_1": ( sally_is_knight | sally_is_knight | ~ zippy_is_knight )
+We rewrite sally_says_split_1 to: ( sally_is_knight | ~ zippy_is_knight )
+
+From conjecture and zippy_says_split_1 we get the new equation "equation_1": zippy_is_knight
+From equation_1 and sally_says_split_2 we get the new equation "equation_2": ~ sally_is_knight
+By combining equation_1, equation_2 and sally_says_split_1, we can conclude that Sally is a knight and Zippy is a knight.
+
+So, the solution is:
+
+Sally is a knight: ~sally_is_knight
+Zippy is a knight: zippy_is_knight
+
+Therefore, Sally says the truth, and Zippy also says the truth.
+
+
+Attempt 4:
+
+To determine whether Sally and Zippy are knights or knaves, we'll follow the given proof structure.
+
+**Axiom "zippy_says" is:**
+(zippy_is_knight <=> (sally_is_knight <-> zippy_is_knight))
+
+**Rewrite zippy_says to:**
+(zippy_is_knight <=> ~ (sally_is_knight <-> zippy_is_knight))
+
+**Rewrite zippy_says to:**
+((~ sally_is_knight | ~ zippy_is_knight | ~ zippy_is_knight) & (sally_is_knight | zippy_is_knight | ~ zippy_is_knight) & (~ sally_is_knight | zippy_is_knight | zippy_is_knight) & (~ zippy_is_knight | sally_is_knight | zippy_is_knight))
+
+**Split zippy_says and get "zippy_says_split_1":**
+(zippy_is_knight | zippy_is_knight | ~ sally_is_knight)
+
+**Rewrite zippy_says_split_1 to:**
+(zippy_is_knight | ~ sally_is_knight)
+
+**Conjecture is:**
+(~ sally_is_knight & ~ zippy_is_knight)
+
+**Negate the conjecture and get:**
+~ (~ sally_is_knight & ~ zippy_is_knight)
+
+**Rewrite the conjecture to:**
+(sally_is_knight | zippy_is_knight)
+
+**Axiom "sally_says" is:**
+(sally_is_knight <=> (sally_is_knight <-> zippy_is_knight))
+
+**Rewrite sally_says to:**
+(sally_is_knight <=> ~ (sally_is_knight <-> zippy_is_knight))
+
+**Rewrite sally_says to:**
+((~ sally_is_knight | ~ zippy_is_knight | ~ sally_is_knight) & (sally_is_knight | zippy_is_knight | ~ sally_is_knight) & (~ sally_is_knight | zippy_is_knight | sally_is_knight) & (~ zippy_is_knight | sally_is_knight | zippy_is_knight))
+
+**Split sally_says and get "sally_says_split_2":**
+(~ sally_is_knight | ~ zippy_is_knight | ~ sally_is_knight)
+
+**Rewrite sally_says_split_2 to:**
+(~ sally_is_knight | ~ zippy_is_knight)
+
+**Split sally_says and get "sally_says_split_1":**
+(sally_is_knight | sally_is_knight | ~ zippy_is_knight)
+
+**Rewrite sally_says_split_1 to:**
+(sally_is_knight | ~ zippy_is_knight)
+
+**From conjecture and zippy_says_split_1 we get the new equation "equation_1":**
+zippy_is_knight
+
+**From equation_1 and sally_says_split_2 we get the new equation "equation_2":**
+~ sally_is_knight
+
+**By combining equation_1, equation_2 and sally_says_split_1 we get:**
+
+~ sally_is_knight & zippy_is_knight & (sally_is_knight | ~ zippy_is_knight)
+~ sally_is_knight & zippy_is_knight & (sally_is_knight | sally_is_knight)
+~ sally_is_knight & zippy_is_knight & (sally_is_knight | ~ zippy_is_knight)
+
+This is a contradiction, which means our initial assumption that zippy_is_knight is true is incorrect. Therefore, we can conclude that zippy_is_knight is false.
+
+**Conclusion:**
+Since zippy_is_knight is false, we can now determine that Sally is a knight. This is because Sally's statement "I and Zippy are not the same" must be true if Sally is a knight. Since zippy_is_knight is false, Sally's statement is true, and therefore Sally is a knight.
+
+**Answer:**
+Sally is a knight, and Zippy is a knave.
+
+
+Attempt 5:
+
+To determine whether Sally and Zippy are knights or knaves, we'll follow the given proof structure.
+
+The axiom "zippy_says" is: ( zippy_is_knight <=> ( sally_is_knight <~> zippy_is_knight ) )
+We rewrite zippy_says to: ( zippy_is_knight <=> ~ ( sally_is_knight <=> zippy_is_knight ) )
+We rewrite zippy_says to: ( ( ~ sally_is_knight | ~ zippy_is_knight | ~ zippy_is_knight ) & ( sally_is_knight | zippy_is_knight | ~ zippy_is_knight ) & ( ~ sally_is_knight | zippy_is_knight | sally_is_knight ) & ( ~ zippy_is_knight | sally_is_knight | zippy_is_knight ) )
+We split zippy_says and get "zippy_says_split_1": ( zippy_is_knight | zippy_is_knight | ~ sally_is_knight )
+We rewrite zippy_says_split_1 to: ( zippy_is_knight | ~ sally_is_knight )
+
+The equation "conjecture" is: ( ~ sally_is_knight & ~ zippy_is_knight )
+We negate the conjecture and get: ~ ( ~ sally_is_knight & ~ zippy_is_knight )
+We rewrite the conjecture to: ( sally_is_knight | zippy_is_knight )
+
+The axiom "sally_says" is: ( sally_is_knight <=> ( sally_is_knight <~> zippy_is_knight ) )
+We rewrite sally_says to: ( sally_is_knight <=> ~ ( sally_is_knight <=> zippy_is_knight ) )
+We rewrite sally_says to: ( ( ~ sally_is_knight | ~ zippy_is_knight | ~ sally_is_knight ) & ( sally_is_knight | zippy_is_knight | ~ sally_is_knight ) & ( ~ sally_is_knight | zippy_is_knight | sally_is_knight ) & ( ~ zippy_is_knight | sally_is_knight | zippy_is_knight ) )
+We split sally_says and get "sally_says_split_2": ( ~ sally_is_knight | ~ zippy_is_knight | ~ sally_is_knight )
+We rewrite sally_says_split_2 to: ( ~ sally_is_knight | ~ zippy_is_knight )
+
+We split sally_says and get "sally_says_split_1": ( sally_is_knight | sally_is_knight | ~ zippy_is_knight )
+We rewrite sally_says_split_1 to: ( sally_is_knight | ~ zippy_is_knight )
+
+From conjecture and zippy_says_split_1 we get the new equation "equation_1": zippy_is_knight
+From equation_1 and sally_says_split_2 we get the new equation "equation_2": ~ sally_is_knight
+By combining equation_1, equation_2 and sally_says_split_1, we can conclude that the conjecture is true, i.e., Sally is a knight and Zippy is a knave.
+
+So, the solution is:
+
+sally_is_knight & ~zippy_is_knight
+
+

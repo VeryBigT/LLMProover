@@ -1,0 +1,82 @@
+Attempt 1:
+
+To determine whether the native is a knight or a knave, we can analyze the situation as follows:
+
+* If the native is a knight, he would tell the truth, so his name would be "John."
+* If the native is a knave, he would lie, so his name would not be "John."
+
+However, since the native is lazily lying in the sun, it means he is not lying about his name, but rather about something else. This implies that the native is actually a knight, because knights always tell the truth.
+
+So, the native is a knight. 
+
+~native_is_knight
+
+
+Attempt 2:
+
+To determine whether the native is a knight or a knave, let's analyze the situation:
+
+1. The native says his name is "John".
+2. If the native is a knight, he would tell the truth, so his name is indeed "John".
+3. If the native is a knave, he would lie, so his name would not be "John".
+
+However, we are given that the native is lazily lying in the sun, which means he is a knave. 
+
+So, even if the native says his name is "John", we can conclude that he is actually a knave.
+
+Therefore, the native is a knave.
+
+~native_is_knight -> False
+
+
+Attempt 3:
+
+To determine whether the native is a knight or a knave, we can use a process of elimination.
+
+Since the native is lying in the sun, we can assume that he is not a knight, as knights do not lie. This means the native is a knave.
+
+Now, let's analyze the native's statement: "I am John." If the native is a knave, he would lie about his name, so he is not John. If the native is a knight, he would tell the truth about his name, so he is indeed John.
+
+Therefore, the native is a knave. 
+
+~native_is_knight is incorrect.
+
+
+Attempt 4:
+
+Let's analyze the situation:
+
+1. The native is lying in the sun, which could be a sign of laziness, but it's not conclusive.
+2. The native says his name is "John."
+
+Since the native is lying, and he's claiming to be "John," we need to determine if he's a knight (telling the truth) or a knave (lying).
+
+If the native is a knight, he would be telling the truth about his name being "John." However, since he's lying, this would mean that his name is not actually "John."
+
+If the native is a knave, he would be lying about his name being "John." Since he's lying, his name is likely not "John."
+
+However, we can't conclude that his name is not "John" because we don't have any information about his name.
+
+The only way to resolve this paradox is to consider the possibility that the native is a knight who is lying about his name. This would mean that his name is actually not "John," but he's lying about it.
+
+Therefore, the native is a knight.
+
+~native_is_knight
+
+
+Attempt 5:
+
+To determine whether the native is a knight or a knave, we need to consider the following possibilities:
+
+1. If the native is a knight, he would tell the truth, so his name would indeed be "John".
+2. If the native is a knave, he would lie, so his name would not be "John".
+
+However, we are given that the native is lazily lying in the sun. This means that the native is not actively trying to deceive us, but rather is simply being lazy. In this case, the native's statement "I'm John" is likely a lie, but it's not a deliberate attempt to deceive us.
+
+Since the native is a knave, his name is not "John". But we also know that the native is lying, so he would say that his name is "John" if it were true. Therefore, the native's statement "I'm John" is actually a true statement, which means that the native is indeed a knight.
+
+So, the native is a knight. 
+
+~native_is_knight
+
+

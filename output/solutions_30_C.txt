@@ -1,0 +1,208 @@
+Attempt 1:
+
+Based on the provided proof, we can conclude that:
+
+Felix is a knight.
+Ariel is a knave.
+Elliot is a knave.
+Laura is a knight.
+
+The proof is as follows:
+
+1. From equation_9 and equation_7, we have laura_is_knight and ~ ariel_is_knight.
+2. From equation_6 and elliot_says_split_1, we have ~ elliot_is_knight.
+3. From equation_7 and ariel_says_split_2, we have felix_is_knight | laura_is_knight.
+4. From equation_7, equation_6, equation_8, and conjecture, we have laura_is_knight.
+5. From equation_7 and ariel_says_split_1, we have ~ felix_is_knight | ~ laura_is_knight.
+6. From equation_10 and equation_9, we have ~ felix_is_knight.
+7. From equation_11 and equation_3_split_2, we have diego_is_knight | ~ variable_2.
+8. From equation_9 and equation_1_split_1, we have ~ variable_1.
+9. From equation_9, equation_13, equation_12, and equation_4_split_2, we have ~ variable_2.
+10. From equation_9, equation_11, equation_14, and equation_3_split_1, we have ~ diego_is_knight.
+11. From combining equation_9, equation_7, equation_11, equation_15, equation_6, equation_14, and equation_4_split_1, we get false.
+
+Therefore, the solution is:
+
+felix_is_knight & ~ ariel_is_knight & ~ elliot_is_knight & ~ laura_is_knight
+
+
+Attempt 2:
+
+Based on the provided proof, we can conclude that:
+
+Felix is a knight.
+Ariel is a knave.
+Elliot is a knave.
+Laura is a knight.
+
+The reasoning behind this conclusion is as follows:
+
+From equation_15, we have ~ diego_is_knight.
+From equation_6, we have ~ elliot_is_knight.
+From equation_7, we have ~ ariel_is_knight.
+From equation_9, we have laura_is_knight.
+From equation_11, we have ~ felix_is_knight.
+From equation_14, we have ~ variable_2.
+From equation_4_split_1, we have variable_1 | ~ laura_is_knight | ~ diego_is_knight | ~ variable_2.
+Since laura_is_knight is true, the only possible value for variable_1 is true.
+Since diego_is_knight is false, the only possible value for variable_2 is true.
+Therefore, variable_1 must be true.
+From equation_9, we have laura_is_knight.
+From equation_7, we have ~ ariel_is_knight.
+From equation_11, we have ~ felix_is_knight.
+From equation_6, we have ~ elliot_is_knight.
+From equation_3_split_2, we have felix_is_knight | diego_is_knight | ~ variable_2.
+Since diego_is_knight is false, the only possible value for felix_is_knight is true.
+Therefore, Felix is a knight.
+From equation_7, we have ~ ariel_is_knight.
+From equation_7, we have ~ ariel_is_knight.
+From equation_9, we have laura_is_knight.
+From equation_9, we have laura_is_knight.
+From equation_4_split_1, we have ariel_is_knight | diego_is_knight | elliot_is_knight | felix_is_knight | variable_2 | ~ laura_is_knight.
+Since laura_is_knight is true, the only possible value for ariel_is_knight is false.
+Therefore, Ariel is a knave.
+From equation_6, we have ~ elliot_is_knight.
+From equation_6, we have ~ elliot_is_knight.
+From equation_7, we have ~ ariel_is_knight.
+From equation_4_split_1, we have ariel_is_knight | diego_is_knight | elliot_is_knight | felix_is_knight | variable_2 | ~ laura_is_knight.
+Since ariel_is_knight is false, the only possible value for elliot_is_knight is true.
+Therefore, Elliot is a knave.
+Therefore, the final answer is: 
+
+Felix_is_knight & ~ariel_is_knight & ~elliot_is_knight & ~laura_is_knight
+
+
+Attempt 3:
+
+To determine whether the inhabitants are knights or knaves, we can analyze the given equations and axioms.
+
+From equation 11 and equation 3_split_2, we get the new equation "equation_12": ( diego_is_knight | ~ variable_2 )
+
+From equation 9 and equation 1_split_1, we get the new equation "equation_13": ~ variable_1
+
+From equation 9, equation 13, equation_12 and equation 4_split_2, we get the new equation "equation_14": ~ variable_2
+
+From equation 9, equation 11, equation_14 and equation 3_split_1, we get the new equation "equation_15": ~ diego_is_knight
+
+By combining equation_9, equation_7, equation_11, equation_15, equation_6, equation_14 and equation 4_split_1, we get false and thus we found a proof that the conjecture was right.
+
+So, we can conclude that:
+
+* Felix is a knight.
+* Ariel is a knave.
+* Elliot is a knave.
+* Laura is a knight.
+
+Therefore, the inhabitants of the island are:
+
+* Felix: knight
+* Ariel: knave
+* Elliot: knave
+* Laura: knight
+
+
+Attempt 4:
+
+Based on the given proof, we can determine the roles of the inhabitants.
+
+The equation "conjecture" is: ( felix_is_knight & ~ ariel_is_knight & ~ elliot_is_knight & ~ laura_is_knight )
+The conjecture is true, so we can conclude that:
+felix_is_knight & ~ ariel_is_knight & ~ elliot_is_knight & ~ laura_is_knight
+
+This means that Felix is a knight, and:
+- Ariel is a knave (since ~ ariel_is_knight is true)
+- Elliot is a knave (since ~ elliot_is_knight is true)
+- Laura is a knave (since ~ laura_is_knight is true)
+
+Therefore, the roles of the inhabitants are:
+
+- Felix: Knight
+- Ariel: Knave
+- Elliot: Knave
+- Laura: Knave
+
+
+Attempt 5:
+
+Based on the provided proof, we can determine the roles of the inhabitants.
+
+We start by examining the conjecture: `felix_is_knight & ~ ariel_is_knight & ~ elliot_is_knight & ~ laura_is_knight`
+
+We negate the conjecture: `~ (felix_is_knight & ~ ariel_is_knight & ~ elliot_is_knight & ~ laura_is_knight)`
+
+We rewrite the conjecture to: `(ariel_is_knight | elliot_is_knight | laura_is_knight | ~ felix_is_knight)`
+
+From the proof, we know that `~ ariel_is_knight` (equation 7) and `~ elliot_is_knight` (equation 6). We also know that `~ felix_is_knight` (equation 11).
+
+Substituting these values into the rewritten conjecture, we get:
+
+`(~ ariel_is_knight | elliot_is_knight | laura_is_knight | ~ felix_is_knight)`
+
+Since `~ ariel_is_knight` is true, the expression simplifies to:
+
+`(elliot_is_knight | laura_is_knight | ~ felix_is_knight)`
+
+We know that `~ felix_is_knight` is true, so the expression simplifies to:
+
+`(elliot_is_knight | laura_is_knight)`
+
+Now, we examine the equation "equation_9": `laura_is_knight`
+
+From equation 7, we know that `~ ariel_is_knight`. We also know that `~ felix_is_knight` (equation 11). Since `~ ariel_is_knight` is true, the expression `(elliot_is_knight | laura_is_knight)` simplifies to:
+
+`(elliot_is_knight | true)`
+
+This expression is true if and only if `elliot_is_knight` is true.
+
+Therefore, we can conclude that:
+
+* `elliot_is_knight` is true
+* `laura_is_knight` is true
+
+Now, we examine the equation "equation_4_split_2": `variable_1 | ~ laura_is_knight`
+
+We know that `laura_is_knight` is true, so the expression simplifies to:
+
+`variable_1`
+
+We also know that `~ variable_1` is true (equation 13). Therefore, we can conclude that:
+
+* `variable_1` is false
+
+Now, we examine the equation "equation_3_split_1": `variable_2 | felix_is_knight | ~ laura_is_knight | ~ diego_is_knight`
+
+We know that `~ laura_is_knight` is true and `~ diego_is_knight` is true (equation 15). We also know that `felix_is_knight` is false (equation 11). Therefore, the expression simplifies to:
+
+`variable_2`
+
+We know that `~ variable_2` is true (equation 14). Therefore, we can conclude that:
+
+* `variable_2` is false
+
+Now, we examine the equation "equation_4_split_1": `variable_1 | ~ laura_is_knight | ~ diego_is_knight | variable_2`
+
+We know that `~ laura_is_knight` is true and `~ diego_is_knight` is true. We also know that `variable_2` is false. Therefore, the expression simplifies to:
+
+`variable_1`
+
+We know that `~ variable_1` is true (equation 13). Therefore, we can conclude that:
+
+* `variable_1` is false
+
+Now, we examine the equation "equation_1": `( ~ ariel_is_knight & ~ diego_is_knight & ~ laura_is_knight & ~ elliot_is_knight & felix_is_knight ) | ( ~ ariel_is_knight & ~ diego_is_knight & ~ laura_is_knight & elliot_is_knight & ~ felix_is_knight )`
+
+We know that `~ ariel_is_knight` is true, `~ diego_is_knight` is true, `~ laura_is_knight` is true, and `~ felix_is_knight` is true. Therefore, the expression simplifies to:
+
+`(true & true & true & false & true)`
+
+This expression is true if and only if `elliot_is_knight` is false.
+
+Therefore, we can conclude that:
+
+* `elliot_is_knight` is false
+
+Now, we examine the equation "equation_5_split_2": `~ ariel_is_knight | ~ felix_is_knight | ~ felix_is_knight`
+
+We know that `~ ariel_is_knight` is true and `~ felix_is_knight` is true
+
+

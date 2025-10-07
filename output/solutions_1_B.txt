@@ -1,0 +1,130 @@
+Attempt 1:
+
+Let's break it down:
+
+1. Zoey says Mel is a knave. If Zoey is a knight, she would always tell the truth, so Mel is indeed a knave.
+2. Mel says neither Zoey nor he is a knave. If Mel is a knight, he would tell the truth, so both Zoey and Mel would be knights. However, we know Mel is a knave, so this statement is false.
+3. Since Mel's statement is false, Mel must be a knave. As a knave, Mel would lie about both Zoey and himself being knights. This means Mel is actually a knave.
+4. Since Mel is a knave, his statement "Neither Zoey nor I are knaves" is false. Therefore, at least one of them must be a knave. Since we already know Mel is a knave, Zoey must be the other knave.
+
+Now, let's summarize the solution:
+
+- `zoey_is_knight` is false, because Zoey is a knave.
+- `~mel_is_knight` is true, because Mel is indeed a knave.
+
+Combining these two, we get: `zoey_is_knight & ~mel_is_knight`
+
+
+Attempt 2:
+
+To solve this, let's analyze the statements:
+
+1. Zoey says Mel is a knave. If Zoey is a knight, then Mel is indeed a knave. If Zoey is a knave, then Mel is a knight.
+2. Mel says neither Zoey nor Mel are knaves. If Mel is a knight, then Mel is telling the truth, which means both Zoey and Mel are knights. But this contradicts Zoey's statement that Mel is a knave. So, Mel cannot be a knight.
+
+Therefore, Mel is a knave. As Mel is a knave, his statement "Neither Zoey nor I are knaves" is a lie. This means that at least one of them is a knave.
+
+Now, let's analyze Zoey's statement. Since Mel is a knave, Zoey's statement "Mel is a knave" must be true. This means that Zoey is a knight.
+
+So, the solution is:
+
+zoey_is_knight & ~mel_is_knight
+
+This means Zoey is a knight, and Mel is a knave.
+
+
+Attempt 3:
+
+To solve this, let's analyze the statements:
+
+1. Zoey says Mel is a knave.
+2. Mel says neither Zoey nor Mel are knaves.
+
+If Zoey is a knight (tells the truth), then Mel must indeed be a knave (because Mel says so).
+
+However, if Mel is a knight (tells the truth), then Mel cannot say that neither Zoey nor Mel are knaves, because that would mean Mel is a knave, which contradicts the fact that Mel is a knight.
+
+So, we can conclude that:
+
+- If Zoey is a knight, Mel is a knave.
+- If Mel is a knight, then Mel's statement cannot be true, which means Mel must be a knave.
+
+Therefore, the solution is:
+
+zoey_is_knight & ~mel_is_knight
+
+This expression says: "Zoey is a knight and Mel is not a knight."
+
+
+Attempt 4:
+
+To solve this, let's analyze the statements:
+
+1. Zoey says Mel is a knave.
+2. Mel says neither Zoey nor Mel are knaves.
+
+If Zoey is a knight, then she always tells the truth. So, if Zoey is a knight, Mel must be a knave, because Mel says neither Zoey nor Mel are knaves, and if Mel were a knight, Mel would also tell the truth, which would mean neither Zoey nor Mel are knaves, but that's a contradiction.
+
+On the other hand, if Zoey is a knave, then she lies, and Mel's statement that neither Zoey nor Mel are knaves is actually true. But if Mel is a knight, then Mel would tell the truth, which would mean Mel is indeed a knight, and Mel's statement that neither Zoey nor Mel are knaves is true.
+
+However, if Mel is a knave, then Mel lies, and Mel's statement that neither Zoey nor Mel are knaves is actually false, which means at least one of them (either Zoey or Mel) is a knave.
+
+Now, let's summarize the possible cases:
+
+- If Zoey is a knight, then Mel is a knave, and Mel's statement is false.
+- If Zoey is a knave, then Mel is a knight, and Mel's statement is true.
+
+From these cases, we can conclude that:
+
+- If Zoey is a knight, then Mel is a knave, and Mel's statement is false. (Zoey is a knight & Mel is a knave)
+- If Zoey is a knave, then Mel is a knight, and Mel's statement is true. (Zoey is a knave & ~Mel is a knight)
+
+Since we know that Mel says neither Zoey nor Mel are knaves, we can conclude that:
+
+Zoey is a knight & ~Mel is a knight
+
+This is the solution.
+
+
+Attempt 5:
+
+Let's break down the statements:
+
+1. Zoey says Mel is a knave.
+   - If Zoey is a knight (tells the truth), then Mel must be a knave.
+   - If Zoey is a knave (lies), then Mel must be a knight.
+
+2. Mel says, "Neither Zoey nor I are knaves."
+   - If Mel is a knight (tells the truth), then:
+     - Zoey must be a knight (because Mel says so).
+     - Mel must be a knight (because Mel says so).
+   - If Mel is a knave (lies), then:
+     - Zoey must be a knave (because Mel says so).
+     - Mel must be a knave (because Mel says so).
+
+Now, let's analyze the possibilities:
+
+**Case 1: Zoey is a knight and Mel is a knave.**
+- Mel is a knave, so Mel's statement is false.
+- Zoey is a knight, so Zoey's statement about Mel being a knave is true.
+- However, this contradicts Mel's statement that neither Zoey nor he is a knave.
+
+**Case 2: Zoey is a knight and Mel is a knight.**
+- Both Zoey and Mel are knights, so their statements are true.
+- This satisfies both statements: Zoey says Mel is a knave (false, since Mel is a knight), and Mel says neither Zoey nor he is a knave (true, since both are knights).
+
+**Case 3: Zoey is a knave and Mel is a knight.**
+- Mel is a knight, so Mel's statement is true.
+- Zoey is a knave, so Zoey's statement about Mel being a knave is false.
+- However, this contradicts Mel's statement that neither Zoey nor he is a knave.
+
+**Case 4: Zoey is a knave and Mel is a knave.**
+- Mel is a knave, so Mel's statement is false.
+- Zoey is a knave, so Zoey's statement about Mel being a knave is true.
+- However, this contradicts Mel's statement that neither Zoey nor he is a knave.
+
+From the analysis, we can conclude that the solution is:
+
+zoey_is_knight & ~mel_is_knight
+
+

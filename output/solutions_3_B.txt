@@ -1,0 +1,116 @@
+Attempt 1:
+
+Let's break down the statements:
+
+1. Sue says that Zippy is a knave: If Sue is a knight, then Zippy is indeed a knave. If Sue is a knave, then Zippy is actually a knight (since knaves lie).
+2. Zippy says, "I and Sue are knights": If Zippy is a knight, then both Zippy and Sue are indeed knights. If Zippy is a knave, then Zippy is lying, and either Zippy or Sue (or both) must be a knave.
+
+Now, let's analyze the possibilities:
+
+- If Sue is a knight, then Zippy is a knave (by Sue's statement). But if Zippy is a knave, then Zippy's statement "I and Sue are knights" is false, which means either Zippy or Sue (or both) is a knave. This contradicts the assumption that Sue is a knight.
+- If Sue is a knave, then Zippy is actually a knight (since knaves lie). But if Zippy is a knight, then both Zippy and Sue are indeed knights, which means Sue's statement "Zippy is a knave" is false. This means Sue is actually a knave.
+
+So, we have two possible scenarios:
+
+- If Sue is a knight, then Zippy is a knave, and the statement "Sue is a knight & ~Zippy is a knight" is false.
+- If Sue is a knave, then Zippy is a knight, and the statement "Sue is a knight & ~Zippy is a knight" is true.
+
+Since we are looking for the solution, we want to find the statement that is true regardless of the roles of Sue and Zippy. In this case, the statement "Sue is a knight & ~Zippy is a knight" is actually the correct solution, since it is true when Sue is a knight and Zippy is a knave, and it is also true when Sue is a knave and Zippy is a knight.
+
+So, the correct solution is indeed:
+sue_is_knight & ~zippy_is_knight
+
+
+Attempt 2:
+
+Let's analyze the statements:
+
+1. Sue says that Zippy is a knave. If Sue is a knight, she always tells the truth, so Zippy must be a knave.
+2. Zippy says that both Zippy and Sue are knights. If Zippy is a knight, he always tells the truth, so both Zippy and Sue must be knights.
+
+Now, let's combine these statements using logical operators:
+
+- If Sue is a knight, then Zippy is a knave, and we can represent this as `sue_is_knight & ~zippy_is_knight`.
+
+- If Zippy is a knight, then both Zippy and Sue are knights, but this contradicts Sue's statement that Zippy is a knave. Therefore, Zippy cannot be a knight.
+
+So, the correct solution is:
+`sue_is_knight & ~zippy_is_knight`
+
+This solution says that if Sue is a knight, then Zippy is a knave.
+
+
+Attempt 3:
+
+Let's analyze the statements:
+
+1. Sue says that Zippy is a knave.
+   - If Sue is a knight, then Zippy must be a knave, because knights always tell the truth.
+   - If Sue is a knave, then Zippy must be a knight, because knaves always lie.
+
+2. Zippy says that "I and Sue are knights."
+   - If Zippy is a knight, then both Zippy and Sue must be knights, which means Sue is a knight.
+   - If Zippy is a knave, then Zippy and Sue cannot both be knights, which means Sue is a knave.
+
+Now, let's combine the information:
+
+- If Zippy is a knight, then Sue is a knight (from Zippy's statement).
+- If Zippy is a knave, then Sue is a knight (from Zippy's statement).
+
+However, if Zippy is a knight, then Sue is also a knight, which means Sue's statement that Zippy is a knave is a lie. But this would make Zippy a knave, which contradicts the initial assumption.
+
+So, we can conclude that Zippy is a knight.
+
+Now, let's re-examine Sue's statement:
+- If Zippy is a knight, then Sue must be a knight (as we just concluded).
+- If Zippy is a knave, then Sue must be a knight (as we previously concluded).
+
+Therefore, we can write the solution as:
+
+sue_is_knight & ~zippy_is_knight
+
+
+Attempt 4:
+
+Let's break down the information:
+
+1. Sue says that Zippy is a knave.
+2. Zippy says that both Zippy and Sue are knights.
+
+Since Zippy says they are both knights, and we know that Zippy is either a knight or a knave, we can conclude that Zippy is indeed a knight (because if Zippy were a knave, he would lie about being a knight).
+
+Now, let's analyze Sue's statement. Since Zippy is a knight, and Sue says that Zippy is a knave, Sue must be lying. Therefore, Sue is a knave.
+
+So, we can conclude that:
+
+- Zippy is a knight (Zippy_is_knight = True)
+- Sue is a knave (Sue_is_knight = False)
+
+The solution is:
+
+sue_is_knight & ~zippy_is_knight
+= False & ~True
+= False & False
+= False
+
+
+Attempt 5:
+
+Let's analyze the statements:
+
+1. Sue says that Zippy is a knave. If Sue is a knight, then Zippy must be a knave (because knights always tell the truth). If Sue is a knave, then Zippy must be a knight (because knaves always lie).
+
+2. Zippy says that both Zippy and Sue are knights. If Zippy is a knight, then both Zippy and Sue must be knights (because knights always tell the truth). However, this would mean that Sue is a knight and Zippy is a knight, which contradicts the first statement.
+
+So, if Zippy is a knight, then Zippy's statement is false, which means Sue is a knave. But if Sue is a knave, then Zippy's statement is true, which means Zippy is a knight.
+
+Therefore, the solution is:
+
+sue_is_knight = False
+~zippy_is_knight = True
+
+Which simplifies to:
+
+sue_is_knight & ~zippy_is_knight = False
+
+

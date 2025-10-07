@@ -1,95 +1,86 @@
 Attempt 1:
 
-Let's analyze the statements:
+To determine the roles of Zoey, Peggy, and Mel, we need to analyze their statements.
 
 1. Zoey says that it's not the case that Mel is a knave. 
-   - If Zoey is a knight, then Mel cannot be a knave, which means Mel is a knight.
-   - If Zoey is a knave, then Mel must be a knave.
+   - If Zoey is a knight, then Mel is indeed not a knave.
+   - If Zoey is a knave, then Mel is a knave.
 
 2. Peggy tells you that Mel and Zoey are both knights.
    - If Peggy is a knight, then Mel and Zoey are indeed both knights.
-   - If Peggy is a knave, then Mel and Zoey cannot both be knights.
+   - If Peggy is a knave, then Mel and Zoey are not both knights.
 
 3. Mel says that Zoey is a knight or Peggy is a knave.
-   - If Mel is a knight, then Zoey is indeed a knight (because Mel says so).
-   - If Mel is a knave, then Zoey must be a knave.
+   - If Mel is a knight, then either Zoey is a knight or Peggy is a knave.
+   - If Mel is a knave, then Zoey is not a knight and Peggy is a knave.
 
-Now, let's combine the information:
+From Mel's statement, we know that Mel is either a knight or a knave. 
 
-- If Zoey is a knight, then Mel is a knight (from statement 1).
-- If Mel is a knight, then Zoey is a knight (from statement 3).
-- This means that Peggy is a knight (from statement 2).
+If Mel is a knight, then Mel's statement is true, and Zoey is a knight. Since Peggy says that Mel and Zoey are both knights, Peggy must also be a knight.
 
-So, the conclusion is that all three inhabitants are knights.
+So, Mel is a knight, Zoey is a knight, and Peggy is a knight.
 
-However, if we assume that Zoey is a knave, then:
+If Mel is a knave, then Mel's statement is false, and Zoey is not a knight. Since Peggy says that Mel and Zoey are both knights, Peggy must be a knave.
 
-- Mel is a knave (from statement 1).
-- Mel says that Zoey is a knight or Peggy is a knave. Since Mel is a knave, he must be lying, which means Zoey is not a knight and Peggy is not a knave.
-- This means that Peggy is a knight (from statement 2).
-- But if Peggy is a knight, then Mel and Zoey are both knights (from statement 2), which contradicts the fact that Mel is a knave.
+So, Mel is a knave, Zoey is a knave, and Peggy is a knave.
 
-Therefore, the only possible conclusion is that all three inhabitants are knights.
+Therefore, the roles of the inhabitants are:
+- Zoey: Knight
+- Peggy: Knave
+- Mel: Knave
 
 
 Attempt 2:
 
 Let's analyze the statements:
 
-1. Zoey says that it's not the case that Mel is a knave. 
-   - If Zoey is a knight, then Mel is not a knave. 
-   - If Zoey is a knave, then Mel is a knave (since a knave always lies).
-
-2. Peggy tells you that Mel and Zoey are both knights. 
-   - If Peggy is a knight, then Mel and Zoey are both knights.
-   - If Peggy is a knave, then Mel and Zoey are not both knights.
-
-3. Mel says that Zoey is a knight or Peggy is a knave. 
-   - If Mel is a knight, then either Zoey is a knight or Peggy is a knave.
-   - If Mel is a knave, then Zoey is not a knight and Peggy is not a knave (since a knave always lies).
+1. Zoey says that it's not the case that Mel is a knave. If Zoey is a knight, then Mel is not a knave. If Zoey is a knave, then Mel is a knave.
+2. Peggy tells you that Mel and Zoey are both knights. If Peggy is a knight, then both Mel and Zoey are indeed knights. If Peggy is a knave, then Mel and Zoey are not both knights.
+3. Mel says that Zoey is a knight or Peggy is a knave. If Mel is a knight, then either Zoey is a knight or Peggy is a knave. If Mel is a knave, then Zoey is not a knight and Peggy is a knave.
 
 Now, let's combine the information:
 
-- If Mel is a knight, then Zoey is a knight or Peggy is a knave.
-- If Mel is a knight, then Peggy is a knight (since Mel and Zoey are both knights).
-- If Mel is a knight, then Zoey is a knight (since Mel and Zoey are both knights).
+- If Peggy is a knight, then both Mel and Zoey are knights (by Peggy's statement). This means Mel says that Zoey is a knight, which is true. Therefore, Zoey is a knight.
+- If Peggy is a knave, then Mel and Zoey are not both knights (by Peggy's statement). This means Mel is a knave. Then, Mel says that Zoey is a knight or Peggy is a knave. Since Mel is a knave, Mel's statement is a lie, which means Zoey is not a knight. Therefore, Zoey is a knave.
+- In both cases, if Mel is a knight, then Mel's statement is true, which means Mel is indeed a knight.
+- If Mel is a knave, then Mel's statement is false, which means Zoey is a knight.
 
-However, this creates a contradiction. If Mel is a knight, then Zoey is a knight, which means that Zoey's statement is true. But if Zoey is a knight, then Mel is not a knave, which means that Mel's statement is also true. This is not possible.
+So, the conclusion is:
+- Zoey is a knight.
+- Mel is a knight.
+- Peggy is a knave.
 
-Therefore, Mel must be a knave.
-
-Since Mel is a knave, Peggy's statement is false. This means that Mel and Zoey are not both knights.
-
-However, this also means that Mel's statement is true. Since Mel is a knave, his statement cannot be true. Therefore, Mel's statement must be false.
-
-Since Mel's statement is false, Zoey is not a knight or Peggy is a knave. This means that Zoey is a knave.
-
-Now, we know that Mel is a knave and Zoey is a knave. Since Peggy is a knight, Mel and Zoey are not both knights.
-
-Therefore, the inhabitants are:
-- Mel: knave
-- Zoey: knave
-- Peggy: knight
+Therefore, Zoey and Mel are knights, and Peggy is a knave.
 
 
 Attempt 3:
 
-To solve this, let's analyze the statements:
+Let's analyze the statements:
 
-1. Zoey says that it's not the case that Mel is a knave. If Zoey is a knight, then Mel must be a knight. If Zoey is a knave, then Mel must be a knave.
+1. Zoey says that it's not the case that Mel is a knave.
+   - If Zoey is a knight, then Mel must be a knight (since knights always tell the truth).
+   - If Zoey is a knave, then Mel must be a knave (since knaves always lie).
 
-2. Peggy says that Mel and Zoey are both knights. If Peggy is a knight, then both Mel and Zoey must be knights. If Peggy is a knave, then Mel and Zoey must be knaves.
+2. Peggy tells you that Mel and Zoey are both knights.
+   - If Peggy is a knight, then both Mel and Zoey must be knights (since knights always tell the truth).
+   - If Peggy is a knave, then at least one of Mel or Zoey must be a knave (since knaves always lie).
 
-3. Mel says that Zoey is a knight or Peggy is a knave. If Mel is a knight, then either Zoey is a knight or Peggy is a knave. If Mel is a knave, then both Zoey and Peggy must be knaves.
+3. Mel says that Zoey is a knight or Peggy is a knave.
+   - If Mel is a knight, then either Zoey is a knight or Peggy is a knave (since knights always tell the truth).
+   - If Mel is a knave, then Zoey is not a knight and Peggy is not a knave (since knaves always lie).
 
 Now, let's combine the information:
 
-- If Mel is a knight, then Zoey is a knight (from Mel's statement). So, Mel, Zoey, and Peggy must be knights (from Peggy's statement).
-- If Mel is a knave, then both Zoey and Peggy must be knaves (from Mel's statement). But this contradicts Zoey's statement that Mel is not a knave.
+- If Peggy is a knight, then Mel and Zoey must be knights. But Mel's statement that Zoey is a knight or Peggy is a knave cannot be true, since Mel is a knight and Zoey is indeed a knight. Therefore, Peggy cannot be a knight.
 
-Therefore, Mel must be a knight. Since Mel is a knight, Zoey must also be a knight (from Zoey's statement). And since Mel and Zoey are knights, Peggy must also be a knight (from Peggy's statement).
+- If Peggy is a knave, then at least one of Mel or Zoey must be a knave. But Mel's statement that Zoey is a knight or Peggy is a knave cannot be true, since Mel is a knight. Therefore, Zoey must be a knave.
 
-So, all three inhabitants - Zoey, Peggy, and Mel - are knights.
+So, we have two possibilities:
+
+- Mel is a knight, Zoey is a knave, and Peggy is a knave.
+- Mel is a knight, Zoey is a knight, and Peggy is a knave (which is a contradiction, since Peggy is already known to be a knave).
+
+Therefore, the only possible solution is that Mel is a knight, Zoey is a knave, and Peggy is a knave.
 
 
 Attempt 4:
@@ -97,56 +88,60 @@ Attempt 4:
 Let's analyze the statements:
 
 1. Zoey says that it's not the case that Mel is a knave.
-   - If Zoey is a knight, then she is telling the truth, and Mel is not a knave.
-   - If Zoey is a knave, then she is lying, and Mel is a knave.
+   - If Zoey is a knight, then Mel is not a knave.
+   - If Zoey is a knave, then Mel is a knave.
 
 2. Peggy tells you that Mel and Zoey are both knights.
-   - If Peggy is a knight, then she is telling the truth, and both Mel and Zoey are knights.
-   - If Peggy is a knave, then she is lying, and at least one of Mel or Zoey is not a knight.
+   - If Peggy is a knight, then Mel and Zoey are both knights.
+   - If Peggy is a knave, then Mel and Zoey are not both knights.
 
 3. Mel says that Zoey is a knight or Peggy is a knave.
-   - If Mel is a knight, then he is telling the truth, and either Zoey is a knight or Peggy is a knave.
-   - If Mel is a knave, then he is lying, and neither Zoey nor Peggy is a knight.
+   - If Mel is a knight, then Zoey is a knight or Peggy is a knave.
+   - If Mel is a knave, then Zoey is not a knight and Peggy is not a knave.
 
-Now, let's combine the information:
+Let's try to find a solution that satisfies all the statements.
 
-- If Zoey is a knight, then Mel is not a knave (from statement 1).
-- If Mel is a knight, then Zoey is a knight or Peggy is a knave (from statement 3). This means that if Mel is a knight, then either Zoey is a knight or Peggy is a knave.
+From statement 3, if Mel is a knight, then Zoey is a knight or Peggy is a knave. But if Mel is a knight, then statement 2 (Peggy is a knight) would also be true. However, if Peggy is a knight, then Mel and Zoey are both knights, which would mean that Mel is a knight, and this creates a contradiction.
 
-Now we have two possibilities:
+So, Mel must be a knave. As a knave, Mel's statement is false. This means that Zoey is not a knight, and Peggy is a knave.
 
-- Case 1: Mel is a knight. If Mel is a knight, then Zoey is a knight or Peggy is a knave (from statement 3). If Zoey is a knight, then Mel is not a knave (from statement 1). But this means that Mel is not a knave, which contradicts the initial assumption that Mel is a knight. Therefore, this case is impossible.
+Now, let's analyze the statements again:
 
-- Case 2: Mel is a knave. If Mel is a knave, then he is lying (from statement 3). This means that neither Zoey nor Peggy is a knight. But then, if Zoey is a knave, then Mel is a knave (from statement 1). This is a contradiction, since we assumed that Mel is a knave.
+1. Zoey says that it's not the case that Mel is a knave.
+   - Since Mel is a knave, this statement is false. This means that Zoey is a knave.
 
-Now, we are left with only one possibility: Mel is a knight. If Mel is a knight, then Zoey is not a knave (from statement 1). But then, Zoey is a knight (from statement 3). And since Mel and Zoey are both knights (from statement 2), Peggy must be a knave.
+2. Peggy tells you that Mel and Zoey are both knights.
+   - This statement is false. Since Zoey is a knave, this statement is also false.
 
 Therefore, the inhabitants are:
-
-- Mel: knight
-- Zoey: knight
+- Zoey: knave
 - Peggy: knave
+- Mel: knave
 
 
 Attempt 5:
 
-To determine the roles of Zoey, Peggy, and Mel, let's analyze their statements.
+To solve this, let's analyze the statements:
 
-1. Zoey says that it's not the case that Mel is a knave. If Zoey is a knight, this statement must be true, which means Mel is not a knave. However, if Zoey is a knave, this statement must be false, which means Mel is a knave.
+1. Zoey says that it's not the case that Mel is a knave. This means that if Mel is a knave, Zoey is a knave (since knaves always lie). If Mel is a knight, Zoey is a knight (since knights always tell the truth).
 
-2. Peggy says that Mel and Zoey are both knights. If Peggy is a knight, this statement must be true, which means both Mel and Zoey are knights. However, if Peggy is a knave, this statement must be false, which means either Mel or Zoey (or both) are not knights.
+2. Peggy tells you that Mel and Zoey are both knights. This statement must be true for Peggy to be a knight, since knights always tell the truth.
 
-3. Mel says that Zoey is a knight or Peggy is a knave. If Mel is a knight, this statement must be true, which means either Zoey is a knight or Peggy is a knave (or both). However, if Mel is a knave, this statement must be false, which means both Zoey and Peggy are not knights.
+3. Mel says that Zoey is a knight or Peggy is a knave. This statement can be broken down into two possibilities:
+   - If Zoey is a knight, then Mel is a knight (since knights always tell the truth).
+   - If Zoey is a knave, then Peggy is a knave (since knaves always lie).
 
 Now, let's combine the information:
 
-- If Mel is a knight (as per Mel's statement), then Zoey is a knight (because Mel says Zoey is a knight or Peggy is a knave, and Mel is a knight). This means Peggy is a knave (because Mel and Zoey are both knights, according to Peggy's statement).
-- However, if Peggy is a knave (as deduced from Mel's statement), then Mel is a knave (because Mel says Zoey is a knight or Peggy is a knave, and Peggy is a knave). This means Zoey is a knight (because Mel says Zoey is a knight or Peggy is a knave, and Mel is a knave).
-- Therefore, Mel is a knight, Zoey is a knight, and Peggy is a knave.
+- If Peggy is a knight, then Mel and Zoey are both knights (by her statement). But this would mean that Mel's statement about Zoey being a knight or Peggy being a knave is true, which is a contradiction since Peggy is a knight. So, Peggy cannot be a knight.
 
-The roles of the inhabitants are: 
-- Zoey: Knight
-- Peggy: Knave
-- Mel: Knight
+- Since Peggy is a knave, Mel's statement about Zoey being a knight or Peggy being a knave is false. This means that Zoey is a knave (since knaves always lie).
+
+- Now, since Zoey is a knave, Mel's statement about Zoey being a knight or Peggy being a knave is true. This means that Mel is a knight (since knights always tell the truth).
+
+So, the inhabitants are:
+- Zoey: knave
+- Peggy: knave
+- Mel: knight
 
 

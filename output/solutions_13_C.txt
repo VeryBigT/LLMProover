@@ -1,0 +1,144 @@
+Attempt 1:
+
+Based on the provided proof, we can determine the roles of the inhabitants.
+
+The conjecture is: ( betty_is_knight & zed_is_knight & ~ homer_is_knight & ~ joe_is_knight )
+
+The proof starts with the negation of the conjecture: ~ ( betty_is_knight & zed_is_knight & ~ homer_is_knight & ~ joe_is_knight )
+
+We then rewrite the conjecture to: ( homer_is_knight | joe_is_knight | ~ betty_is_knight | ~ zed_is_knight )
+
+From equation_1_split_2 and betty_says_split_1, we get: ~ homer_is_knight
+
+From equation_2 and zed_says_split_1, we get: ( ~ joe_is_knight | ~ zed_is_knight )
+
+From equation_2 and homer_says_split_2, we get: ( zed_is_knight | ~ betty_is_knight )
+
+From equation_2 and zed_says_split_2, we get: ( joe_is_knight | zed_is_knight )
+
+From equation_5, equation_4, and joe_says_split_1, we get: zed_is_knight
+
+From equation_3 and equation_6, we get: ~ joe_is_knight
+
+From equation_6, equation_2, and homer_says_split_1, we get: betty_is_knight
+
+By combining equation_6, equation_8, equation_2, equation_7, and the original conjecture, we find that the conjecture is true.
+
+Therefore, the roles of the inhabitants are:
+
+* Betty is a knight.
+* Zed is a knight.
+* Homer is a knave.
+* Joe is a knave.
+
+So, the answer is:
+
+betty_is_knight = True
+zed_is_knight = True
+~homer_is_knight = True
+~joe_is_knight = True
+
+
+Attempt 2:
+
+Based on the provided proof, we can conclude that:
+
+- Betty is a knight (betty_is_knight is true).
+- Zed is a knight (zed_is_knight is true).
+- Homer is a knave (homer_is_knight is false).
+- Joe is a knave (joe_is_knight is false).
+
+The proof is as follows:
+
+1. From "betty_says" and "betty_says_split_1", we get ~ homer_is_knight.
+2. From "zed_says_split_1" and ~ homer_is_knight, we get ~ joe_is_knight.
+3. From "homer_says_split_2" and ~ homer_is_knight, we get zed_is_knight.
+4. From "joe_says_split_1" and zed_is_knight, we get joe_is_knight | zed_is_knight.
+5. From "joe_says_split_1" and "betty_says_split_1", we get betty_is_knight | zed_is_knight.
+6. From "joe_says_split_1" and "betty_says_split_1", we get zed_is_knight.
+7. From "homer_says_split_1" and zed_is_knight, we get betty_is_knight.
+8. From "joe_says_split_1", "betty_is_knight", "betty_says_split_1", and "betty_says_split_2", we get false.
+
+Since we have a false conclusion from a true premise, the original conjecture must be true.
+
+
+Attempt 3:
+
+We can conclude that the inhabitants are:
+
+- Betty is a knight.
+- Zed is a knight.
+- Homer is a knave.
+- Joe is a knave.
+
+The proof is as follows:
+
+From the given axioms and the conjecture, we can derive the following equations:
+
+1. ~ ( betty_is_knight & zed_is_knight & ~ homer_is_knight & ~ joe_is_knight )
+2. ~ homer_is_knight
+3. ( ~ joe_is_knight | ~ zed_is_knight )
+4. ( zed_is_knight | ~ betty_is_knight )
+5. ( joe_is_knight | zed_is_knight )
+6. zed_is_knight
+7. ~ joe_is_knight
+8. betty_is_knight
+
+From equations 6, 2, and 1, we can derive equation 8 (betty_is_knight).
+
+From equations 6, 2, and 5, we can derive equation 7 (~ joe_is_knight).
+
+From equations 6 and 4, we can derive equation 7 (~ joe_is_knight).
+
+From equations 8, 2, and 1, we can derive equation 3 (~ joe_is_knight | ~ zed_is_knight).
+
+From equations 8 and 5, we can derive equation 5 (joe_is_knight | zed_is_knight).
+
+From equations 8 and 3, we can derive equation 7 (~ joe_is_knight).
+
+From equations 6 and 2, we can derive equation 8 (betty_is_knight).
+
+From equations 6 and 8, we can derive equation 8 (betty_is_knight).
+
+From equations 7 and 1, we can derive equation 1 (~ ( betty_is_knight & zed_is_knight & ~ homer_is_knight & ~ joe_is_knight )).
+
+Since equation 1 is true, the conjecture is also true.
+
+Therefore, we can conclude that:
+
+- Betty is a knight (betty_is_knight).
+- Zed is a knight (zed_is_knight).
+- Homer is a knave (~ homer_is_knight).
+- Joe is a knave (~ joe_is_knight).
+
+
+Attempt 4:
+
+Based on the provided proof, we can conclude that the inhabitants are:
+
+- Betty is a knight: This is derived from equation 8, which states that betty_is_knight.
+- Zed is a knight: This is derived from equation 6, which states that zed_is_knight.
+- Homer is a knave: This is derived from equation 2, which states that ~homer_is_knight.
+- Joe is a knave: This is derived from equation 7, which states that ~joe_is_knight.
+
+Therefore, the solution is:
+
+betty_is_knight & zed_is_knight & ~homer_is_knight & ~joe_is_knight
+
+This can be expressed in a more compact form using logical operators as:
+
+betty_is_knight & zed_is_knight & ~homer_is_knight & ~joe_is_knight
+
+This solution is true, indicating that the inhabitants Betty and Zed are indeed knights, while Homer and Joe are knaves.
+
+
+Attempt 5:
+
+We have found that the conjecture is true. The inhabitants are:
+
+- Betty: Knight
+- Zed: Knight
+- Homer: Knave
+- Joe: Knave
+
+

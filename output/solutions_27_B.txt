@@ -1,0 +1,145 @@
+Attempt 1:
+
+To solve this puzzle, let's analyze the statements:
+
+1. Felix: "This puzzle is solvable."
+   - If Felix is a knight, then the puzzle is indeed solvable, which is true. So, Felix is a knight.
+   - If Felix is a knave, then the puzzle is not solvable, which means the puzzle is unsolvable. But we're given that the puzzle is solvable, so Felix must be a knight.
+
+2. Diego: "Diego and I are the same."
+   - If Diego is a knight, then he's telling the truth, and since Diego says he and Felix are the same, Felix must also be a knight (because knights are the same). This would mean Diego is also a knight, which is a contradiction. So, Diego cannot be a knight.
+   - If Diego is a knave, then he's lying, and he says he and Felix are the same. This means Felix must be a knave (because knaves are different). But we've already established that Felix is a knight, which is a contradiction. So, Diego cannot be a knave either.
+
+Since Diego cannot be a knight or a knave, and we know that knights and knaves are the only two possibilities, Diego must be a knight. This means Felix is also a knight.
+
+3. Chris: "A knight would say that Chris is a knight."
+   - Since Chris is a knight (as deduced from Diego's statement), a knight would indeed say that Chris is a knight. So, Chris is telling the truth, and Chris is a knight.
+
+Now we have the following solution:
+- Diego is a knight.
+- Felix is a knight.
+- Chris is a knight.
+
+This means that Diego and Felix are indeed the same (as they are both knights).
+
+
+Attempt 2:
+
+Let's analyze the statements:
+
+1. Felix: "This puzzle is solvable." 
+   - If Felix is a knight, then he is telling the truth, and the puzzle is indeed solvable.
+   - If Felix is a knave, then he is lying, and the puzzle is not solvable.
+
+2. Diego: "Diego and I are the same."
+   - If Diego is a knight, then he is telling the truth, and Diego and Felix are indeed the same (since both are knights).
+   - If Diego is a knave, then he is lying, and Diego and Felix are not the same (since Diego is a knave and Felix is a knight).
+
+Now, let's consider the statement from Chris: "A knight would say that Chris is a knight."
+   - If Chris is a knight, then he is telling the truth, and a knight would indeed say that Chris is a knight.
+   - If Chris is a knave, then he is lying, and a knave would say that Chris is not a knight.
+
+From Chris' statement, we can conclude that Chris is a knight.
+
+Now, let's go back to Diego's statement. If Diego is a knight, then he is telling the truth, and Diego and Felix are the same. Since Chris is a knight, and Chris says that a knight would say that Chris is a knight, Chris is indeed a knight. Therefore, Diego and Felix must be the same, and since Chris is a knight, Diego and Chris are also knights.
+
+So, Diego is a knight, and Felix is a knight.
+
+Therefore, the solution is: 
+- Diego_is_knight = True
+- Felix_is_knight = True
+
+
+Attempt 3:
+
+Let's analyze the statements:
+
+1. Felix: "This puzzle is solvable."
+   - If Felix is a knight, then the puzzle is indeed solvable.
+   - If Felix is a knave, then the puzzle is not solvable (because knaves always lie).
+
+2. Diego: "Diego and I are the same."
+   - If Diego is a knight, then Diego and Felix must be the same (because knights always tell the truth).
+   - If Diego is a knave, then Diego and Felix must not be the same (because knaves always lie).
+
+3. Chris: "A knight would say that Chris is a knight."
+   - If Chris is a knight, then Chris is indeed a knight (because knights always tell the truth).
+   - If Chris is a knave, then Chris would say that Chris is not a knight, but Chris says that a knight would say Chris is a knight, so Chris is a knight.
+
+From the statements, we can deduce the following:
+
+- Chris is a knight (because Chris says that a knight would say Chris is a knight, and knights always tell the truth).
+- Since Chris is a knight, Diego and Felix must be the same (because knights always tell the truth, and Diego is a knight).
+- Since Diego and Felix are the same, and Chris is a knight, Diego is a knight (because knights are identical to their counterparts).
+- Since Diego is a knight, Felix is also a knight (because Diego and Felix are the same).
+
+Therefore, the solution is:
+
+diego_is_knight = True
+felix_is_knight = True
+
+
+Attempt 4:
+
+Let's analyze the statements:
+
+1. Felix: "This puzzle is solvable." 
+   - If Felix is a knight, then he is telling the truth, and the puzzle is indeed solvable.
+   - If Felix is a knave, then he is lying, and the puzzle is not solvable.
+
+2. Diego: "Diego and I are the same."
+   - If Diego is a knight, then he is telling the truth, and they are indeed the same (i.e., both knights).
+   - If Diego is a knave, then he is lying, and they are not the same (i.e., one is a knight and the other is a knave).
+
+3. Chris: "A knight would say that Chris is a knight."
+   - If Chris is a knight, then he is telling the truth, and a knight would indeed say that Chris is a knight.
+   - If Chris is a knave, then he is lying, and a knave would say that Chris is a knave.
+
+From Diego's statement, we can conclude that Diego is a knight. If Diego were a knave, then he would say that Diego and he are not the same, but he says they are the same, so Diego must be a knight.
+
+Now, let's analyze Felix's statement. Since Diego is a knight, Felix's statement "This puzzle is solvable" is true. Therefore, Felix is also a knight.
+
+Chris's statement is also true, since a knight would indeed say that Chris is a knight. Therefore, Chris is also a knight.
+
+So, we have:
+- Diego is a knight.
+- Felix is a knight.
+- Chris is a knight.
+
+We can conclude that Diego_is_knight = True and Felix_is_knight = True.
+
+
+Attempt 5:
+
+Let's analyze the statements:
+
+1. Felix: "This puzzle is solvable."
+   - If Felix is a knight, then he's telling the truth. The puzzle is indeed solvable.
+   - If Felix is a knave, then he's lying. The puzzle is not solvable.
+
+2. Diego: "Diego and I are the same."
+   - If Diego is a knight, then he's telling the truth. This means Diego is indeed the same person as Felix.
+   - If Diego is a knave, then he's lying. This means Diego is not the same person as Felix.
+
+3. Chris: "A knight would say that Chris is a knight."
+   - If Chris is a knight, then he's telling the truth. This means Chris is indeed a knight.
+   - If Chris is a knave, then he's lying. This means Chris is not a knight.
+
+Now, let's combine the information:
+
+- If Chris is a knight, then Diego is a knight (from Diego's statement), and Felix is a knight (from Felix's statement). This means Diego and Felix are the same person, which contradicts the statement that Diego and I are the same (Diego's statement). Therefore, Chris cannot be a knight.
+
+- If Chris is a knave, then Diego is a knave (from Diego's statement), and Felix is a knight (from Felix's statement). This means Diego and Felix are not the same person, which supports Diego's statement.
+
+Therefore, we can conclude that:
+
+- Chris is a knave.
+- Diego is a knave.
+- Felix is a knight.
+
+So, the solution is:
+
+- diego_is_knight = False
+- felix_is_knight = True
+
+

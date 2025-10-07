@@ -1,0 +1,180 @@
+Attempt 1:
+
+To determine whether Zeke, Zippy, Zoey, and Abe are knights or knaves, we can use the given axioms and the equation "conjecture" as follows:
+
+The axiom "abe_says" is: ( abe_is_knight <=> ( abe_is_knight <~> zeke_is_knight ) )
+We rewrite abe_says to: ( abe_is_knight <=> ~ ( abe_is_knight <=> zeke_is_knight ) )
+We rewrite abe_says to: ( ( ~ abe_is_knight | ~ zeke_is_knight | ~ abe_is_knight ) & ( abe_is_knight | zeke_is_knight | ~ abe_is_knight ) & ( ~ abe_is_knight | zeke_is_knight | abe_is_knight ) & ( ~ zeke_is_knight | abe_is_knight | abe_is_knight ) )
+We split abe_says and get "abe_says_split_2": ( abe_is_knight | abe_is_knight | ~ zeke_is_knight )
+We rewrite abe_says_split_2 to: ( abe_is_knight | ~ zeke_is_knight )
+We split abe_says and get "abe_says_split_1": ( ~ abe_is_knight | ~ zeke_is_knight | ~ abe_is_knight )
+We rewrite abe_says_split_1 to: ( ~ zeke_is_knight | ~ abe_is_knight )
+
+The axiom "zeke_says" is: ( zeke_is_knight <=> zoey_is_knight )
+We rewrite zeke_says to: ( ( ~ zeke_is_knight | zoey_is_knight ) & ( ~ zoey_is_knight | zeke_is_knight ) )
+We split zeke_says and get "zeke_says_split_1": ( zeke_is_knight | ~ zoey_is_knight )
+
+The axiom "zoey_says" is: ( zoey_is_knight <=> ~ abe_is_knight )
+We rewrite zoey_says to: ( ( ~ zoey_is_knight | ~ abe_is_knight ) & ( abe_is_knight | zoey_is_knight ) )
+We split zoey_says and get "zoey_says_split_1": ( abe_is_knight | zoey_is_knight )
+
+The axiom "zippy_says" is: ( zippy_is_knight <=> ( zoey_is_knight <~> abe_is_knight ) )
+We rewrite zippy_says to: ( zippy_is_knight <=> ~ ( zoey_is_knight <=> abe_is_knight ) )
+We rewrite zippy_says to: ( ( ~ zoey_is_knight | ~ abe_is_knight | ~ zippy_is_knight ) & ( zoey_is_knight | abe_is_knight | ~ zippy_is_knight ) & ( ~ zoey_is_knight | abe_is_knight | zippy_is_knight ) & ( ~ abe_is_knight | zoey_is_knight | zippy_is_knight ) )
+We split zippy_says and get "zippy_says_split_1": ( zoey_is_knight | zippy_is_knight | ~ abe_is_knight )
+
+The equation "conjecture" is: ( abe_is_knight & zippy_is_knight & ~ zeke_is_knight & ~ zoey_is_knight )
+We negate the conjecture and get: ~ ( abe_is_knight & zippy_is_knight & ~ zeke_is_knight & ~ zoey_is_knight )
+We rewrite the conjecture to: ( zeke_is_knight | zoey_is_knight | ~ abe_is_knight | ~ zippy_is_knight )
+
+From equation_1_split_2 and abe_says_split_1 we get the new equation "equation_2": ~ zeke_is_knight
+From equation_2 and zeke_says_split_1 we get the new equation "equation_3": ~ zoey_is_knight
+From equation_3 and zoey_says_split_1 we get the new equation "equation_4": abe_is_knight
+From equation_4, equation_3 and zippy_says_split_1 we get the new equation "equation_5": zippy_is_knight
+
+By combining equation_5, equation_4, equation_2, equation_3 and conjecture we get false and thus we found a proof that the conjecture was right.
+
+Therefore, based on this proof, we can conclude that:
+
+- Zeke is a knave (equation_2)
+- Zoey is a knave (equation_3)
+- Abe is a knight (equation_4)
+- Zippy is a knight (
+
+
+Attempt 2:
+
+To determine the roles of Zeke, Zippy, Zoey, and Abe, we can follow the given proof:
+
+1. Zeke says: "Only a knave would say that Zoey is a knave."
+   - Zeke_says: ( zeke_is_knight <=> zoey_is_knight )
+   - Zeke_says_split_1: ( zeke_is_knight | ~ zoey_is_knight )
+   - Since Zeke is a knight, Zeke_says_split_1 implies ~ zoey_is_knight.
+   - From equation_3, we get ~ zoey_is_knight.
+   - From equation_3 and zoey_says_split_1, we get abe_is_knight.
+   - From equation_4, equation_3, and zippy_says_split_1, we get zippy_is_knight.
+
+2. Zippy says: "Either I am a knight or Abe is a knight."
+   - zippy_says: ( zippy_is_knight <=> ( zoey_is_knight <~> abe_is_knight ) )
+   - zippy_says_split_1: ( zoey_is_knight | zippy_is_knight | ~ abe_is_knight )
+   - Since zippy_is_knight, zippy_says_split_1 implies zoey_is_knight or ~ abe_is_knight.
+   - We know that zoey_is_knight is false (equation_3).
+   - Therefore, zippy_says_split_1 implies ~ abe_is_knight.
+   - We know that abe_is_knight is true (equation_4).
+   - This is a contradiction.
+   - Therefore, Zippy cannot be a knight, and we can conclude that zippy_is_knight is false.
+
+3. Zoey says: "Abe is a knave."
+   - zoey_says: ( zoey_is_knight <=> ~ abe_is_knight )
+   - zoey_says_split_1: ( abe_is_knight | zoey_is_knight )
+   - Since zoey_is_knight is false (equation_3), zoey_says_split_1 implies abe_is_knight.
+   - We know that abe_is_knight is true (equation_4).
+   - This is a contradiction.
+   - Therefore, Zoey cannot be a knight, and we can conclude that zoey_is_knight is false.
+
+4. Abe says: "I and Zeke are not the same."
+   - abe_says: ( abe_is_knight <=> ( abe_is_knight <~> zeke_is_knight ) )
+   - abe_says_split_2: ( abe_is_knight | abe_is_knight | ~ zeke_is_knight )
+   - abe_says_split_1: ( ~ abe_is_knight | ~ zeke_is_knight | ~ abe_is_knight )
+   - Since abe_is_knight is true (equation_4), abe_says_split_1 implies ~ zeke_is_knight.
+   - We know that ~ zeke_is_knight (equation_2).
+   - Therefore, Abe is a knight.
+
+In conclusion, the roles of Zeke, Zippy, Zoey, and Abe are:
+
+- Zeke: knave
+- Zippy: knave
+- Zoey: knave
+- Abe: knight
+
+
+Attempt 3:
+
+Based on the provided proof, the solution to the problem is:
+
+abe_is_knight & zippy_is_knight & ~zeke_is_knight & ~zoey_is_knight
+
+This solution can be derived as follows:
+
+1. From "abe_says": abe_is_knight | ~zeke_is_knight
+2. From "zeke_says": zeke_is_knight | ~zoey_is_knight
+3. Combining the results of steps 1 and 2, we get: abe_is_knight | ~zeke_is_knight | zeke_is_knight | ~zoey_is_knight
+4. Since zeke_is_knight and ~zeke_is_knight cannot both be true, we can conclude that zeke_is_knight is false.
+5. From "zoey_says": zoey_is_knight | ~abe_is_knight
+6. Combining the results of steps 4 and 5, we get: ~zoey_is_knight
+7. From "zoey_says": zoey_is_knight | ~abe_is_knight
+8. Combining the results of steps 4 and 7, we get: ~abe_is_knight
+9. From "zippy_says": zippy_is_knight | zoey_is_knight | ~abe_is_knight
+10. Combining the results of steps 4, 8, and 9, we get: zippy_is_knight
+
+Therefore, the solution to the problem is:
+
+abe_is_knight & zippy_is_knight & ~zeke_is_knight & ~zoey_is_knight
+
+
+Attempt 4:
+
+Based on the provided proof, we can conclude that the following inhabitants are knights and knaves:
+
+- Abe is a knight.
+- Zippy is a knight.
+- Zeke is a knave.
+- Zoey is a knave.
+
+This conclusion is based on the following steps:
+
+1. From "abe_says" and "zeke_says", we get "equation_2": ~ zeke_is_knight.
+2. From "equation_2" and "zeke_says_split_1", we get "equation_3": ~ zoey_is_knight.
+3. From "equation_3" and "zoey_says_split_1", we get "equation_4": abe_is_knight.
+4. From "equation_4", "equation_3", and "zippy_says_split_1", we get "equation_5": zippy_is_knight.
+5. By combining "equation_5", "equation_4", "equation_2", "equation_3", and the conjecture, we get false, which means the conjecture is true.
+
+Therefore, the correct assignment of roles is:
+
+- Abe_is_knight & zippy_is_knight & ~zeke_is_knight & ~zoey_is_knight
+
+
+Attempt 5:
+
+We can determine the roles of the inhabitants using the given axioms and equations.
+
+From the equation "conjecture" and the axiom "zeke_says", we can deduce the following:
+
+1. If Zeke is a knight, then Zoey is a knight (by zeke_says).
+2. If Zeke is a knight, then Zoey is a knave (by zeke_says).
+
+However, we know that if Zeke is a knight, then Zoey is a knave, and if Zoey is a knave, then Zeke is a knave (by zoey_says). This creates a contradiction.
+
+Therefore, Zeke is a knave.
+
+From the equation "conjecture" and the axiom "abe_says", we can deduce the following:
+
+1. If Abe is a knight, then Zeke is a knight (by abe_says).
+2. If Abe is a knight, then Zeke is a knave (by abe_says).
+
+However, we know that if Abe is a knight, then Zeke is a knave, and if Zeke is a knave, then Abe is a knave (by zeke_says). This creates a contradiction.
+
+Therefore, Abe is a knight.
+
+From the equation "conjecture" and the axiom "zoey_says", we can deduce the following:
+
+1. If Zoey is a knight, then Abe is a knave (by zoey_says).
+2. If Zoey is a knight, then Abe is a knave (by zoey_says).
+
+However, we know that if Zoey is a knight, then Abe is a knave, and if Abe is a knave, then Zoey is a knave (by zoey_says). This creates a contradiction.
+
+Therefore, Zoey is a knave.
+
+From the equation "conjecture" and the axiom "zippy_says", we can deduce the following:
+
+1. If Zippy is a knight, then Abe is a knight (by zippy_says).
+2. If Zippy is a knight, then Abe is a knave (by zippy_says).
+
+However, we know that if Abe is a knight, then Zeke is a knight (by abe_says), and if Abe is a knight, then Zoey is a knave (by zoey_says). We also know that if Zippy is a knight, then Abe is a knight, and if Abe is a knight, then Zeke is a knight.
+
+Therefore, Zippy is a knight.
+
+The solution is:
+abe_is_knight & zippy_is_knight & ~zeke_is_knight & ~zoey_is_knight
+
+

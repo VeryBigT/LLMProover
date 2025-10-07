@@ -1,0 +1,148 @@
+Attempt 1:
+
+Based on the provided proof, we can conclude that:
+
+- Mel is a knight (`mel_is_knight`)
+- Peggy is a knight (`peggy_is_knight`)
+- Zoey is a knight (`zoey_is_knight`)
+
+This is because the proof starts with the assumption that Mel is a knight, and through a series of logical deductions, it is shown that Peggy and Zoey must also be knights.
+
+The proof is based on the following axioms and equations:
+
+- `peggy_says`: ( `peggy_is_knight` <=> ( `zoey_is_knight` & `mel_is_knight` ) )
+- `mel_says`: ( `mel_is_knight` <=> ( `zoey_is_knight` | ~ `peggy_is_knight` ) )
+- `zoey_says`: ( `zoey_is_knight` <=> `mel_is_knight` )
+
+And the following equations are derived:
+
+- `equation_1`: `mel_is_knight`
+- `equation_2`: `zoey_is_knight`
+- `equation_3`: ~ `peggy_is_knight`
+
+By combining `equation_2`, `equation_1`, `equation_3`, and `peggy_says_split_1`, we get a contradiction, which means that the assumption that `peggy_is_knight` is false must be true. Therefore, `peggy_is_knight` is true, and by extension, `zoey_is_knight` and `mel_is_knight` are also true.
+
+Thus, the solution is:
+
+`mel_is_knight` & `peggy_is_knight` & `zoey_is_knight`
+
+
+Attempt 2:
+
+To determine whether Zoey, Peggy, and Mel are knights or knaves, we can use the following steps:
+
+1. We start with the given statements:
+   - Zoey: It's not the case that Mel is a knave.
+   - Peggy: Mel and Zoey are both knights.
+   - Mel: Zoey is a knight or Peggy is a knave.
+
+2. We rewrite the statements to make them easier to work with:
+   - Zoey_says: ( zoey_is_knight <=> mel_is_knight )
+   - Peggy_says: ( peggy_is_knight <=> ( zoey_is_knight & mel_is_knight ) )
+   - We rewrite Peggy_says to: ( ( zoey_is_knight | ~ peggy_is_knight ) & ( mel_is_knight | ~ peggy_is_knight ) & ( ~ zoey_is_knight | ~ mel_is_knight | peggy_is_knight ) )
+   - We split Peggy_says to get: peggy_says_split_2: ( mel_is_knight | ~ peggy_is_knight )
+   - We rewrite the original Mel's statement to: ( mel_is_knight <=> ( zoey_is_knight | ~ peggy_is_knight ) )
+   - We rewrite Mel's statement to: ( ( ~ mel_is_knight | zoey_is_knight | ~ peggy_is_knight ) & ( ~ zoey_is_knight | mel_is_knight ) & ( peggy_is_knight | mel_is_knight ) )
+   - We split Mel's statement to get: mel_says_split_1: ( peggy_is_knight | mel_is_knight )
+   - We rewrite the original Zoey's statement to: ( zoey_is_knight <=> mel_is_knight )
+   - We rewrite Zoey's statement to: ( ( ~ zoey_is_knight | mel_is_knight ) & ( ~ mel_is_knight | zoey_is_knight ) )
+   - We split Zoey's statement to get: zoey_says_split_1: ( zoey_is_knight | ~ mel_is_knight )
+
+3. We start with the conjecture: ( mel_is_knight & peggy_is_knight & zoey_is_knight )
+   - We negate the conjecture to get: ~ ( mel_is_knight & peggy_is_knight & zoey_is_knight )
+   - We rewrite the conjecture to: ( ~ mel_is_knight | ~ peggy_is_knight | ~ zoey_is_knight )
+   - We split Peggy's statement to get: peggy_says_split_1: ( peggy_is_knight | ~ zoey_is_knight | ~ mel_is_knight )
+
+4. We combine the equations:
+   - From peggy_says_split_2 and mel_says_split_1, we get: mel_is_knight
+   - From equation_1 and zoey_says_split_1, we get: zoey_is_knight
+   - From equation_1, equation_2, and conjecture, we get: ~ peggy_is_knight
+   - By combining equation_2, equation_1, equation_3, and peggy_says_split_1, we get: false
+
+Since the combination of equations results in false, we have found a proof that the conjecture is true.
+
+Therefore, we can conclude that:
+
+- Mel is a knight.
+- Peggy is a knight.
+- Zoey is a knight.
+
+The final answer is: 
+mel_is_knight & peggy_is_knight & zoey_is_knight
+
+
+Attempt 3:
+
+To determine the roles of Zoey, Peggy, and Mel, we can follow the given proof:
+
+1. We rewrite the axiom "peggy_says" to get: ( ( zoey_is_knight | ~ peggy_is_knight ) & ( mel_is_knight | ~ peggy_is_knight ) & ( ~ zoey_is_knight | ~ mel_is_knight | peggy_is_knight ) )
+   We split peggy_says and get: "peggy_says_split_2": ( mel_is_knight | ~ peggy_is_knight )
+
+2. We rewrite the axiom "mel_says" to get: ( mel_is_knight <=> ( zoey_is_knight | ~ peggy_is_knight ) )
+   We rewrite mel_says to: ( ( ~ mel_is_knight | zoey_is_knight | ~ peggy_is_knight ) & ( ~ zoey_is_knight | mel_is_knight ) & ( peggy_is_knight | mel_is_knight ) )
+   We split mel_says and get: "mel_says_split_1": ( peggy_is_knight | mel_is_knight )
+
+3. We rewrite the axiom "zoey_says" to get: ( zoey_is_knight <=> mel_is_knight )
+   We rewrite zoey_says to: ( ( ~ zoey_is_knight | mel_is_knight ) & ( ~ mel_is_knight | zoey_is_knight ) )
+   We split zoey_says and get: "zoey_says_split_1": ( zoey_is_knight | ~ mel_is_knight )
+
+4. We rewrite the conjecture to: ( ~ mel_is_knight | ~ peggy_is_knight | ~ zoey_is_knight )
+   We split peggy_says and get: "peggy_says_split_1": ( peggy_is_knight | ~ zoey_is_knight | ~ mel_is_knight )
+
+5. From peggy_says_split_2 and mel_says_split_1, we get: mel_is_knight (equation_1)
+6. From equation_1 and zoey_says_split_1, we get: zoey_is_knight (equation_2)
+7. From equation_2, equation_1, and the conjecture, we get: ~ peggy_is_knight (equation_3)
+8. By combining equation_2, equation_1, equation_3, and peggy_says_split_1, we get a contradiction, which means that the conjecture is true.
+
+Therefore, the roles of Zoey, Peggy, and Mel are:
+
+- Mel is a knight.
+- Peggy is a knight.
+- Zoey is a knight.
+
+So, the solution is:
+
+mel_is_knight & peggy_is_knight & zoey_is_knight
+
+
+Attempt 4:
+
+Based on the given proof, we can determine that Mel, Peggy, and Zoey are knights.
+
+Here's the step-by-step reasoning:
+
+1. From "mel_says_split_1" and "peggy_says_split_2", we get "mel_is_knight".
+2. From "equation_1" and "zoey_says_split_1", we get "zoey_is_knight".
+3. From "equation_1", "equation_2", and "conjecture", we get "~ peggy_is_knight".
+4. From "peggy_says_split_1" and the previous steps, we can conclude that "peggy_is_knight" is false.
+5. Since Peggy is a knave, she lies about Mel and Zoey being knights. Therefore, "zoey_is_knight" and "mel_is_knight" must be true.
+6. From the above conclusions, we can conclude that Mel, Peggy, and Zoey are knights.
+
+Therefore, the solution is:
+
+mel_is_knight & peggy_is_knight & zoey_is_knight
+
+
+Attempt 5:
+
+Based on the given proof, we can determine that Mel, Peggy, and Zoey are knights.
+
+The proof starts with the equation "conjecture" (mel_is_knight & peggy_is_knight & zoey_is_knight). 
+
+From the axiom "peggy_says" and the split "peggy_says_split_1", we get the new equation "equation_1" (mel_is_knight).
+
+From the axiom "zoey_says" and the split "zoey_says_split_1", we get the new equation "equation_2" (zoey_is_knight).
+
+From "equation_1", "equation_2", and the conjecture, we get the new equation "equation_3" (~ peggy_is_knight).
+
+Combining "equation_2", "equation_1", "equation_3", and the split "peggy_says_split_1" leads to a contradiction (false), which confirms that the conjecture is true.
+
+Therefore, we can conclude that:
+
+mel_is_knight = True
+peggy_is_knight = False
+zoey_is_knight = True
+
+So, Mel is a knight, Peggy is a knave, and Zoey is a knight.
+
+

@@ -1,0 +1,137 @@
+Attempt 1:
+
+Let's analyze the statements:
+
+1. Zoey says that it's not the case that Mel is a knave. 
+   - If Zoey is a knight, then Mel is not a knave (because knights always tell the truth).
+   - If Zoey is a knave, then Mel is a knave (because knaves always lie).
+
+2. Peggy tells you that Mel and Zoey are both knights.
+   - If Peggy is a knight, then Mel and Zoey are indeed both knights.
+   - If Peggy is a knave, then Mel and Zoey are not both knights (because knaves always lie).
+
+3. Mel says that Zoey is a knight or Peggy is a knave.
+   - If Mel is a knight, then Zoey is a knight (because knights always tell the truth).
+   - If Mel is a knave, then Zoey is not a knight and Peggy is a knave (because knaves always lie).
+
+Now, let's combine the information:
+
+- If Mel is a knight, then Zoey is a knight (from Mel's statement).
+- If Mel is a knight, then Peggy is a knight (from Peggy's statement).
+- If Mel is a knight, then Zoey and Peggy are both knights (from Mel's statement).
+
+So, Mel must be a knight. Then, Zoey and Peggy must also be knights.
+
+Therefore, the solution is:
+
+mel_is_knight = True
+peggy_is_knight = True
+zoey_is_knight = True
+
+
+Attempt 2:
+
+Let's analyze the statements:
+
+1. Zoey says that it's not the case that Mel is a knave. If Zoey is a knight, then Mel is indeed not a knave. If Zoey is a knave, then Mel is a knave.
+2. Peggy tells you that Mel and Zoey are both knights. If Peggy is a knight, then both Mel and Zoey are indeed knights. If Peggy is a knave, then at least one of Mel or Zoey is a knave.
+3. Mel says that Zoey is a knight or Peggy is a knave. If Mel is a knight, then Zoey is indeed a knight. If Mel is a knave, then Peggy is indeed a knave.
+
+Now, let's combine the information:
+
+- If Mel is a knight, then Zoey is a knight (from Mel's statement). 
+  - If Zoey is a knight, then Mel and Zoey are indeed knights (from Peggy's statement). 
+    - This means Peggy is also a knight (from Peggy's statement). 
+    - This means Mel, Zoey, and Peggy are all knights.
+
+- If Mel is a knave, then Peggy is a knave (from Mel's statement). 
+  - If Peggy is a knave, then Mel and Zoey are indeed knaves (from Peggy's statement). 
+    - This means Mel is a knave, and Zoey is also a knave.
+
+In both cases, we get the solution: mel_is_knight & peggy_is_knight & zoey_is_knight.
+
+
+Attempt 3:
+
+Let's break down the statements:
+
+1. Mel says that Zoey is a knight or Peggy is a knave.
+   - If Mel is a knight, then Mel's statement is true. In this case, Zoey is a knight, and Peggy is a knave (because Mel and Zoey are both knights).
+   - If Mel is a knave, then Mel's statement is false. In this case, Zoey is a knave (because Mel said she is a knight), and Peggy is a knight (because Mel said she is a knave).
+
+2. Peggy says that Mel and Zoey are both knights.
+   - If Peggy is a knight, then Peggy's statement is true. In this case, Mel is a knight, and Zoey is a knight.
+   - If Peggy is a knave, then Peggy's statement is false. In this case, Mel is a knave, and Zoey is a knight.
+
+Now, let's combine the information:
+- If Mel is a knight and Peggy is a knight, then Zoey is a knight (by Mel's statement).
+- If Mel is a knight and Peggy is a knave, then Zoey is a knave (by Mel's statement).
+- If Mel is a knave and Peggy is a knight, then Zoey is a knight (by Mel's statement).
+- If Mel is a knave and Peggy is a knave, then Zoey is a knave (by Mel's statement).
+
+From the above analysis, we can conclude that:
+
+Mel is a knight (because if Mel were a knave, the statement "Mel is a knight or Peggy is a knave" would be false).
+Peggy is a knight (because if Peggy were a knave, the statement "Mel and Zoey are both knights" would be false).
+Zoey is a knight (because Mel is a knight, and Mel's statement "Zoey is a knight or Peggy is a knave" is true).
+
+Therefore, the solution is:
+
+mel_is_knight = True
+peggy_is_knight = True
+zoey_is_knight = True
+
+
+Attempt 4:
+
+Let's analyze the statements:
+
+1. Zoey says that it's not the case that Mel is a knave.
+   - If Zoey is a knight, then Mel is indeed a knight.
+   - If Zoey is a knave, then Mel is a knave.
+
+2. Peggy tells you that Mel and Zoey are both knights.
+   - If Peggy is a knight, then both Mel and Zoey are indeed knights.
+   - If Peggy is a knave, then at least one of Mel or Zoey is a knave.
+
+3. Mel says that Zoey is a knight or Peggy is a knave.
+   - If Mel is a knight, then either Zoey is a knight or Peggy is a knave.
+   - If Mel is a knave, then both Zoey and Peggy are lying.
+
+Now, let's combine the information:
+
+- If Mel is a knight, then Mel is a knight (from statement 3) and Mel is a knight (from statement 1). 
+- If Mel is a knight, then Zoey is indeed a knight (from statement 1) and Mel and Zoey are indeed knights (from statement 2). 
+- If Mel is a knight, then Peggy is a knave (from statement 3), and Mel and Zoey are indeed knights (from statement 2), which is a contradiction. So, Mel cannot be a knight.
+
+- If Mel is a knave, then Mel is a knave (from statement 3) and Mel is a knave (from statement 1). 
+- If Mel is a knave, then both Zoey and Peggy are lying (from statement 3). 
+- If Mel is a knave, then Zoey is a knave (from statement 1), which means Zoey is lying. 
+- If Mel is a knave, then Peggy is a knight (from statement 3), and Mel and Zoey are indeed knaves (from statement 1), which is a contradiction. So, Mel cannot be a knave.
+
+Therefore, Mel is a knight, and since Mel is a knight, Zoey and Peggy are also knights.
+
+Answer: mel_is_knight & peggy_is_knight & zoey_is_knight.
+
+
+Attempt 5:
+
+Let's analyze the statements:
+
+1. Mel says that Zoey is a knight or Peggy is a knave.
+   - If Mel is a knight, then Mel is telling the truth. So, either Zoey is a knight or Peggy is a knave.
+   - If Mel is a knave, then Mel is lying. So, both Zoey and Peggy are not knights (i.e., both are knaves), which contradicts the assumption that Mel is a knave.
+
+2. Peggy says that Mel and Zoey are both knights.
+   - If Peggy is a knight, then Peggy is telling the truth. So, Mel and Zoey are indeed both knights.
+   - If Peggy is a knave, then Peggy is lying. So, Mel and Zoey are not both knights, which means at least one of them is a knave.
+
+Now, let's combine the information:
+
+- If Mel is a knight (Mel_is_knight), then Mel is telling the truth. So, Zoey is a knight (zoey_is_knight).
+- If Mel is a knight, then Mel and Zoey are both knights (peggy_is_knight). But Peggy also says that Mel and Zoey are both knights. This means Peggy is also a knight (peggy_is_knight).
+
+Therefore, the solution is:
+mel_is_knight & peggy_is_knight & zoey_is_knight
+
+

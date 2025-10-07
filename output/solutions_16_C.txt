@@ -1,0 +1,206 @@
+Attempt 1:
+
+To determine whether A, B, and C are knights or knaves based on the given statements, we can follow the provided proof structure. 
+
+First, we rewrite the given statements into the required form:
+
+A: C is a knight and B is a knight.
+A: C_is_knight & B_is_knight
+
+B: C is a knave or A is a knave.
+B: C_is_knave | A_is_knave
+
+We split A's statement into:
+A: C_is_knight & ( B_is_knight | ~ B_is_knight )
+Which gives us: C_is_knight | B_is_knight
+
+We split B's statement into:
+B: ( C_is_knave | A_is_knave )
+Which gives us: C_is_knave | A_is_knave
+
+We rewrite B's statement to: ( ( ~ C_is_knave | ~ A_is_knave ) & ( C_is_knave | A_is_knave ) & ( A_is_knave | B_is_knave ) )
+Which gives us: C_is_knave | A_is_knave
+
+We split B's statement into:
+B: ( ~ C_is_knave | ~ A_is_knave )
+Which gives us: A_is_knave | B_is_knave
+
+We split A's statement into:
+A: ( B_is_knight | ~ B_is_knight )
+Which gives us: B_is_knight
+
+We split B's statement into:
+B: ( C_is_knave | A_is_knave )
+Which gives us: C_is_knave | A_is_knave
+
+Now, we can follow the proof structure:
+
+The conjecture is: ( B_is_knight & ~ A_is_knight & ~ C_is_knight )
+
+We negate the conjecture and get: ~ ( B_is_knight & ~ A_is_knight & ~ C_is_knight )
+Which gives us: ( A_is_knight | C_is_knight | B_is_knave )
+
+We split A's statement into:
+A: ( C_is_knight | ~ C_is_knight )
+Which gives us: C_is_knight
+
+From B's statement, we get: B_is_knight
+
+From B's statement, we get: A_is_knave
+
+By combining the results, we get: C_is_knight & B_is_knight & A_is_knave
+
+However, the initial statement A: C is a knight and B is a knight implies that C is a knight and B is a knight. This means that A cannot be a knight, as the statement would be false.
+
+Therefore, the correct conclusion is:
+
+A_is_knave & B_is_knight & C_is_knight
+
+
+Attempt 2:
+
+To determine whether the inhabitants A, B, and C are knights or knaves, we will follow the given proof structure.
+
+Given:
+- A: C is a knight and B is a knight.
+- B: C is a knave or A is a knave.
+
+**Axioms:**
+- "a_says" is: (a_is_knight <=> (b_is_knight & c_is_knight))
+- We rewrite "a_says" to: ( ( b_is_knight | ~ a_is_knight ) & ( c_is_knight | ~ a_is_knight ) & ( ~ b_is_knight | ~ c_is_knight | a_is_knight ) )
+- We split "a_says" and get "a_says_split_3": ( b_is_knight | ~ a_is_knight )
+
+**Axioms (continued):**
+- "b_says" is: (b_is_knight <=> ( ~ a_is_knight | ~ c_is_knight ) )
+- We rewrite "b_says" to: ( ( ~ b_is_knight | ~ a_is_knight | ~ c_is_knight ) & ( a_is_knight | b_is_knight ) & ( c_is_knight | b_is_knight ) )
+- We split "b_says" and get "b_says_split_2": ( a_is_knight | b_is_knight )
+- We split "b_says" and get "b_says_split_1": ( ~ b_is_knight | ~ a_is_knight | ~ c_is_knight )
+- We split "a_says" and get "a_says_split_2": ( c_is_knight | ~ a_is_knight )
+
+**Conjecture:**
+- "conjecture" is: ( b_is_knight & ~ a_is_knight & ~ c_is_knight )
+
+**Negation of Conjecture:**
+- ~ ( b_is_knight & ~ a_is_knight & ~ c_is_knight )
+
+**Rewriting Conjecture:**
+- ( a_is_knight | c_is_knight | ~ b_is_knight )
+
+**Splitting a_says:**
+- We split "a_says" and get "a_says_split_1": ( a_is_knight | ~ b_is_knight | ~ c_is_knight )
+
+**Deriving Equation 1:**
+- From "a_says_split_3" and "b_says_split_2", we get the new equation "equation_1": b_is_knight
+
+**Deriving Equation 2:**
+- From "equation_1", "a_says_split_2", and "b_says_split_1", we get the new equation "equation_2": ~ a_is_knight
+
+**Deriving Equation 3:**
+- From "equation_1", "equation_2", and "conjecture", we get the new equation "equation_3": c_is_knight
+
+**Combining Equations:**
+- By combining "equation_1", "equation_3", "equation_2", and "a_says_split_1", we get a contradiction, which means our initial assumption is false. Therefore, the conjecture is true.
+
+**Conclusion:**
+- The conjecture is true, which means A is a knave, B is a knight, and C is a knight.
+
+Therefore, the inhabitants are:
+- A: knave
+- B: knight
+- C: knight
+
+
+Attempt 3:
+
+To determine whether the inhabitants A, B, and C are knights or knaves, we will analyze the given statements using the provided proof structure.
+
+The axiom "a_says" is: ( a_is_knight <=> ( b_is_knight & c_is_knight ) )
+We rewrite a_says to: ( ( b_is_knight | ~ a_is_knight ) & ( c_is_knight | ~ a_is_knight ) & ( ~ b_is_knight | ~ c_is_knight | a_is_knight ) )
+We split a_says and get "a_says_split_3": ( b_is_knight | ~ a_is_knight )
+
+The axiom "b_says" is: ( b_is_knight <=> ( ~ a_is_knight | ~ c_is_knight ) )
+We rewrite b_says to: ( b_is_knight <=> ( ~ a_is_knight | ~ c_is_knight ) )
+We rewrite b_says to: ( ( ~ b_is_knight | ~ a_is_knight | ~ c_is_knight ) & ( a_is_knight | b_is_knight ) & ( c_is_knight | b_is_knight ) )
+We split b_says and get "b_says_split_2": ( a_is_knight | b_is_knight )
+We split b_says and get "b_says_split_1": ( ~ b_is_knight | ~ a_is_knight | ~ c_is_knight )
+
+We split a_says and get "a_says_split_2": ( c_is_knight | ~ a_is_knight )
+
+The equation "conjecture" is: ( b_is_knight & ~ a_is_knight & ~ c_is_knight )
+We negate the conjecture and get: ~ ( b_is_knight & ~ a_is_knight & ~ c_is_knight )
+We rewrite the conjecture to: ( a_is_knight | c_is_knight | ~ b_is_knight )
+We split a_says and get "a_says_split_1": ( a_is_knight | ~ b_is_knight | ~ c_is_knight )
+
+From a_says_split_3 and b_says_split_2 we get the new equation "equation_1": b_is_knight
+
+From equation_1, a_says_split_2 and b_says_split_1 we get the new equation "equation_2": ~ a_is_knight
+
+From equation_1, equation_2, and conjecture we get the new equation "equation_3": c_is_knight
+
+By combining equation_1, equation_3, equation_2, and a_says_split_1, we get:
+(b_is_knight & ~ a_is_knight & ~ c_is_knight) = false
+
+This is a contradiction, as the left-hand side of the equation is true (because b_is_knight is true, a_is_knight is false, and c_is_knight is false). Therefore, we have found a proof that the conjecture is true.
+
+The conjecture states that B is a knight, A is a knave, and C is a knight. Based on this proof, we can conclude that:
+
+- B is indeed a knight (equation_1).
+- A is indeed a knave (equation_2).
+- C is indeed a knight (equation_3).
+
+Therefore, the inhabitants A, B, and C are a knave, a knight, and a knight, respectively.
+
+
+Attempt 4:
+
+Based on the provided proof, we can determine the roles of A, B, and C.
+
+First, we have the following equations:
+
+- From a_says_split_3 and b_says_split_2, we get equation_1: b_is_knight
+- From equation_1, a_says_split_2, and b_says_split_1, we get equation_2: ~ a_is_knight
+- From equation_1, equation_2, and conjecture, we get equation_3: c_is_knight
+
+Now, we can analyze the results:
+
+- Since b_is_knight, we know that B is a knight.
+- Since ~ a_is_knight, we know that A is a knave.
+- Since c_is_knight, we know that C is a knight.
+
+Therefore, the solution is:
+
+b_is_knight & ~a_is_knight & ~c_is_knight
+
+This means that B is a knight, A is a knave, and C is a knight.
+
+
+Attempt 5:
+
+To determine whether A, B, and C are knights or knaves, we can analyze their statements and use the given axioms.
+
+The axiom "a_says" is: ( a_is_knight <=> ( b_is_knight & c_is_knight ) )
+We rewrite a_says to: ( ( b_is_knight | ~ a_is_knight ) & ( c_is_knight | ~ a_is_knight ) & ( ~ b_is_knight | ~ c_is_knight | a_is_knight ) )
+We split a_says and get "a_says_split_3": ( b_is_knight | ~ a_is_knight )
+
+The axiom "b_says" is: ( b_is_knight <=> ( ~ a_is_knight | ~ c_is_knight ) )
+We rewrite b_says to: ( b_is_knight <=> ( ~ a_is_knight | ~ c_is_knight ) )
+We rewrite b_says to: ( ( ~ b_is_knight | ~ a_is_knight | ~ c_is_knight ) & ( a_is_knight | b_is_knight ) & ( c_is_knight | b_is_knight ) )
+We split b_says and get "b_says_split_2": ( a_is_knight | b_is_knight )
+We split b_says and get "b_says_split_1": ( ~ b_is_knight | ~ a_is_knight | ~ c_is_knight )
+
+The axiom "conjecture" is: ( b_is_knight & ~ a_is_knight & ~ c_is_knight )
+We negate the conjecture and get: ~ ( b_is_knight & ~ a_is_knight & ~ c_is_knight )
+We rewrite the conjecture to: ( a_is_knight | c_is_knight | ~ b_is_knight )
+We split a_says and get "a_says_split_1": ( a_is_knight | ~ b_is_knight | ~ c_is_knight )
+
+From a_says_split_3 and b_says_split_2 we get the new equation "equation_1": b_is_knight
+From equation_1, a_says_split_2 and b_says_split_1 we get the new equation "equation_2": ~ a_is_knight
+From equation_1, equation_2 and conjecture we get the new equation "equation_3": c_is_knight
+By combining equation_1, equation_3, equation_2 and a_says_split_1 we get false and thus we found a proof that the conjecture was right.
+
+Therefore, the solution is:
+b_is_knight & ~ a_is_knight & ~ c_is_knight
+
+This means that B is a knight, A is a knave, and C is a knight.
+
+

@@ -1,141 +1,144 @@
 Attempt 1:
 
-To solve this puzzle, let's analyze the statements:
+To solve this, we can analyze the claims of each inhabitant and their implications.
 
-1. Marge claims that it's false that Bob is a knave. 
-   - If Marge is a knight, then Bob is indeed a knave (because knights always tell the truth).
-   - But if Marge is a knight, her statement would be true, which means Bob is not a knave. However, this contradicts the fact that knights always tell the truth.
-   - Therefore, Marge cannot be a knight. She must be a knave.
-   - Since Marge is a knave, her statement is false, which means Bob is indeed a knave.
+1. Marge claims that it's false that Bob is a knave. If Marge is a knight, then her statement is true, and Bob is indeed not a knave. However, if Marge is a knave, then her statement is false, which means Bob is actually a knave.
 
-2. Mel claims, “I could claim that Marge is a knight.”
-   - If Mel is a knight, then his statement is true, which means he could indeed claim that Marge is a knight.
-   - Since Mel is a knight, he must be telling the truth.
-   - But if Mel is a knight, then Marge is also a knight (because knights always tell the truth).
-   - This creates a contradiction, because we already determined that Marge is a knave.
-   - Therefore, Mel cannot be a knight. He must be a knave.
+2. Mel claims, “I could claim that Marge is a knight.” If Mel is a knight, then his statement is true, and he is indeed claiming that Marge is a knight. However, if Mel is a knave, then his statement is false, which means he is actually claiming that Marge is a knave.
 
-3. Bob claims, “I would tell you that Mel is a knight.”
-   - If Bob is a knight, then his statement is true, which means he would indeed tell you that Mel is a knight.
-   - Since Bob is a knight, he must be telling the truth.
-   - But if Bob is a knight, then Mel is also a knight (because knights always tell the truth).
-   - This creates a contradiction, because we already determined that Mel is a knave.
-   - Therefore, Bob cannot be a knight. He must be a knave.
+3. Bob claims, “I would tell you that Mel is a knight.” If Bob is a knight, then his statement is true, and he would indeed tell you that Mel is a knight. However, if Bob is a knave, then his statement is false, which means he would actually tell you that Mel is a knave.
 
-In conclusion, the inhabitants are:
+Now, let's combine the information. If Mel is a knight, then his statement is true, and he is claiming that Marge is a knight. But then, Marge's statement that it's false that Bob is a knave would be true, which means Bob is not a knave. However, this contradicts Bob's statement that he would tell you that Mel is a knight, because Bob would actually tell you that Mel is a knave. Therefore, Mel cannot be a knight.
 
-- Marge: a knave
-- Mel: a knave
-- Bob: a knave
+If Mel is a knave, then his statement is false, and he is claiming that Marge is a knave. But then, Marge's statement that it's false that Bob is a knave would be false, which means Bob is indeed a knave. This aligns with Bob's statement that he would tell you that Mel is a knight, because Bob would indeed tell you that Mel is a knight (although Mel is actually a knave).
+
+So, we can conclude that:
+
+- Mel is a knave.
+- Marge is a knight.
+- Bob is a knave.
 
 
 Attempt 2:
 
-To solve this, let's analyze each statement:
+To solve this, we can analyze each statement:
 
-1. Marge claims that it's false that Bob is a knave. If Marge is a knight, then it must be true that Bob is not a knave. But if Marge is a knave, then it must be false that Bob is not a knave, meaning Bob is actually a knave. Since we know Marge is either a knight or a knave, and the statement about Bob is false, we can conclude that Marge is a knight.
+1. Marge claims that it's false that Bob is a knave. 
+   - If Marge is a knight, then it's true that Bob is not a knave.
+   - If Marge is a knave, then it's false that Bob is not a knave, so Bob is a knave.
 
-2. Mel claims, “I could claim that Marge is a knight.” If Mel is a knight, then it must be true that Marge is a knight, which we've already determined to be the case. If Mel is a knave, then it must be false that Marge is a knight, which means Marge is actually a knave. But we've already concluded that Marge is a knight, so Mel must be a knight.
+2. Mel claims, “I could claim that Marge is a knight.”
+   - If Mel is a knight, then it's true that Mel could claim Marge is a knight.
+   - If Mel is a knave, then it's false that Mel could claim Marge is a knight, so Mel is a knight.
 
-3. Bob claims, “I would tell you that Mel is a knight.” If Bob is a knight, then he would indeed tell the truth, and we know Mel is a knight. If Bob is a knave, then he would lie and tell us that Mel is a knight, which would be a false statement. Since we know Mel is a knight, Bob's statement is true, and Bob must be a knight.
+3. Bob claims, “I would tell you that Mel is a knight.”
+   - If Bob is a knight, then it's true that Bob would tell the truth, so Bob would say Mel is a knight.
+   - If Bob is a knave, then it's false that Bob would tell the truth, so Bob would lie and say Mel is a knave.
 
-Therefore, the inhabitants are:
-- Marge: Knight
-- Mel: Knight
-- Bob: Knight
+Let's analyze the statements together:
+
+- If Mel is a knight, then it's true that Mel could claim Marge is a knight. This means Marge is indeed a knight.
+- If Mel is a knave, then it's false that Mel could claim Marge is a knight. This means Mel is indeed a knave.
+- If Mel is a knight, then Bob would say Mel is a knight, so Bob is indeed a knight.
+- If Mel is a knave, then Bob would say Mel is a knave, so Bob is indeed a knave.
+
+So, the inhabitants are:
+- Marge is a knight.
+- Mel is a knave.
+- Bob is a knight.
 
 
 Attempt 3:
 
-To solve this, let's analyze the claims of each inhabitant.
+To solve this, we'll analyze each statement based on the roles of knights and knaves.
 
-Marge claims that it's false that Bob is a knave. If Marge is a knight, then her claim must be true, which means Bob is indeed a knave. However, if Marge is a knave, then her claim must be false, which means Bob is actually a knight.
+1. Marge claims that it's false that Bob is a knave. 
+   - If Marge is a knight, she's telling the truth. Therefore, Bob is indeed a knave.
+   - If Marge is a knave, she's lying. Therefore, Bob is actually a knight.
 
-Mel claims, “I could claim that Marge is a knight.” If Mel is a knight, then his claim must be true, which means he could indeed claim that Marge is a knight. However, if Mel is a knave, then his claim must be false, which means he couldn't claim that Marge is a knight.
+2. Mel claims, “I could claim that Marge is a knight.”
+   - If Mel is a knight, he's telling the truth. Therefore, Marge is indeed a knight.
+   - If Mel is a knave, he's lying. Therefore, Marge is actually a knave.
 
-Bob claims, “I would tell you that Mel is a knight.” If Bob is a knight, then his claim must be true, which means he would indeed tell you that Mel is a knight. However, if Bob is a knave, then his claim must be false, which means he would lie and say that Mel is not a knight.
+3. Bob claims, “I would tell you that Mel is a knight.”
+   - If Bob is a knight, he's telling the truth. Therefore, Mel is indeed a knight.
+   - If Bob is a knave, he's lying. Therefore, Mel is actually a knave.
 
 Now, let's combine the information:
 
-* If Mel is a knight, then his claim is true, and he would claim that Marge is a knight. But Marge claims that Bob is not a knave, which would make Bob a knight. However, Bob claims that Mel is a knight, which would be a lie if Bob is a knave. This creates a contradiction.
-* If Mel is a knave, then his claim is false, and he wouldn't claim that Marge is a knight. But Marge claims that Bob is not a knave, which would make Bob a knight. However, Bob claims that Mel is a knight, which would be a lie if Bob is a knave. This creates a contradiction.
+- If Marge is a knight, Bob is a knave (from statement 1).
+- If Marge is a knave, Bob is a knight (from statement 1).
+- If Marge is a knight, Mel is a knight (from statement 2).
+- If Marge is a knave, Mel is a knave (from statement 2).
+- If Mel is a knight, Bob is a knight (from statement 3).
+- If Mel is a knave, Bob is a knave (from statement 3).
 
-Since both scenarios create a contradiction, we can conclude that Mel is not a knight and is therefore a knave.
+Let's try to find a consistent solution.
 
-Now, let's re-evaluate the claims:
+- If Marge is a knight, Bob is a knave (statement 1). But if Bob is a knave, Mel is a knight (statement 3). However, if Mel is a knight, Bob is a knight (statement 3), which contradicts our assumption that Bob is a knave.
+- If Marge is a knave, Bob is a knight (statement 1). But if Bob is a knight, Mel is a knight (statement 3). However, if Mel is a knight, Marge is a knight (statement 2), which contradicts our assumption that Marge is a knave.
 
-* Marge claims that Bob is not a knave. If Marge is a knight, then Bob is indeed not a knave. But if Marge is a knave, then Bob is actually a knave. However, we already concluded that Mel is a knave, and Mel claims that Marge is a knight. This means that Mel's claim is false, and Marge is indeed a knight.
-* Bob claims that Mel is a knight. Since we already concluded that Mel is a knave, Bob's claim is false.
+However, if we consider the following combination:
+- Marge is a knight (statement 1).
+- Mel is a knight (statement 2 and 3).
+- Bob is a knave (statement 1).
 
-Therefore, the inhabitants are:
-
-* Marge: Knight
-* Mel: Knave
-* Bob: Knave
+This combination is consistent. Therefore, Marge is a knight, Mel is a knight, and Bob is a knave.
 
 
 Attempt 4:
 
-Let's analyze the statements:
+To solve this, let's analyze the statements given by each inhabitant:
 
-1. Marge claims that it's false that Bob is a knave. 
-   - If Marge is a knight, then it's true that Bob is not a knave, which means Bob is a knight.
-   - If Marge is a knave, then it's false that Bob is not a knave, which means Bob is a knave.
+1. Marge claims that it's false that Bob is a knave.
+   - If Marge is a knight, her statement would be true, meaning Bob is indeed a knave.
+   - If Marge is a knave, her statement would be false, meaning Bob is actually a knight.
 
 2. Mel claims, “I could claim that Marge is a knight.”
-   - If Mel is a knight, then Mel's statement is true, which means Mel could indeed claim that Marge is a knight.
-   - If Mel is a knave, then Mel's statement is false, which means Mel cannot claim that Marge is a knight.
+   - If Mel is a knight, he would indeed be able to claim that Marge is a knight, because knights always tell the truth.
+   - If Mel is a knave, he would lie about being able to claim that Marge is a knight, meaning Marge is actually a knave.
 
 3. Bob claims, “I would tell you that Mel is a knight.”
-   - If Bob is a knight, then Bob's statement is true, which means Bob would indeed tell you that Mel is a knight.
-   - If Bob is a knave, then Bob's statement is false, which means Bob would not tell you that Mel is a knight.
+   - If Bob is a knight, his statement would be true, meaning Mel is indeed a knight.
+   - If Bob is a knave, his statement would be false, meaning Mel is actually a knave.
 
-Now, let's combine the information:
+Now, let's put all these statements together. 
 
-- If Marge is a knight, then Bob is also a knight (from statement 1).
-- If Mel is a knight, then Mel's statement is true (from statement 2), which means Mel could claim that Marge is a knight.
-- If Bob is a knight, then Bob's statement is true (from statement 3), which means Bob would indeed tell you that Mel is a knight.
+- If Mel is a knight, then:
+  - Marge is a knight (because Mel says he could claim that Marge is a knight).
+  - Mel is telling the truth about himself, which is impossible for a knave.
+  - Bob is a knight (because Mel says he would tell the truth that Mel is a knight).
+  
+- If Mel is a knave, then:
+  - Marge is a knave (because Mel says he could claim that Marge is a knight).
+  - Mel is lying about himself, which is true for a knave.
+  - Bob is a knave (because Mel says he would tell the truth that Mel is a knight).
 
-Considering these points, the only possible scenario is that Mel is a knight. If Mel were a knave, Mel's statement would be false, and Mel would not be able to claim that Marge is a knight. 
-
-Now, let's analyze the remaining inhabitants:
-
-- Since Mel is a knight, Mel's statement is true, which means Mel could claim that Marge is a knight. Therefore, Marge is indeed a knight.
-- Since Marge is a knight, Bob is also a knight (from statement 1).
-
-In conclusion, the inhabitants are:
-
-- Marge: Knight
-- Mel: Knight
-- Bob: Knight
+Considering all possibilities, the only consistent solution is that Mel is a knight, Marge is a knave, and Bob is a knight.
 
 
 Attempt 5:
 
 Let's analyze the statements:
 
-1. Marge claims that it's false that Bob is a knave.
-   - If Marge is a knight, then Bob must indeed be a knave (because knights always tell the truth).
-   - If Marge is a knave, then Bob must be a knight (because knaves always lie).
-   - But Marge says it's false that Bob is a knave, which means Bob must actually be a knave (because knights always tell the truth).
-   - So, if Marge is a knight, Bob is a knave, and if Marge is a knave, Bob is a knight.
+1. Marge claims that it's false that Bob is a knave. If Marge is a knight, then her statement must be true, which means Bob is not a knave. If Marge is a knave, then her statement must be false, which means Bob is indeed a knave.
 
-2. Mel claims, “I could claim that Marge is a knight.”
-   - If Mel is a knight, then Mel's statement must be true. This means Mel could indeed claim that Marge is a knight.
-   - If Mel is a knave, then Mel's statement must be false. This means Mel cannot claim that Marge is a knight.
-   - However, Mel does claim that Marge is a knight, which means Mel must be a knight (because knaves always lie).
+2. Mel claims, “I could claim that Marge is a knight.” If Mel is a knight, then his statement must be true, which means he can indeed claim that Marge is a knight. If Mel is a knave, then his statement must be false, which means he cannot claim that Marge is a knight.
 
-3. Bob claims, “I would tell you that Mel is a knight.”
-   - If Bob is a knight, then Bob's statement must be true. This means Bob would indeed tell you that Mel is a knight.
-   - If Bob is a knave, then Bob's statement must be false. This means Bob would not tell you that Mel is a knight.
-   - However, Bob claims that he would tell you that Mel is a knight, which means Bob must be a knight (because knaves always lie).
+3. Bob claims, “I would tell you that Mel is a knight.” If Bob is a knight, then his statement must be true, which means he would indeed tell you that Mel is a knight. If Bob is a knave, then his statement must be false, which means he would not tell you that Mel is a knight.
 
-From the analysis, we can conclude that:
+Now, let's combine the information:
 
-- Marge is a knave.
-- Mel is a knight.
-- Bob is a knight.
+- If Marge is a knight, then Bob is not a knave (from statement 1). But if Bob is not a knave, then he must be a knight (since knaves always lie). This means that Bob's statement (statement 3) must be true, which means he would indeed tell you that Mel is a knight. However, Mel's statement (statement 2) must be false, which means Mel is a knave.
 
-So, the inhabitants are: Marge is a knave, Mel is a knight, and Bob is a knight.
+- If Marge is a knave, then Bob is indeed a knave (from statement 1). But if Bob is a knave, then his statement (statement 3) must be false, which means he would not tell you that Mel is a knight. This means that Mel's statement (statement 2) must be true, which means Mel is a knight.
+
+However, if Mel is a knight, then his statement (statement 2) must be true, which means he can indeed claim that Marge is a knight. But Marge's statement (statement 1) must be false, which means Marge is a knave.
+
+Therefore, the inhabitants are:
+
+- Marge: knave
+- Mel: knight
+- Bob: knight
 
 

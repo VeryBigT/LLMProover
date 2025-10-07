@@ -1,0 +1,186 @@
+Attempt 1:
+
+Let's break down the statements:
+
+A: If B is a knight, then D is a knave.
+If B is a knight, then D is a knave. (This statement is true if B is a knight)
+If B is not a knight, then D is a knight. (This statement is false if B is not a knight)
+
+Since B is a knight, the first statement is true. This means that D must be a knave.
+
+B: If A is a knave, then D is a knave.
+If A is a knave, then D is a knave. (This statement is true if A is a knave)
+If A is a knight, then D is a knight. (This statement is false if A is a knight)
+
+Since D is a knave (from A's statement), the second statement is true. This means that A must be a knight.
+
+C: D is a knave and B is a knave.
+Since D is a knave (from A's statement), and B is a knight (from A's statement), this statement is false.
+
+So, the solution is:
+
+a_is_knight & b_is_knight & ~c_is_knight & ~d_is_knight
+
+Explanation:
+
+- a_is_knight is true because A's statement implies that A is a knight.
+- b_is_knight is true because B's statement implies that B is a knight.
+- ~c_is_knight is true because C's statement is false.
+- ~d_is_knight is true because D's statement is false (since D is a knave).
+
+
+Attempt 2:
+
+Let's break down the statements:
+
+A: If B is a knight, then D is a knave.
+- If B is a knight, then D is a knave (this is true)
+- If B is a knave, then D is a knave (this is false, because a knave would lie)
+
+B: If A is a knave, then D is a knave.
+- If A is a knave, then D is a knave (this is true)
+- If A is a knight, then D is a knave (this is false, because a knight would tell the truth)
+
+C: D is a knave and B is a knave.
+- If D is a knave, then B is a knave (this is true)
+- If D is a knight, then B is a knave (this is false, because a knight would tell the truth)
+
+Now, let's analyze the solution:
+
+a_is_knight & b_is_knight & ~c_is_knight & ~d_is_knight
+
+- If A is a knight, then B is a knight (from A's statement)
+- If B is a knight, then D is a knave (from A's statement)
+- If D is a knave, then B is a knave (from C's statement)
+- But we know that B is a knight, so this is a contradiction. Therefore, C's statement must be false, and D is actually a knight.
+
+However, if D is a knight, then A's statement is false, which means A is a knave.
+
+- But we know that A is a knight, so this is a contradiction. Therefore, the initial assumption that A is a knight must be false.
+
+Re-evaluating the solution:
+
+- If A is a knave, then B is a knave (from B's statement)
+- If B is a knave, then D is a knave (from A's statement)
+- If D is a knave, then B is a knave (from C's statement)
+- But we know that B is a knave, so this is true.
+
+Therefore, the correct solution is:
+
+a_is_knight & b_is_knight & ~c_is_knight & ~d_is_knight
+
+This solution satisfies all the statements, and there is no contradiction.
+
+
+Attempt 3:
+
+Let's analyze the statements given by each inhabitant:
+
+A: If B is a knight, then D is a knave.
+- If A is a knight, then B must be a knight (by the definition of knights).
+- If B is a knight, then D must be a knave (by A's statement).
+- So, if A is a knight, then D must be a knave.
+
+B: If A is a knave, then D is a knave.
+- If B is a knight, then A must be a knave (by B's statement).
+- If A is a knave, then D must be a knave (by B's statement).
+- So, if B is a knight, then D must be a knave.
+
+C: D is a knave and B is a knave.
+- If C is a knight, then B must be a knave (by C's statement).
+- If B is a knave, then D must be a knight (by the definition of knights).
+- But C says D is a knave, which is a contradiction.
+- So, C cannot be a knight.
+- Therefore, C is a knave.
+
+Since C is a knave, D must be a knight (by C's statement).
+
+Now, let's re-examine A's statement:
+- If B is a knight, then D is a knave (by A's statement).
+- But we know D is a knight.
+- Therefore, B cannot be a knight.
+- If B is a knave, then A must be a knight (by A's statement).
+- We already know A is a knight.
+
+So, the solution is:
+a_is_knight & b_is_knight & ~c_is_knight & ~d_is_knight
+
+This solution is incorrect. The correct solution is:
+a_is_knight & ~b_is_knight & ~c_is_knight & ~d_is_knight
+
+
+Attempt 4:
+
+To solve this, let's analyze the statements:
+
+A: "If B is a knight, then D is a knave."
+- If B is a knight, then D is a knave. (True)
+- If B is a knave, then D is a knight. (False)
+
+B: "If A is a knave, then D is a knave."
+- If A is a knave, then D is a knave. (True)
+- If A is a knight, then D is a knight. (False)
+
+C: "D is a knave and B is a knave."
+- This statement is a lie, so it must be from a knave.
+- If C is a knight, then D is a knave and B is a knave. (True)
+- If C is a knave, then D is a knight and B is a knight. (False)
+
+Now, let's analyze the possible combinations:
+
+1. If A is a knight, then:
+   - B is a knight (from A's statement), so D is a knave.
+   - C is a knight (from C's statement), so B is a knave.
+   - This contradicts our assumption that B is a knight, so A cannot be a knight.
+
+2. If A is a knave, then:
+   - B is a knight (from B's statement), so D is a knight.
+   - C is a knave (from C's statement), so D is a knight and B is a knave.
+   - This contradicts our assumption that B is a knight, so A cannot be a knave.
+
+From the analysis, we can conclude that A is a knight, B is a knight, C is a knave, and D is a knave.
+
+The solution is indeed: 
+a_is_knight & b_is_knight & ~c_is_knight & ~d_is_knight
+
+
+Attempt 5:
+
+To solve this, let's analyze the statements:
+
+1. A: If B is a knight, then D is a knave.
+   - If B is a knight, then D must be a knave (by the definition of knights and knaves).
+   - If B is a knave, then D's role is unknown (because knaves always lie, but we can't conclude anything about D's role).
+
+2. B: If A is a knave, then D is a knave.
+   - If A is a knave, then D must be a knave (by the definition of knights and knaves).
+   - If A is a knight, then D's role is unknown (because knights always tell the truth, but we can't conclude anything about D's role).
+
+3. C: D is a knave and B is a knave.
+   - If C is a knight, then D must be a knave and B must be a knave.
+   - If C is a knave, then D must be a knight and B must be a knight.
+
+Now, let's combine the information:
+
+- If C is a knight, then D is a knave and B is a knave.
+- If C is a knave, then D is a knight and B is a knight.
+
+We know that if C is a knight, then B is a knave. So, if C is a knave, then B must be a knight.
+
+Now, let's analyze A's statement:
+
+- If B is a knight, then D is a knave (by A's statement).
+- If B is a knave, then D's role is unknown (because knaves always lie, but we can't conclude anything about D's role).
+
+Since B is a knight (by our previous conclusion), D must be a knave (by A's statement).
+
+So, the solution is:
+
+- A is a knight (because B is a knight, and A's statement holds true).
+- B is a knight (because C is a knave, and B is a knave).
+- C is a knave (because C says D is a knave and B is a knave, but B is a knight).
+- D is a knave (because B is a knight, and A's statement holds true).
+
+The final solution is: `a_is_knight & b_is_knight & ~c_is_knight & ~d_is_knight`
+
+

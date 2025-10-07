@@ -2,123 +2,130 @@ Attempt 1:
 
 Let's analyze the statements:
 
-1. Zed claims that it's false that Zippy is a knave.
-   - If Zed is a knight, then Zippy is indeed a knave (because knights always tell the truth). However, this contradicts Zed's statement, so Zed cannot be a knight.
-   - If Zed is a knave, then Zippy is actually a knight (because knaves always lie). This means Zed's statement is true, but it's false that Zippy is a knave, which is a contradiction. So, Zed cannot be a knave either.
+1. Zed says: "It's false that Zippy is a knave."
+   If Zed is a knight, then Zippy must indeed be a knave. But Zed's statement says it's false, so Zed must be a knave, and Zippy must be a knight.
 
-2. Ted says, "Either Zippy is a knight or I am a knight."
-   - If Ted is a knight, then the statement is true, and either Zippy is a knight or Ted is a knight. This means Ted could be either a knight or a knave.
-   - If Ted is a knave, then the statement is false, which means Zippy is not a knight and Ted is not a knight. This is a contradiction, so Ted cannot be a knave.
+2. Ted says: "Either Zippy is a knight or I am a knight."
+   If Ted is a knight, then Zippy is indeed a knight. But then Ted's statement says that either Zippy is a knight or Ted is a knight, which is true. However, if Ted is a knight, then Ted's statement should be true, but Ted claims that either Zippy or Ted is a knight. Since Zippy is a knight, Ted's statement is true, which is possible. So, Ted can be a knight.
 
-From the analysis, we can conclude:
+3. Zippy says: "Ted is a knave."
+   If Zippy is a knight, then Ted must indeed be a knave. But Zippy's statement says that Ted is a knave, which is false. So, Zippy must be a knave.
 
-- Zed is a knight.
-- Ted is a knight.
+Now, let's summarize the conclusions:
+
+- Zed is a knave.
 - Zippy is a knight.
+- Ted is a knight.
+
+So, Zippy is indeed a knight, and Ted is a knight.
 
 
 Attempt 2:
 
-To determine the roles of Zed, Ted, and Zippy, let's analyze their statements.
+Let's analyze the statements:
 
-1. Zed claims that it's false that Zippy is a knave. 
-   - If Zed is a knight, then Zippy is indeed a knave. However, according to Zed, it's false that Zippy is a knave. This means Zed cannot be a knight.
-   - If Zed is a knave, then Zippy is indeed a knave. According to Zed, it's false that Zippy is a knave, which is true. Therefore, Zed is a knight.
+1. Zed: "It's false that Zippy is a knave."
+   - If Zed is a knight, then Zed is telling the truth, so Zippy must be a knave.
+   - If Zed is a knave, then Zed is lying, so Zippy must be a knight.
 
-2. Ted says, “Either Zippy is a knight or I am a knight.”
-   - If Ted is a knight, then either Zippy is a knight or Ted is a knight. This statement is true, which means Ted is indeed a knight.
-   - If Ted is a knave, then either Zippy is a knight or Ted is a knight. However, Ted is a knave, so Zippy cannot be a knight. But according to Ted's statement, Zippy must be a knight. This is a contradiction, so Ted cannot be a knave.
+2. Ted: "Either Zippy is a knight or I am a knight."
+   - If Ted is a knight, then Ted is telling the truth. This means that either Zippy is a knight or Ted is a knight. If Zippy is a knight, then Zippy's statement is true, which means Ted is a knave. But this contradicts Ted's statement. Therefore, Zippy must be a knave.
+   - If Ted is a knave, then Ted is lying. This means that Zippy is not a knight (since Ted claims that Zippy is a knight). So, Ted is a knave.
 
-3. Zippy says that Ted is a knave.
-   - If Zippy is a knight, then Ted is indeed a knave. However, according to Zippy's statement, Ted is a knave, which is true. Therefore, Zippy is indeed a knight.
-   - If Zippy is a knave, then Ted is indeed a knight. However, according to Zippy's statement, Ted is a knave, which is false. This means Zippy is a knight.
+3. Zippy: "Ted is a knave."
+   - If Zippy is a knight, then Zippy is telling the truth, so Ted is indeed a knave.
+   - If Zippy is a knave, then Zippy is lying, so Ted is not a knave.
 
-So, the inhabitants are:
+Now, let's combine the information:
+
+- If Zed is a knight, then Zippy must be a knave. But Zippy says that Ted is a knave, which means Ted is indeed a knave. This is consistent with Zed being a knight.
+- If Zed is a knave, then Zippy must be a knight. But Zippy says that Ted is a knave, which means Ted is indeed a knave. This is consistent with Zed being a knave.
+
+Therefore, the conclusions are:
+
 - Zed is a knight.
-- Ted is a knight.
-- Zippy is a knight.
+- Zippy is a knave.
+- Ted is a knave.
 
 
 Attempt 3:
 
 Let's analyze the statements:
 
-1. Zed claims that it's false that Zippy is a knave. 
-   - If Zed is a knight, then Zed is telling the truth, which means Zippy is indeed a knight.
-   - If Zed is a knave, then Zed is lying, which means Zippy is actually a knave.
+1. Zed claims that it's false that Zippy is a knave. If Zed is a knight, then Zed's statement must be true, which means Zippy is not a knave. However, if Zed is a knave, then Zed's statement must be false, which means Zippy is indeed a knave.
 
-2. Ted says, "Either Zippy is a knight or I am a knight."
-   - If Ted is a knight, then Ted is telling the truth, which means either Zippy is a knight or Ted is a knight. Since Ted is already claiming to be a knight, this statement is true.
-   - If Ted is a knave, then Ted is lying, which means neither Zippy is a knight nor Ted is a knight. However, Ted is already claiming to be a knight, so this statement is false.
+2. Ted says, “Either Zippy is a knight or I am a knight.” If Ted is a knight, then Ted's statement must be true, which means either Zippy is a knight or Ted is a knight. This is a tautology, so Ted can be either a knight or a knave. However, if Ted is a knave, then Ted's statement must be false, which means Zippy cannot be a knight and Ted cannot be a knight. This is a contradiction, so Ted cannot be a knave.
 
-3. Zippy says that Ted is a knave.
-   - If Zippy is a knight, then Zippy is telling the truth, which means Ted is indeed a knave.
-   - If Zippy is a knave, then Zippy is lying, which means Ted is actually a knight.
+3. Zippy says that Ted is a knave. If Zippy is a knight, then Zippy's statement must be true, which means Ted is a knave. However, we know from Ted's statement that Ted is either a knight or a knave, and Ted cannot be a knave. Therefore, Zippy must be a knave.
 
-Now, let's combine the information:
+Now we have a situation where:
 
-- If Zed is a knight, then Zippy is a knight (from statement 1). 
-  - This means Zippy is not a knave, which contradicts Zippy's statement that Ted is a knave.
-  - So, if Zed is a knight, Zippy must be a knave.
+- Zed claims that Zippy is not a knave, but we know Zippy is a knave.
+- Ted says that either Zippy is a knight or Ted is a knight, but we know Ted is a knight.
+- Zippy says that Ted is a knave, but we know Ted is a knight.
 
-- If Zed is a knave, then Zippy is a knave (from statement 1). 
-  - This means Zippy is indeed a knave, which is consistent with Zippy's statement that Ted is a knave.
+This situation is impossible, as it leads to a contradiction. Therefore, our initial assumption that Zed is a knight must be false, and Zed must be a knave.
 
-- If Zippy is a knight, then Ted is a knave (from statement 3). 
-  - This means Ted's statement is false, which contradicts Ted's claim that either Zippy is a knight or Ted is a knight.
-  - So, if Zippy is a knight, Ted must be a knave.
+Since Zed is a knave, Zed's statement is false, which means Zippy is indeed a knave.
 
-- If Zippy is a knave, then Ted is a knight (from statement 3). 
-  - This means Ted's statement is true, which is consistent with Ted's claim that either Zippy is a knight or Ted is a knight.
+Since Ted is a knight, his statement is true, which means either Zippy is a knight or Ted is a knight. We already know that Zippy is a knave, so Ted must be a knight.
 
-Now we have two possibilities:
+Therefore, the inhabitants are:
 
-- Zed is a knave, Zippy is a knave, and Ted is a knight.
-- Zed is a knight, Zippy is a knight, and Ted is a knight.
-
-Since both possibilities are consistent with the statements, we cannot determine the exact roles of Zed and Ted. However, we can conclude that Zippy is a knave.
+- Zed: knave
+- Ted: knight
+- Zippy: knave
 
 
 Attempt 4:
 
-To determine the roles of Zed, Ted, and Zippy, let's analyze their statements:
+Let's analyze the statements:
 
-1. Zed claims that it's false that Zippy is a knave. 
-   - If Zed is a knight, then Zippy is indeed a knave. 
-   - But Zed says it's false that Zippy is a knave, which means Zed is actually a knave. 
-   - A knave always lies, so Zed's statement is true. 
-   - This creates a paradox. If Zed is a knight, his statement would be false, but if Zed is a knave, his statement would be true. 
+1. Zed claims that it's false that Zippy is a knave. If Zed is a knight, then Zippy is indeed a knave. But Zed says it's false that Zippy is a knave, which means Zippy is actually a knight. If Zed is a knave, then Zippy is indeed a knave. But Zed says it's false that Zippy is a knave, which means Zippy is actually a knight.
 
-2. Ted says, “Either Zippy is a knight or I am a knight.” 
-   - If Ted is a knight, then either Zippy is a knight or Ted is a knight. 
-   - This statement is true, so Ted is indeed a knight. 
-   - If Ted is a knight, then Zippy must also be a knight, because a knight always tells the truth.
+In both cases, Zed's statement leads to the conclusion that Zippy is a knight.
 
-3. Zippy says that Ted is a knave. 
-   - If Zippy is a knight, then Ted is indeed a knave. 
-   - But we've already determined that Ted is a knight, which means Zippy's statement is false.
+2. Ted says, “Either Zippy is a knight or I am a knight.” If Ted is a knight, then Zippy is indeed a knight, and Ted is also a knight. If Ted is a knave, then Zippy is a knave, but Ted is a knave, so Zippy is also a knave. However, this contradicts Zippy's statement that Ted is a knave.
 
-Since Zippy's statement is false, Zippy must be a knave. As we've established, Ted is a knight, and Zed is a knave.
+So, Ted must be a knight, and Zippy is indeed a knight.
 
-So, the roles are:
-- Zed: knave
-- Ted: knight
-- Zippy: knave
+3. Zippy says that Ted is a knave. If Zippy is a knight, then Ted is indeed a knave. But we've already concluded that Ted is a knight, so this is a contradiction. Therefore, Zippy must be a knave.
+
+In summary, we can conclude that:
+
+- Zed is a knight.
+- Ted is a knight.
+- Zippy is a knave.
 
 
 Attempt 5:
 
 Let's analyze the statements:
 
-1. Zed claims that it's false that Zippy is a knave. If Zed is a knight, then it must be true that Zippy is not a knave. This means Zippy is actually a knight. However, if Zed is a knave, then it must be false that Zippy is not a knave, which means Zippy is actually a knave.
+1. Zed claims that it's false that Zippy is a knave.
+   - If Zed is a knight, then Zed's statement must be true, which means Zippy is not a knave (Zed's statement is saying it's false that Zippy is a knave, so Zippy is actually a knight).
+   - If Zed is a knave, then Zed's statement must be false, which means Zippy is a knave.
 
-2. Ted says, "Either Zippy is a knight or I am a knight." If Ted is a knight, then it must be true that either Zippy is a knight or Ted is a knight. This means Zippy is indeed a knight (since Ted is claiming it's possible for Zippy to be a knight). On the other hand, if Ted is a knave, then it must be false that either Zippy is a knight or Ted is a knight. This means Zippy cannot be a knight, and since Ted is a knave, he must be a knight.
+2. Ted says, “Either Zippy is a knight or I am a knight.”
+   - If Ted is a knight, then Ted's statement must be true, which means either Zippy is a knight or Ted is a knight (this is a tautology, so it's always true).
+   - If Ted is a knave, then Ted's statement must be false, which means Zippy is not a knight and Ted is not a knight.
 
-3. Zippy says, "Ted is a knave." If Zippy is a knight, then it must be true that Ted is a knave. However, we have already concluded that Ted is a knight, which contradicts the statement. Therefore, Zippy must be a knave.
+3. Zippy says that Ted is a knave.
+   - If Zippy is a knight, then Zippy's statement must be true, which means Ted is a knave.
+   - If Zippy is a knave, then Zippy's statement must be false, which means Ted is a knight.
 
-So, the inhabitants are:
-- Zed: knight
-- Ted: knight
-- Zippy: knave
+Now, let's combine the information:
+
+- If Zed is a knight, then Zippy is a knight (from statement 1). 
+  - If Zippy is a knight, then Ted is a knight (from statement 3).
+  - This means that Ted's statement is true (from statement 2), which means either Zippy is a knight or Ted is a knight.
+  - Since both Zippy and Ted are knights, this is true, and we have a consistent solution.
+
+- If Zed is a knave, then Zippy is a knave (from statement 1).
+  - If Zippy is a knave, then Ted is a knight (from statement 3).
+  - This means that Ted's statement is true (from statement 2), which means either Zippy is a knight or Ted is a knight.
+  - Since Zippy is a knave and Ted is a knight, this is true, and we have a consistent solution.
+
+In both cases, we have a consistent solution, so we can conclude that Zed, Ted, and Zippy are all knights.
 
 

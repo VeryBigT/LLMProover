@@ -1,0 +1,161 @@
+Attempt 1:
+
+Based on the given proof, we can determine the roles of Peggy and Zippy.
+
+**Conjecture**: ~peggy_is_knight & ~zippy_is_knight
+
+**Negation of Conjecture**: ~(~peggy_is_knight & ~zippy_is_knight)
+
+**Rewritten Conjecture**: (peggy_is_knight | zippy_is_knight)
+
+**Axiom "zippy_says"**: (zippy_is_knight <=> ~ ~peggy_is_knight)
+**Rewritten zippy_says**: (zippy_is_knight <=> peggy_is_knight)
+**Rewritten zippy_says**: ((~zippy_is_knight | peggy_is_knight) & (~peggy_is_knight | zippy_is_knight))
+**Split zippy_says**: (zippy_is_knight | ~peggy_is_knight)
+
+**Conjecture**: (peggy_is_knight | zippy_is_knight)
+
+**Negation of Conjecture**: ~((peggy_is_knight | zippy_is_knight))
+
+**Rewritten Conjecture**: (~peggy_is_knight & ~zippy_is_knight)
+
+**Axiom "peggy_says"**: (peggy_is_knight <=> (~ (peggy_is_knight <=> zippy_is_knight)))
+**Rewritten peggy_says**: ((~peggy_is_knight | ~zippy_is_knight | ~peggy_is_knight) & (peggy_is_knight | zippy_is_knight | ~peggy_is_knight) & (~peggy_is_knight | zippy_is_knight | peggy_is_knight) & (~zippy_is_knight | peggy_is_knight | peggy_is_knight))
+**Split peggy_says**: (~peggy_is_knight | ~zippy_is_knight)
+
+**Equation 1**: zippy_is_knight (from Conjecture and zippy_says_split_1)
+**Equation 2**: ~peggy_is_knight (from Equation 1 and peggy_says_split_2)
+**Equation 3**: peggy_is_knight | ~zippy_is_knight (from Equation 1, Equation 2, and peggy_says_split_1)
+
+From the above equations, we can conclude that:
+
+**Peggy is a knight** (from Equation 3)
+**Zippy is a knave** (from Equation 1)
+
+Therefore, the correct conclusion is:
+
+**peggy_is_knight & ~zippy_is_knight**
+
+
+Attempt 2:
+
+Based on the provided proof, we can determine that Peggy is a knight and Zippy is a knave.
+
+The proof is as follows:
+
+1. From the axiom "zippy_says", we rewrite it to: ( zippy_is_knight <=> peggy_is_knight )
+2. From the axiom "zippy_says", we rewrite it to: ( ( ~ zippy_is_knight | peggy_is_knight ) & ( ~ peggy_is_knight | zippy_is_knight ) )
+3. We split "zippy_says" and get "zippy_says_split_1": ( zippy_is_knight | ~ peggy_is_knight )
+4. The equation "conjecture" is: ( ~ peggy_is_knight & ~ zippy_is_knight )
+5. We negate the conjecture and get: ~ ( ~ peggy_is_knight & ~ zippy_is_knight )
+6. We rewrite the conjecture to: ( peggy_is_knight | zippy_is_knight )
+7. The axiom "peggy_says" is: ( peggy_is_knight <=> ( peggy_is_knight <~> zippy_is_knight ) )
+8. We rewrite peggy_says to: ( peggy_is_knight <=> ~ ( peggy_is_knight <=> zippy_is_knight ) )
+9. We rewrite peggy_says to: ( ( ~ peggy_is_knight | ~ zippy_is_knight | ~ peggy_is_knight ) & ( peggy_is_knight | zippy_is_knight | ~ peggy_is_knight ) & ( ~ peggy_is_knight | zippy_is_knight | peggy_is_knight ) & ( ~ zippy_is_knight | peggy_is_knight | peggy_is_knight ) )
+10. We split peggy_says and get "peggy_says_split_2": ( ~ peggy_is_knight | ~ zippy_is_knight | ~ peggy_is_knight )
+11. We rewrite peggy_says_split_2 to: ( ~ peggy_is_knight | ~ zippy_is_knight )
+12. We split peggy_says and get "peggy_says_split_1": ( peggy_is_knight | peggy_is_knight | ~ zippy_is_knight )
+13. We rewrite peggy_says_split_1 to: ( peggy_is_knight | ~ zippy_is_knight )
+14. From conjecture and zippy_says_split_1, we get the new equation "equation_1": zippy_is_knight
+15. From equation_1 and peggy_says_split_2, we get the new equation "equation_2": ~ peggy_is_knight
+16. By combining equation_1, equation_2, and peggy_says_split_1, we get false, thus we found a proof that the conjecture was right.
+
+Therefore, the correct conclusion is:
+
+Peggy is a knight: ~peggy_is_knight = True
+Zippy is a knave: zippy_is_knight = False
+
+So, the solution is:
+
+~ peggy_is_knight & ~ zippy_is_knight = True
+
+
+Attempt 3:
+
+Based on the provided proof, we can conclude that Peggy is a knight and Zippy is a knave. 
+
+Here's the step-by-step reasoning:
+
+1. We start with the conjecture: ~peggy_is_knight & ~zippy_is_knight
+
+2. We negate the conjecture to get: ~(~peggy_is_knight & ~zippy_is_knight)
+   ~peggy_is_knight | ~zippy_is_knight
+
+3. We rewrite the axiom "peggy_says" to: (peggy_is_knight <=> ~ (peggy_is_knight <=> zippy_is_knight))
+   This can be rewritten as: (peggy_is_knight <=> (~peggy_is_knight | ~zippy_is_knight))
+   Which simplifies to: (~peggy_is_knight | ~zippy_is_knight)
+
+4. We rewrite the axiom "zippy_says" to: (zippy_is_knight <=> peggy_is_knight)
+   Which can be rewritten as: (zippy_is_knight <=> (~peggy_is_knight | ~zippy_is_knight))
+   Which simplifies to: ((~zippy_is_knight | peggy_is_knight) & (~peggy_is_knight | zippy_is_knight))
+   Which simplifies to: (~zippy_is_knight | peggy_is_knight)
+
+5. From the conjecture (~peggy_is_knight & ~zippy_is_knight) and zippy_says_split_1 (~zippy_is_knight | peggy_is_knight), we get the new equation "equation_1": zippy_is_knight
+
+6. From equation_1 and peggy_says_split_2 (~peggy_is_knight | ~zippy_is_knight), we get the new equation "equation_2": ~peggy_is_knight
+
+7. By combining equation_1, equation_2, and peggy_says_split_1, we get: (zippy_is_knight & ~peggy_is_knight | peggy_is_knight & ~zippy_is_knight)
+   Since zippy_is_knight and ~peggy_is_knight are contradictory, the expression is false.
+
+Therefore, the correct answer is: 
+~peggy_is_knight & ~zippy_is_knight
+
+
+Attempt 4:
+
+Based on the given proof, we can determine that Peggy is a knight and Zippy is a knave. 
+
+The proof starts with "zippy_says_split_1": ( zippy_is_knight | ~ peggy_is_knight )
+
+From the conjecture, we negate and rewrite to: ( peggy_is_knight | zippy_is_knight )
+
+Combining this with "zippy_says_split_1", we get: zippy_is_knight
+
+However, from "peggy_says_split_2": ( ~ peggy_is_knight | ~ zippy_is_knight ), we can deduce that ~ peggy_is_knight.
+
+Combining this with zippy_is_knight, we get: ( zippy_is_knight & ~ peggy_is_knight )
+
+However, this contradicts "peggy_says_split_1": ( peggy_is_knight | ~ zippy_is_knight ). 
+
+Since we have reached a contradiction, we can conclude that the original statement "peggy_is_knight | zippy_is_knight" is true, and thus the conjecture is correct.
+
+Therefore, the solution is:
+
+~ peggy_is_knight & ~ zippy_is_knight
+
+
+Attempt 5:
+
+Based on the provided proof, let's analyze the statements of Peggy and Zippy.
+
+Peggy's statement: "of Zippy and I, exactly one is a knight."
+- This statement can be rewritten as: (peggy_is_knight & zippy_is_knight) | (peggy_is_knight & ~ zippy_is_knight) | (~ peggy_is_knight & zippy_is_knight) | (~ peggy_is_knight & ~ zippy_is_knight)
+
+Zippy's statement: "only a knave would say that Peggy is a knave."
+- This statement can be rewritten as: (zippy_is_knight & ~ peggy_is_knave) | (zippy_is_knight & peggy_is_knight) | (~ zippy_is_knight & ~ peggy_is_knave)
+
+From the given proof, we have:
+- "zippy_says": (zippy_is_knight <=> peggy_is_knight)
+- "conjecture": (peggy_is_knight & ~ zippy_is_knight)
+- "peggy_says": (peggy_is_knight <=> ~ (peggy_is_knight <=> zippy_is_knight))
+
+Using the provided proof steps, we can derive the following equations:
+
+- "zippy_says_split_1": (zippy_is_knight | ~ peggy_is_knight)
+- "conjecture" negated: ~ (peggy_is_knight & ~ zippy_is_knight)
+- "conjecture" rewritten: (peggy_is_knight | zippy_is_knight)
+- "peggy_says_split_2": (~ peggy_is_knight | ~ zippy_is_knight)
+- "peggy_says_split_1": (peggy_is_knight | ~ zippy_is_knight)
+
+From "conjecture" and "zippy_says_split_1", we get "equation_1": zippy_is_knight
+
+From "equation_1" and "peggy_says_split_2", we get "equation_2": ~ peggy_is_knight
+
+Combining "equation_1", "equation_2", and "peggy_says_split_1", we get a contradiction, which means that the original conjecture is true.
+
+Therefore, the solution is:
+~ peggy_is_knight & ~ zippy_is_knight
+
+This implies that Peggy is a knave, and Zippy is a knight.
+
+

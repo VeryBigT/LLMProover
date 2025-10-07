@@ -1,0 +1,174 @@
+Attempt 1:
+
+To determine whether A and B are knights or knaves, let's analyze the given statements and equations.
+
+We start with the conjecture: (b_is_knight & ~ a_is_knight)
+
+We negate the conjecture and get: ~ (b_is_knight & ~ a_is_knight)
+We rewrite the conjecture to: (a_is_knight | ~ b_is_knight)
+
+The axiom "a_says" is: (a_is_knight <=> ( ~ a_is_knight & ~ b_is_knight ))
+We rewrite a_says to: (a_is_knight <=> ( ~ a_is_knight & ~ b_is_knight ))
+We rewrite a_says to: (( ~ a_is_knight | ~ a_is_knight ) & ( ~ b_is_knight | ~ a_is_knight ) & ( a_is_knight | b_is_knight | a_is_knight ))
+We split a_says and get "a_says_split_2": (~ a_is_knight | ~ a_is_knight)
+We rewrite a_says_split_2 to: ~ a_is_knight
+We split a_says and get "a_says_split_1": (a_is_knight | b_is_knight | a_is_knight)
+We rewrite a_says_split_1 to: (a_is_knight | b_is_knight)
+
+From conjecture and a_says_split_2 we get the new equation "equation_1": ~ b_is_knight
+By combining equation_1, equation_2_split_2 and a_says_split_1 we get false and thus we found a proof that the conjecture was right.
+
+Now, let's analyze the statements:
+- A says: "Both of us are knaves." If A is a knight, then A is telling the truth, which means B is also a knight. However, if B is a knight, then B would say that both A and B are knaves, which is a lie. Therefore, A cannot be a knight.
+- If A is a knave, then A is lying, which means A is not a knave (A is a knight). However, if A is a knight, then A is telling the truth, which means B is also a knight. This creates a contradiction.
+
+Since we have a proof that the conjecture is true, we can conclude that A is a knight and B is a knight.
+
+Therefore, A is a knight and B is a knight.
+
+
+Attempt 2:
+
+Let's analyze the given statements and equations.
+
+The equation "conjecture" is: ( b_is_knight & ~ a_is_knight )
+
+We negate the conjecture and get: ~ ( b_is_knight & ~ a_is_knight )
+
+We rewrite the conjecture to: ( a_is_knight | ~ b_is_knight )
+
+The axiom "a_says" is: ( a_is_knight <=> ( ~ a_is_knight & ~ b_is_knight ) )
+
+We rewrite a_says to: ( a_is_knight <=> ( ~ a_is_knight & ~ b_is_knight ) )
+
+We rewrite a_says to: ( ( ~ a_is_knight | ~ a_is_knight ) & ( ~ b_is_knight | ~ a_is_knight ) & ( a_is_knight | b_is_knight | a_is_knight ) )
+
+We split a_says and get "a_says_split_2": ( ~ a_is_knight | ~ a_is_knight )
+
+We rewrite a_says_split_2 to: ~ a_is_knight
+
+We split a_says and get "a_says_split_1": ( a_is_knight | b_is_knight | a_is_knight )
+
+We rewrite a_says_split_1 to: ( a_is_knight | b_is_knight )
+
+From conjecture and a_says_split_2 we get the new equation "equation_1": ~ b_is_knight
+
+We can analyze the possible combinations of A and B:
+
+1. If A is a knight, then A says "Both of us are knaves." Since A is a knight, A always tells the truth, so this statement must be true. Therefore, B must be a knave.
+
+2. If A is a knave, then A says "Both of us are knaves." Since A is a knave, A always lies, so this statement must be false. Therefore, B must be a knight.
+
+So, the solution is:
+
+A is a knight (because if A is a knight, then B must be a knave, but A's statement is true, so B cannot be a knave).
+B is a knight (because if A is a knave, then B must be a knight, and A's statement is false, so B cannot be a knave).
+
+Therefore, A is a knight, and B is a knight.
+
+
+Attempt 3:
+
+To determine whether A and B are knights or knaves based on A's statement, we can use the following proof:
+
+Equation: (b_is_knight & ~ a_is_knight)
+
+Negate the equation: ~ (b_is_knight & ~ a_is_knight)
+
+Rewrite the equation to: (a_is_knight | ~ b_is_knight)
+
+Axiom: (a_says <=> (~ a_is_knight & ~ b_is_knight))
+
+Rewrite the axiom to: (a_is_knight <=> (~ a_is_knight & ~ b_is_knight))
+
+Rewrite the axiom to: ((~ a_is_knight | ~ a_is_knight) & (~ b_is_knight | ~ a_is_knight) & (a_is_knight | b_is_knight | a_is_knight))
+
+Split the axiom to get "a_says_split_2": (~ a_is_knight | ~ a_is_knight)
+
+Rewrite "a_says_split_2" to: ~ a_is_knight
+
+Split the axiom to get "a_says_split_1": (a_is_knight | b_is_knight | a_is_knight)
+
+Rewrite "a_says_split_1" to: (a_is_knight | b_is_knight)
+
+From the equation and "a_says_split_2", we get the new equation: ~ b_is_knight
+
+By combining ~ b_is_knight with equation_2_split_2 and "a_says_split_1", we get a false statement, which means our conjecture is correct. 
+
+Therefore, we can conclude that B is a knight and A is a knave.
+
+
+Attempt 4:
+
+Given the statement "Both of us are knaves" made by A, we can analyze the situation as follows:
+
+Conjecture: b_is_knight & ~a_is_knight
+Proof:
+1. We negate the conjecture: ~ ( b_is_knight & ~ a_is_knight )
+2. We rewrite the conjecture to: ( a_is_knight | ~ b_is_knight )
+3. We rewrite the axiom "a_says" to: ( a_is_knight <=> ( ~ a_is_knight & ~ b_is_knight ) )
+4. We rewrite "a_says" to: ( ( ~ a_is_knight | ~ a_is_knight ) & ( ~ b_is_knight | ~ a_is_knight ) & ( a_is_knight | b_is_knight | a_is_knight ) )
+5. We split "a_says" into two parts: "a_says_split_1" and "a_says_split_2"
+   - "a_says_split_1": ( a_is_knight | b_is_knight | a_is_knight )
+   - "a_says_split_2": ( ~ a_is_knight | ~ a_is_knight )
+6. We rewrite "a_says_split_2" to: ~ a_is_knight
+7. We rewrite "a_says_split_1" to: ( a_is_knight | b_is_knight )
+8. From the conjecture and "a_says_split_2", we get the new equation: ~ b_is_knight
+9. By combining the new equation with "a_says_split_1", we get: ( a_is_knight | b_is_knight ) & ~ b_is_knight = False
+10. Since we have a false statement, our conjecture is true.
+
+Therefore, A is a knight, and B is a knave. 
+
+The reasoning behind this is as follows: 
+
+- If A is a knave, then A would lie about both being knaves, which means B would actually be a knight.
+- If A is a knight, then A tells the truth about both being knaves, which means B is indeed a knave.
+
+
+Attempt 5:
+
+To determine whether A and B are knights or knaves, we can use the following steps:
+
+**Conjecture**: ( b_is_knight & ~ a_is_knight )
+
+**Negation of conjecture**: ~ ( b_is_knight & ~ a_is_knight )
+
+**Rewriting conjecture**: ( a_is_knight | ~ b_is_knight )
+
+**Axiom**: a_says ( a_is_knight <=> ( ~ a_is_knight & ~ b_is_knight ) )
+
+**Rewriting axiom**: a_says ( a_is_knight <=> ( ~ a_is_knight & ~ b_is_knight ) )
+
+**Rewriting axiom**: ( ( ~ a_is_knight | ~ a_is_knight ) & ( ~ b_is_knight | ~ a_is_knight ) & ( a_is_knight | b_is_knight | a_is_knight ) )
+
+**Splitting axiom**: a_says_split_2: ( ~ a_is_knight | ~ a_is_knight )
+
+**Rewriting a_says_split_2**: ~ a_is_knight
+
+**Splitting axiom**: a_says_split_1: ( a_is_knight | b_is_knight | a_is_knight )
+
+**Rewriting a_says_split_1**: ( a_is_knight | b_is_knight )
+
+**From conjecture and a_says_split_2**: ~ b_is_knight
+
+**From equation_1 and equation_2_split_2**: False
+
+Since we have a false statement, we have found a proof that the conjecture is true.
+
+Therefore, the conjecture is: b_is_knight & ~ a_is_knight
+
+This means that B is a knight and A is a knave.
+
+In other words:
+
+* A says: "Both of us are knaves."
+* B is a knight, so B tells the truth.
+* A is a knave, so A lies about being a knave.
+* Since A is a knave, A says that both A and B are knaves, which is a lie.
+
+So, the correct answer is:
+
+A is a knave.
+B is a knight.
+
+

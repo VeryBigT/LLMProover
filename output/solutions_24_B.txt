@@ -1,0 +1,116 @@
+Attempt 1:
+
+Let's analyze the statements:
+
+Chris: "A knight would say that Chris is a knave if and only if Felix is a knave."
+
+- If Chris is a knight, then he would say that he is a knave if and only if Felix is a knave. This means that Chris is a knave if Felix is a knave and Chris is a knight if Felix is a knight.
+- If Chris is a knave, then he would say that he is a knave if and only if Felix is a knave. This means that Chris is a knave if Felix is a knave and Chris is a knight if Felix is a knight.
+
+Felix: "The first and last of us are knights."
+
+- If Felix is a knight, then he is telling the truth. This means that the first and last inhabitants are indeed knights. Since Felix is one of the inhabitants, the first inhabitant must be a knight (Felix). The last inhabitant must also be a knight (Chris).
+- If Felix is a knave, then he is lying. This means that the first and last inhabitants are not knights. However, since Felix is one of the inhabitants, the first inhabitant must be a knave (Felix) and the last inhabitant must be a knave (Chris).
+
+Therefore, Chris is a knight if and only if Felix is a knight. Since Felix is a knight, Chris is also a knight.
+
+So, the solution is:
+chris_is_knight = True
+felix_is_knight = True
+
+
+Attempt 2:
+
+Let's break it down step by step:
+
+1. Chris says: "A knight would say that Chris is a knave if and only if Felix is a knave."
+   - If Chris is a knight, then he would say the opposite of what he says, i.e., "A knight would say that Chris is a knave if and only if Felix is a knight" becomes "A knight would say that Chris is a knight if and only if Felix is a knave." 
+   - So, if Chris is a knight, then Felix must be a knight.
+   - If Chris is a knave, then he would lie about his own role and say "A knight would say that Chris is a knight if and only if Felix is a knave" becomes "A knight would say that Chris is a knave if and only if Felix is a knight." 
+   - Since Chris is a knave, the statement "A knight would say that Chris is a knave if and only if Felix is a knave" is actually true, but this contradicts the initial statement "A knight would say that Chris is a knave if and only if Felix is a knave". Therefore, Chris cannot be a knave.
+
+2. Felix says: "The first and last of us are knights."
+   - If Felix is a knight, then both Chris and Felix are knights.
+   - If Felix is a knave, then Felix would lie about his own role, but since Chris is not a knave (from the previous step), Felix's statement "The first and last of us are knights" must be false, which means that Chris and Felix are not both knights.
+
+Now, let's combine the results:
+
+- Chris is not a knave, so Chris must be a knight.
+- Felix is not a knight (because if he were, Chris would also be a knight, which is not the case).
+- Therefore, Felix must be a knave.
+
+So, Chris is a knight and Felix is a knave.
+
+chris_is_knight = True
+felix_is_knight = False
+
+Therefore, the correct answer is:
+chris_is_knight & felix_is_knight = True
+
+
+Attempt 3:
+
+Let's break down the statements:
+
+1. Chris says: "A knight would say that Chris is a knave if and only if Felix is a knave."
+   - If Chris is a knight, he would tell the truth. The truth would imply that Felix is a knave.
+   - If Chris is a knave, he would lie. The lie would imply that Felix is a knight.
+   - So, Chris is a knight if and only if Felix is a knave.
+
+2. Felix says: "The first and last of us are knights."
+   - If Felix is a knight, he would tell the truth. This means that the first and last inhabitants are knights. Since there are two inhabitants, this means that Chris and Felix are the first and last inhabitants, respectively, and both are knights.
+   - If Felix is a knave, he would lie. The lie would imply that the first and last inhabitants are not knights, but this would mean that Chris is a knight (since Chris is the first) and Felix is a knave, which is a contradiction.
+
+So, we can conclude that Chris is a knight and Felix is a knight.
+
+Therefore, the solution is:
+chris_is_knight = True
+felix_is_knight = True
+
+
+Attempt 4:
+
+To solve this, we can break down the statements and analyze them step by step.
+
+1. Chris says: "A knight would say that Chris is a knave if and only if Felix is a knave."
+   - If Chris is a knight, then he is telling the truth, which means that if Felix is a knight, Chris would say that Chris is a knave. However, this contradicts the fact that Chris is a knight. Therefore, Chris cannot be a knight.
+   - If Chris is a knave, then he is lying, which means that if Felix is a knight, Chris would say that Felix is a knave. Since Chris says that Chris is a knave if and only if Felix is a knave, this implies that Felix is a knave.
+
+2. Felix says: "The first and last of us are knights."
+   - If Felix is a knight, then he is telling the truth, which means that the first and last inhabitants are indeed knights. Since Chris and Felix are the only inhabitants mentioned, this implies that Chris is also a knight.
+
+So, we can conclude that:
+- Chris is a knave (from step 1)
+- Felix is a knight (from step 2)
+
+Therefore, the solution is:
+chris_is_knight = False
+felix_is_knight = True
+
+
+Attempt 5:
+
+Let's analyze the statements:
+
+1. Chris: "A knight would say that Chris is a knave if and only if Felix is a knave."
+   - If Chris is a knight, then he would say that he is a knave if and only if Felix is a knave.
+   - This means that if Chris is a knight, then Felix is a knave.
+   - If Chris is a knight, then Chris would also say that Chris is a knave, which is a lie. Therefore, Chris cannot be a knight.
+   - So, Chris is a knave.
+
+2. Felix: "The first and last of us are knights."
+   - If Felix is a knight, then he would say that the first and last of us are knights.
+   - Since Chris and Felix are the only inhabitants, Felix's statement implies that both Chris and Felix are knights.
+   - However, we already know that Chris is a knave. This is a contradiction, so Felix cannot be a knight.
+
+From the analysis, we can conclude that:
+
+- Chris is a knave.
+- Felix is a knave.
+
+Therefore, the correct answer is:
+
+chris_is_knight = False
+felix_is_knight = False
+
+

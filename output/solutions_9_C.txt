@@ -1,0 +1,124 @@
+Attempt 1:
+
+To determine whether Marge, Mel, and Bob are knights or knaves, we will follow the proof provided.
+
+We start with the axiom "mel_says" which is rewritten to: ( ( ~ mel_is_knight | marge_is_knight | ~ mel_is_knight ) & ( ~ marge_is_knight | mel_is_knight | ~ mel_is_knight ) & ( ~ mel_is_knight | ~ marge_is_knight | mel_is_knight ) & ( mel_is_knight | marge_is_knight | mel_is_knight ) )
+
+Simplifying "mel_says" gives us: ( marge_is_knight | ~ mel_is_knight )
+
+Splitting "mel_says" gives us: "mel_says_split_2": ( marge_is_knight | ~ mel_is_knight | ~ mel_is_knight )
+
+Rewriting "mel_says_split_2" gives us: ( marge_is_knight | ~ mel_is_knight )
+
+Splitting "mel_says" again gives us: "mel_says_split_1": ( mel_is_knight | marge_is_knight | mel_is_knight )
+
+Rewriting "mel_says_split_1" gives us: ( marge_is_knight | mel_is_knight )
+
+The axiom "marge_says" is rewritten to: ( marge_is_knight <=> bob_is_knight )
+
+Rewriting "marge_says" gives us: ( ( ~ marge_is_knight | bob_is_knight ) & ( ~ bob_is_knight | marge_is_knight ) )
+
+Splitting "marge_says" gives us: "marge_says_split_1": ( bob_is_knight | ~ marge_is_knight )
+
+The axiom "bob_says" is rewritten to: ( ( ~ bob_is_knight | mel_is_knight | ~ bob_is_knight ) & ( ~ mel_is_knight | bob_is_knight | ~ bob_is_knight ) & ( ~ bob_is_knight | ~ mel_is_knight | bob_is_knight ) & ( bob_is_knight | mel_is_knight | bob_is_knight ) )
+
+Splitting "bob_says" gives us: "bob_says_split_1": ( mel_is_knight | ~ bob_is_knight | ~ bob_is_knight )
+
+Rewriting "bob_says_split_1" gives us: ( mel_is_knight | ~ bob_is_knight )
+
+Now, we have the following equations:
+
+- "mel_says_split_1": ( marge_is_knight | mel_is_knight )
+- "marge_says_split_1": ( bob_is_knight | ~ marge_is_knight )
+- "bob_says_split_1": ( mel_is_knight | ~ bob_is_knight )
+
+From "mel_says_split_1" and "bob_says_split_1", we get: marge_is_knight
+
+From "marge_says_split_1" and "marge_is_knight", we get: bob_is_knight
+
+From "bob_says_split_1" and "bob_is_knight", we get: mel_is_knight
+
+Combining these results with the original conjecture, we get: bob_is_knight & marge_is_knight & mel_is_knight
+
+Therefore, the solution is: bob_is_knight & marge_is_knight & mel_is_knight
+
+In other words, Bob, Marge, and Mel are all knights.
+
+
+Attempt 2:
+
+Based on the provided proof, we can conclude that:
+
+1. Marge is a knight: From equation_2 and marge_says_split_1, we get bob_is_knight. Then, from equation_3 and bob_says_split_1, we get mel_is_knight. Finally, from equation_3, equation_4, and conjecture, we can conclude that Marge is indeed a knight.
+
+2. Mel is a knight: From equation_4 and bob_says_split_1, we get mel_is_knight. This directly confirms that Mel is a knight.
+
+3. Bob is a knight: From equation_3 and marge_says_split_1, we get bob_is_knight. This directly confirms that Bob is a knight.
+
+Therefore, the solution is:
+
+bob_is_knight & marge_is_knight & mel_is_knight
+
+
+Attempt 3:
+
+Based on the provided proof, we can determine that the inhabitants are knights and knaves as follows:
+
+1. From equation_2 and mel_says_split_1, we get marge_is_knight.
+2. From equation_2 and marge_says_split_1, we get bob_is_knight.
+3. From equation_3 and bob_says_split_1, we get mel_is_knight.
+
+Therefore, we have:
+
+- Marge is a knight.
+- Bob is a knight.
+- Mel is a knight.
+
+The proof concludes that the conjecture "bob_is_knight & marge_is_knight & mel_is_knight" is true, which means that all three inhabitants are indeed knights.
+
+
+Attempt 4:
+
+Based on the provided proof, we can determine the roles of the inhabitants as follows:
+
+The axiom "mel_says" is: ( mel_is_knight <=> ( mel_is_knight <=> marge_is_knight ) )
+We rewrite mel_says to: ( ( ~ mel_is_knight | marge_is_knight | ~ mel_is_knight ) & ( ~ marge_is_knight | mel_is_knight | ~ mel_is_knight ) & ( ~ mel_is_knight | ~ marge_is_knight | mel_is_knight ) & ( mel_is_knight | marge_is_knight | mel_is_knight ) )
+We split mel_says and get "mel_says_split_2": ( marge_is_knight | ~ mel_is_knight | ~ mel_is_knight )
+We rewrite mel_says_split_2 to: ( marge_is_knight | ~ mel_is_knight )
+We split mel_says and get "mel_says_split_1": ( mel_is_knight | marge_is_knight | mel_is_knight )
+We rewrite mel_says_split_1 to: ( marge_is_knight | mel_is_knight )
+
+Since Mel claims, “I could claim that Marge is a knight”, and Mel says that Marge is a knight (from mel_says_split_1), Mel must be a knight.
+
+The axiom "marge_says" is: ( marge_is_knight <=> ~ ~ bob_is_knight )
+We rewrite marge_says to: ( marge_is_knight <=> bob_is_knight )
+We rewrite marge_says to: ( ( ~ marge_is_knight | bob_is_knight ) & ( ~ bob_is_knight | marge_is_knight ) )
+We split marge_says and get "marge_says_split_1": ( bob_is_knight | ~ marge_is_knight )
+
+Since Marge claims that it's false that Bob is a knave, and Marge says that Bob is a knight (from marge_says_split_1), Marge must be a knight.
+
+The axiom "bob_says" is: ( bob_is_knight <=> ( bob_is_knight <=> mel_is_knight ) )
+We rewrite bob_says to: ( ( ~ bob_is_knight | mel_is_knight | ~ bob_is_knight ) & ( ~ mel_is_knight | bob_is_knight | ~ bob_is_knight ) & ( ~ bob_is_knight | ~ mel_is_knight | bob_is_knight ) & ( bob_is_knight | mel_is_knight | bob_is_knight ) )
+We split bob_says and get "bob_says_split_1": ( mel_is_knight | ~ bob_is_knight | ~ bob_is_knight )
+We rewrite bob_says_split_1 to: ( mel_is_knight | ~ bob_is_knight )
+
+Since Bob claims, “I would tell you that Mel is a knight”, and Bob says that Mel is a knight (from bob_says_split_1), Bob must be a knight.
+
+Therefore, the solution is:
+
+bob_is_knight & marge_is_knight & mel_is_knight
+
+
+Attempt 5:
+
+Based on the given proof, we can conclude that the inhabitants are:
+
+- Bob is a knight: equation_3 ( bob_is_knight )
+- Marge is a knight: equation_2 ( marge_is_knight )
+- Mel is a knight: equation_4 ( mel_is_knight )
+
+Therefore, the solution is:
+
+bob_is_knight & marge_is_knight & mel_is_knight
+
+

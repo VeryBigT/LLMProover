@@ -1,0 +1,107 @@
+Attempt 1:
+
+Based on the provided proof, we can conclude that:
+
+1. Arianna is a knave: From equation_4 and grecia_says_split_2, we get equation_5: ( lucero_is_knight | grecia_is_knight )
+2. Lucero is a knight: From equation_5, equation_4 and conjecture_split_2, we get equation_6: ( seth_is_knight | grecia_is_knight )
+3. Grecia is a knight: From equation_6, equation_7 and equation_8, we get equation_9: ( ~ lucero_is_knight | ~ grecia_is_knight )
+4. Seth is a knight: From equation_4, equation_9 and equation_2_split_2, we get equation_10: ~ variable_1
+5. Arianna and Lucero are not the same: From equation_4, equation_5 and conjecture_split_2, we get equation_11: ( variable_1 | seth_is_knight )
+6. Arianna and Lucero are not the same: From equation_4, equation_5 and conjecture_split_1, we get equation_12: seth_is_knight
+7. Lucero is a knight: From equation_12, equation_4 and conjecture_split_1, we get equation_13: ( lucero_is_knight | ~ seth_is_knight )
+8. Lucero is a knight: From equation_13, equation_12 and equation_2_split_1, we get false, which confirms that the conjecture was right.
+
+Therefore, the inhabitants of the island are:
+
+- Arianna: knave
+- Lucero: knight
+- Grecia: knight
+- Seth: knight
+
+
+Attempt 2:
+
+Based on the given proof, we can determine the roles of the inhabitants as follows:
+
+1. Arianna: false (knight)
+2. Lucero: true (knight)
+3. Seth: true (knight)
+4. Grecia: true (knight)
+
+Therefore, the solution is: 
+(grecia_is_knight & seth_is_knight & ~ arianna_is_knight & ~ lucero_is_knight)
+
+
+Attempt 3:
+
+Based on the given proof, we can determine the roles of the inhabitants as follows:
+
+1. Grecia is a knight: This is because the conjecture is true, and if Grecia were a knave, then the conjecture would be false.
+
+2. Seth is a knight: This is because if Seth were a knave, then the conjecture would be false, and since we have already established that Grecia is a knight, the conjecture is true.
+
+3. Arianna is a knave: This is because we have found a proof that the conjecture is true, and if Arianna were a knight, then the conjecture would be false.
+
+4. Lucero is a knight: This is because we have found a proof that the conjecture is true, and if Lucero were a knave, then the conjecture would be false.
+
+Therefore, the roles of the inhabitants are:
+
+- Grecia: Knight
+- Seth: Knight
+- Arianna: Knave
+- Lucero: Knight
+
+
+Attempt 4:
+
+Based on the provided proof, we can determine the roles of the inhabitants as follows:
+
+1. Grecia is a knight: This is proven by combining equation_4, equation_5, and conjecture_split_2. If Grecia were a knave, then she would say that Arianna and Lucero are the same, but this would lead to a contradiction.
+
+2. Seth is a knight: This is proven by combining equation_4, equation_13, and equation_14. If Seth were a knave, then he would say that either Arianna and he are different or the puzzle is unsolvable, but this would lead to a contradiction.
+
+3. Arianna is a knave: This is proven by combining equation_4, equation_9, equation_8, equation_10, and equation_11. If Arianna were a knight, then she would say that the first and last inhabitants are knights, but this would lead to a contradiction.
+
+4. Lucero is a knight: This is proven by combining equation_4, equation_5, and conjecture_split_2. If Lucero were a knave, then he would say that more inhabitants are knaves than knights, but this would lead to a contradiction.
+
+Therefore, the roles of the inhabitants are:
+
+- Grecia: Knight
+- Seth: Knight
+- Arianna: Knave
+- Lucero: Knight
+
+
+Attempt 5:
+
+Based on the provided proof, we can conclude that:
+
+1. Grecia is a knight.
+2. Seth is a knight.
+3. Arianna is a knave.
+4. Lucero is a knight.
+
+This solution is based on the following steps:
+
+- From equation_4, we get ~ arianna_is_knight.
+- From equation_5, we get lucero_is_knight.
+- From equation_4, equation_5, and conjecture_split_2, we get seth_is_knight.
+- From equation_4, equation_5, and conjecture_split_1, we get lucero_is_knight.
+- From equation_2_split_2 and equation_1_split_2, we get ~ variable_1.
+- From equation_7 and equation_6, we get grecia_is_knight.
+- From equation_4 and grecia_says_split_1, we get ~ lucero_is_knight.
+- From equation_9, equation_8, and equation_2_split_2, we get ~ variable_1.
+- From equation_4, equation_5, and conjecture_split_1, we get lucero_is_knight.
+- From equation_11, equation_10, and equation_2_split_1, we get variable_1 | seth_is_knight.
+- From equation_11 and equation_10, we get seth_is_knight.
+- From equation_4, equation_5, and conjecture_split_1, we get lucero_is_knight.
+- From equation_13, equation_12, and equation_2_split_1, we get false, thus proving the conjecture.
+
+Therefore, the inhabitants of the island can be classified as follows:
+
+- Grecia is a knight.
+- Seth is a knight.
+- Arianna is a knave.
+- Lucero is a knight.
+
+

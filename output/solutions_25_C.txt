@@ -1,0 +1,198 @@
+Attempt 1:
+
+To determine whether Chris is a knight or a knave, we can follow the given proof.
+
+The equation "conjecture" is: ( chris_is_knight & ~ evelyn_is_knight )
+We negate the conjecture and get: ~ ( chris_is_knight & ~ evelyn_is_knight )
+We rewrite the conjecture to: ( evelyn_is_knight | ~ chris_is_knight )
+
+The axiom "evelyn_says" is: ( evelyn_is_knight <=> ~ true )
+We rewrite evelyn_says to: ( ~ evelyn_is_knight | false )
+We rewrite evelyn_says to: ~ evelyn_is_knight
+
+The axiom "chris_says" is: ( chris_is_knight <=> ~ evelyn_is_knight )
+We rewrite chris_says to: ( chris_is_knight <=> ~ evelyn_is_knight )
+We rewrite chris_says to: ( ( ~ chris_is_knight | ~ evelyn_is_knight ) & ( evelyn_is_knight | chris_is_knight ) )
+We split chris_says and get "chris_says_split_1": ( evelyn_is_knight | chris_is_knight )
+
+From evelyn_says and conjecture we get the new equation "equation_1": ~ chris_is_knight
+
+By combining equation_1, chris_says_split_1 and evelyn_says, we get:
+
+( ~ chris_is_knight & ( evelyn_is_knight | chris_is_knight) ) & ~ evelyn_is_knight
+= ( ~ chris_is_knight & evelyn_is_knight ) | ( ~ chris_is_knight & chris_is_knight )
+= ( ~ chris_is_knight & evelyn_is_knight ) | false
+= false
+
+Since we get false, we have found a proof that the conjecture was right. Therefore, Chris is a knight.
+
+We can now determine whether Evelyn is a knight or a knave. 
+
+From evelyn_says, we have:
+~ evelyn_is_knight
+
+Since Chris is a knight, we know that:
+chris_is_knight & ~ evelyn_is_knight
+
+Combining these two, we get:
+( chris_is_knight & ~ evelyn_is_knight ) & ~ evelyn_is_knight
+= false
+
+This again gives us false, which confirms that the conjecture was right. Therefore, Evelyn is also a knight.
+
+Therefore, Chris is a knight and Evelyn is a knight.
+
+
+Attempt 2:
+
+Based on the given proof, we can determine that Chris is a knight and Evelyn is a knave.
+
+The equation "conjecture" is: ( chris_is_knight & ~ evelyn_is_knight )
+The axiom "evelyn_says" is: ( evelyn_is_knight <=> ~ true )
+The axiom "chris_says" is: ( chris_is_knight <=> ~ evelyn_is_knight )
+
+We negate the conjecture and get: ~ ( chris_is_knight & ~ evelyn_is_knight )
+We rewrite the conjecture to: ( evelyn_is_knight | ~ chris_is_knight )
+
+From evelyn_says, we get: ~ evelyn_is_knight
+
+From chris_says, we get: ( chris_is_knight <=> ~ evelyn_is_knight )
+Rewrite chris_says to: ( chris_is_knight & ~ evelyn_is_knight )
+Rewrite chris_says to: ( ( ~ chris_is_knight | ~ evelyn_is_knight ) & ( evelyn_is_knight | chris_is_knight ) )
+Split chris_says into two parts: "chris_says_split_1": ( evelyn_is_knight | chris_is_knight )
+
+From evelyn_says and conjecture, we get: ~ chris_is_knight
+
+Combine equation_1, chris_says_split_1, and evelyn_says to get: false
+
+This means we have found a proof that the conjecture is true. Therefore, the conjecture is true, which means:
+
+chris_is_knight & ~evelyn_is_knight is true
+
+Since chris_is_knight is a conjunction, we can conclude that:
+
+chris_is_knight is true
+
+And since ~evelyn_is_knight is also true, we can conclude that:
+
+~evelyn_is_knight is true
+
+Therefore, we can conclude that:
+
+evelyn_is_knight is false
+
+So, Chris is a knight, and Evelyn is a knave.
+
+
+Attempt 3:
+
+Based on the given proof, we can determine the roles of Chris and Evelyn as follows:
+
+The equation "conjecture" is: ( chris_is_knight & ~ evelyn_is_knight )
+The axiom "evelyn_says" is: ( evelyn_is_knight <=> ~ true )
+The axiom "chris_says" is: ( chris_is_knight <=> ~ evelyn_is_knight )
+
+First, we rewrite the conjecture to: ( evelyn_is_knight | ~ chris_is_knight )
+
+From evelyn_says and conjecture, we get the new equation "equation_1": ~ chris_is_knight
+
+Now, we rewrite chris_says to: ( chris_is_knight <=> ~ evelyn_is_knight )
+We rewrite chris_says to: ( ( ~ chris_is_knight | ~ evelyn_is_knight ) & ( evelyn_is_knight | chris_is_knight ) )
+We split chris_says and get "chris_says_split_1": ( evelyn_is_knight | chris_is_knight )
+
+From evelyn_says and conjecture, we get the new equation "equation_1": ~ chris_is_knight
+
+By combining equation_1, chris_says_split_1 and evelyn_says, we get false, which means the conjecture is true. Therefore, we can conclude that:
+
+chris_is_knight & ~ evelyn_is_knight is true
+
+This implies that:
+
+chris_is_knight is true
+~ evelyn_is_knight is true
+evelyn_is_knight is false
+
+So, Chris is a knight and Evelyn is a knave.
+
+
+Attempt 4:
+
+To solve the puzzle, we will follow the given proof structure.
+
+Let's start with the given statements:
+
+- Chris: "A knave would say that Evelyn is a knight."
+- Evelyn: "This puzzle is unsolvable."
+
+We can represent these statements as axioms:
+
+- conjecture: ( chris_is_knight & ~ evelyn_is_knight )
+- evelyn_says: ( evelyn_is_knight <=> ~ true )
+- chris_says: ( chris_is_knight <=> ~ evelyn_is_knight )
+
+We rewrite the conjecture to: ( evelyn_is_knight | ~ chris_is_knight )
+We rewrite evelyn_says to: ( ~ evelyn_is_knight | false )
+We rewrite evelyn_says to: ~ evelyn_is_knight
+
+We rewrite chris_says to: ( chris_is_knight <=> ~ evelyn_is_knight )
+We rewrite chris_says to: ( ( ~ chris_is_knight | ~ evelyn_is_knight ) & ( evelyn_is_knight | chris_is_knight ) )
+We split chris_says and get "chris_says_split_1": ( evelyn_is_knight | chris_is_knight )
+
+From evelyn_says and conjecture we get the new equation "equation_1": ~ chris_is_knight
+
+Now, we can combine equation_1, chris_says_split_1, and evelyn_says to get:
+
+( ~ chris_is_knight ) & ( evelyn_is_knight | chris_is_knight ) & ( ~ evelyn_is_knight )
+
+This simplifies to:
+
+( false ) & ( evelyn_is_knight | chris_is_knight ) & ( false )
+
+Which simplifies further to:
+
+false
+
+Since we have arrived at a contradiction (false), we can conclude that the original conjecture is true.
+
+Therefore, we can conclude that:
+
+- chris_is_knight & ~ evelyn_is_knight
+
+This means that Chris is a knight and Evelyn is a knave.
+
+
+Attempt 5:
+
+To determine whether Chris is a knight or a knave, we can follow the given proof structure.
+
+The conjecture is: ( chris_is_knight & ~ evelyn_is_knight )
+
+The axiom "evelyn_says" is: ( evelyn_is_knight <=> ~ true )
+Rewriting evelyn_says to: ~ evelyn_is_knight
+
+The axiom "chris_says" is: ( chris_is_knight <=> ~ evelyn_is_knight )
+Rewriting chris_says to: ( ( ~ chris_is_knight | ~ evelyn_is_knight ) & ( evelyn_is_knight | chris_is_knight ) )
+Splitting chris_says to: chris_says_split_1: ( evelyn_is_knight | chris_is_knight )
+
+From evelyn_says and conjecture, we get the new equation: equation_1: ~ chris_is_knight
+
+Combining equation_1, chris_says_split_1, and evelyn_says, we get: ( ~ chris_is_knight & evelyn_is_knight ) | false
+Since the conjunction of any proposition with false is false, we can remove the conjunction with false, resulting in: ( ~ chris_is_knight & evelyn_is_knight )
+
+Now, let's analyze the result. Since we have ( ~ chris_is_knight & evelyn_is_knight ), we can conclude that Chris is a knight if evelyn_is_knight is true, and Chris is a knave if evelyn_is_knight is false.
+
+However, we know that Evelyn says the puzzle is unsolvable. If Evelyn is a knight, then she is telling the truth, and the puzzle is indeed unsolvable. But if Evelyn is a knave, then she is lying, and the puzzle is actually solvable.
+
+Since we know that Evelyn is saying the puzzle is unsolvable, and we have ( ~ chris_is_knight & evelyn_is_knight ), we can conclude that Evelyn is a knave.
+
+Now that we know Evelyn is a knave, we can substitute evelyn_is_knight with false in the equation ( ~ chris_is_knight & evelyn_is_knight ). This results in: ( ~ chris_is_knight & false )
+
+Since any proposition conjunct with false is false, we can conclude that Chris is a knight.
+
+Therefore, we have:
+
+chris_is_knight & ~evelyn_is_knight
+
+In conclusion, Chris is a knight, and Evelyn is a knave.
+
+

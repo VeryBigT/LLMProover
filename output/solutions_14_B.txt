@@ -1,0 +1,151 @@
+Attempt 1:
+
+To determine the roles of Zeke, Zippy, Zoey, and Abe, let's analyze their statements:
+
+1. Zeke: "Only a knave would say that Zoey is a knave." 
+   - If Zeke is a knight, then he is telling the truth, and Zoey is indeed a knave. 
+   - If Zeke is a knave, then he is lying, and Zoey is actually a knight.
+
+2. Zippy: "Either I am a knight or Abe is a knight."
+   - If Zippy is a knight, then he is telling the truth, and either he is a knight or Abe is a knight. 
+   - If Zippy is a knave, then he is lying, and Abe cannot be a knight.
+
+3. Zoey: "Abe is a knave."
+   - If Zoey is a knight, then she is telling the truth, and Abe is indeed a knave.
+   - If Zoey is a knave, then she is lying, and Abe is actually a knight.
+
+4. Abe: "I and Zeke are not the same."
+   - If Abe is a knight, then he is telling the truth, and he is not the same as Zeke.
+   - If Abe is a knave, then he is lying, and he is the same as Zeke.
+
+Now, let's analyze the possible combinations of roles:
+
+- If Abe is a knight, then he is not the same as Zeke (Abe_is_knight).
+- If Abe is a knight, then Zippy is a knight (Zippy_is_knight).
+- If Abe is a knight, then Zeke is a knave (~zeke_is_knight).
+- If Abe is a knight, then Zoey is a knave (~zoey_is_knight).
+
+The solution is: abe_is_knight & zippy_is_knight & ~zeke_is_knight & ~zoey_is_knight.
+
+
+Attempt 2:
+
+Let's analyze the statements:
+
+1. Zeke: "Only a knave would say that Zoey is a knave."
+   - If Zeke is a knight, then Zoey is indeed a knave.
+   - If Zeke is a knave, then Zoey is actually a knight.
+   So, if Zeke is a knight, then Zoey is a knave. But if Zeke is a knave, then Zoey is a knight. This creates a paradox, so Zeke must be a knave.
+
+2. Zippy: "Either I am a knight or Abe is a knight."
+   - If Zippy is a knight, then Abe must be a knight (because the statement is true).
+   - If Zippy is a knave, then Abe is actually a knight (because the statement is false).
+   So, if Zippy is a knight, then Abe is a knight. But if Zippy is a knave, then Abe is a knight. This also creates a paradox, so Zippy must be a knight.
+
+3. Zoey: "Abe is a knave."
+   - If Zoey is a knight, then Abe is indeed a knave.
+   - If Zoey is a knave, then Abe is actually a knight.
+   Since we know that Zeke is a knave (from statement 1), and we want to determine Abe's role, we need to analyze the other statements.
+
+4. Abe: "I and Zeke are not the same."
+   - If Abe is a knight, then he and Zeke are not the same (because Zeke is a knave).
+   - If Abe is a knave, then he and Zeke are the same (because both are knaves).
+   Since we know that Zeke is a knave, Abe must be a knight (because they are not the same).
+
+Now we have the following solution:
+
+- Abe is a knight (because he and Zeke are not the same).
+- Zippy is a knight (because the statement "Either I am a knight or Abe is a knight" is true).
+- Zeke is a knave (because he says that only a knave would say that Zoey is a knave).
+- Zoey is a knave (because Zeke says that only a knave would say that Zoey is a knave, and Zeke is a knave).
+
+The solution is: abe_is_knight & zippy_is_knight & ~zeke_is_knight & ~zoey_is_knight
+
+
+Attempt 3:
+
+Let's analyze the statements:
+
+1. Zeke says, "Only a knave would say that Zoey is a knave." 
+   - If Zeke is a knight, then Zoey must be a knave, because Zeke is telling the truth.
+   - If Zeke is a knave, then Zoey must be a knight, because Zeke is lying.
+
+2. Zippy claims, "Either I am a knight or Abe is a knight."
+   - If Zippy is a knight, then Zippy must be telling the truth, so Abe must be a knight.
+   - If Zippy is a knave, then Zippy must be lying, so Abe must not be a knight.
+
+3. Zoey tells you, "Abe is a knave."
+   - If Zoey is a knight, then Abe must be a knave.
+   - If Zoey is a knave, then Abe must be a knight.
+
+4. Abe claims, "I and Zeke are not the same."
+   - If Abe is a knight, then Abe and Zeke cannot be the same, so Zeke must be a knave.
+   - If Abe is a knave, then Abe and Zeke can be the same, so Zeke must be a knight.
+
+Now, let's combine the possibilities:
+
+- If Zeke is a knight, then Zoey must be a knave (from Zeke's statement). 
+- If Abe is a knight, then Zippy must be a knight (from Zippy's statement), and Zoey must be a knave (from Zoey's statement). 
+- If Abe is a knight, then Zeke must be a knave (from Abe's statement).
+
+Therefore, the solution is:
+abe_is_knight & zippy_is_knight & ~zeke_is_knight & ~zoey_is_knight
+
+
+Attempt 4:
+
+Let's analyze the statements:
+
+1. Zeke: "Only a knave would say that Zoey is a knave." If Zeke is a knight, then he's telling the truth, which means Zoey must be a knave. If Zeke is a knave, then he's lying, which means Zoey must be a knight.
+
+2. Zippy: "Either I am a knight or Abe is a knight." If Zippy is a knight, then he's telling the truth, which means either he is a knight or Abe is a knight. If Zippy is a knave, then he's lying, which means Abe cannot be a knight.
+
+3. Zoey: "Abe is a knave." If Zoey is a knight, then she's telling the truth, which means Abe is a knave. If Zoey is a knave, then she's lying, which means Abe is a knight.
+
+4. Abe: "I and Zeke are not the same." If Abe is a knight, then he's telling the truth, which means he and Zeke are not the same. If Abe is a knave, then he's lying, which means he and Zeke are the same.
+
+Now, let's combine the information:
+
+- If Abe is a knight, then Zeke must be a knave (from Abe's statement). 
+- If Abe is a knight, then Zoey must be a knave (from Zoey's statement). 
+- If Abe is a knight, then Zippy must be a knight (from Zippy's statement). 
+- If Abe is a knight, then Zeke must be different from Abe, which means Zeke must be a knave.
+
+So, the solution is:
+abe_is_knight & zippy_is_knight & ~zeke_is_knight & ~zoey_is_knight
+
+
+Attempt 5:
+
+To solve this, let's analyze the statements:
+
+1. Zeke: "Only a knave would say that Zoey is a knave."
+   - If Zeke is a knight, he's telling the truth, so Zoey must be a knave.
+   - If Zeke is a knave, he's lying, so Zoey must be a knight.
+
+2. Zippy: "Either I am a knight or Abe is a knight."
+   - If Zippy is a knight, he's telling the truth, so either Zippy is a knight or Abe is a knight, which is true.
+   - If Zippy is a knave, he's lying, but we can't conclude Abe is a knight because Zippy's statement is false.
+
+3. Zoey: "Abe is a knave."
+   - If Zoey is a knight, she's telling the truth, so Abe is a knave.
+   - If Zoey is a knave, she's lying, so Abe is a knight.
+
+4. Abe: "I and Zeke are not the same."
+   - If Abe is a knight, he's telling the truth, so Abe and Zeke are not the same (i.e., Zeke is not Abe).
+   - If Abe is a knave, he's lying, so Abe and Zeke are the same (i.e., Zeke is Abe).
+
+Now, let's combine the information:
+
+- If Zeke is a knight (Zoey is a knave), then Abe is a knave (from Zoey's statement).
+- If Zippy is a knight, then Abe is a knight (from Zippy's statement).
+- If Abe is a knight, then Zeke is not Abe (from Abe's statement), so Zeke is not a knight.
+- If Abe is a knave, then Zeke is Abe (from Abe's statement), but then Zeke would be a knight, which contradicts the previous conclusion.
+
+Therefore, the solution is:
+
+abe_is_knight & zippy_is_knight & ~zeke_is_knight & ~zoey_is_knight
+
+This solution satisfies all the statements and is consistent with the roles of the inhabitants.
+
+

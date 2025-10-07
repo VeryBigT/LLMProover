@@ -1,0 +1,184 @@
+Attempt 1:
+
+Let's analyze the statements:
+
+1. Mel says, "It's not the case that Bart is a knave."
+   - If Mel is a knight, then it's not the case that Bart is a knave, meaning Bart must be a knight.
+   - If Mel is a knave, then it's actually the case that Bart is a knave.
+
+2. Joe says, "Bart and Mel are the same."
+   - If Joe is a knight, then Bart and Mel must be the same (both knights or both knaves).
+   - If Joe is a knave, then Bart and Mel must be different (one knight, one knave).
+
+3. Zed claims that both Mel is a knave and Joe is a knight.
+   - If Zed is a knight, then Mel is a knave and Joe is a knight.
+   - If Zed is a knave, then Mel is a knight and Joe is a knave.
+
+4. Bart says, "Joe is a knave."
+   - If Bart is a knight, then Joe is a knave.
+   - If Bart is a knave, then Joe is a knight.
+
+Now, let's combine the information:
+
+- If Bart is a knight (Bart_is_knight), then it must be the case that Joe is a knave (Bart_is_knight & ~joe_is_knight).
+- Mel says that it's not the case that Bart is a knave (Mel is a knight if Bart is a knight). 
+- Zed claims that Mel is a knave and Joe is a knight (Zed is a knight if Mel is a knave). 
+- If Mel is a knave, then Joe must be a knight (Zed is a knight). 
+
+So, we have:
+Bart_is_knight & ~joe_is_knight & ~mel_is_knight & ~zed_is_knight
+
+
+Attempt 2:
+
+Let's analyze the statements:
+
+1. Mel says it's not the case that Bart is a knave.
+   - If Mel is a knight, then Bart is indeed not a knave (since knights always tell the truth).
+   - If Mel is a knave, then Bart is a knave (since knaves always lie).
+
+2. Joe says, "Bart and Mel are the same."
+   - If Joe is a knight, then he's telling the truth, so Bart and Mel are indeed the same.
+   - If Joe is a knave, then he's lying, so Bart and Mel are not the same.
+
+3. Zed claims that both Mel is a knave and Joe is a knight.
+   - If Zed is a knight, then Mel is indeed a knave and Joe is a knight (since knights always tell the truth).
+   - If Zed is a knave, then Mel is a knight and Joe is not a knight (since knaves always lie).
+
+4. Bart says that Joe is a knave.
+   - If Bart is a knight, then he's telling the truth, so Joe is indeed a knave.
+   - If Bart is a knave, then he's lying, so Joe is a knight.
+
+Now, let's combine the information:
+
+- If Bart is a knight, then Joe is a knave (from statement 4).
+- If Joe is a knave, then Mel and Bart are not the same (from statement 2).
+- If Mel and Bart are not the same, then Mel is a knight (from statement 1).
+- If Mel is a knight, then Zed is a knight (from statement 3).
+
+So, we have:
+- Bart is a knight
+- Joe is a knave
+- Mel is a knight
+- Zed is a knight
+
+Therefore, the solution is:
+bart_is_knight & ~joe_is_knight & ~mel_is_knight & ~zed_is_knight
+
+
+Attempt 3:
+
+To solve this, let's analyze the statements:
+
+1. Mel: "It's not the case that Bart is a knave."
+   - If Mel is a knight, then Bart must be a knight (because knights always tell the truth).
+   - If Mel is a knave, then Bart must be a knave (because knaves always lie).
+
+2. Joe: "Bart and Mel are the same."
+   - If Joe is a knight, then Bart and Mel must be the same (either both knights or both knaves).
+   - If Joe is a knave, then Bart and Mel are not the same (one is a knight and the other is a knave).
+
+3. Zed: "Both Mel is a knave and Joe is a knight."
+   - If Zed is a knight, then Mel is a knave and Joe is a knight.
+   - If Zed is a knave, then Mel is not a knave and Joe is not a knight.
+
+4. Bart: "Joe is a knave."
+   - If Bart is a knight, then Joe is a knave.
+   - If Bart is a knave, then Joe is a knight.
+
+Now, let's analyze the solution you provided:
+
+bart_is_knight & ~joe_is_knight & ~mel_is_knight & ~zed_is_knight
+
+From the statements, we can deduce the following:
+
+- If Bart is a knight (bart_is_knight), then Joe must be a knave (because Bart says so).
+- If Joe is a knave, then Mel cannot be a knight (because Mel says "it's not the case that Bart is a knave").
+- If Mel is a knave, then Joe must be a knight (because Zed says so).
+- However, we already concluded that Joe is a knave, which leads to a contradiction.
+
+So, the solution cannot be true.
+
+Now, let's try another solution:
+
+bart_is_knight & ~joe_is_knight & mel_is_knight & zed_is_knight
+
+From the statements, we can deduce the following:
+
+- If Bart is a knight (bart_is_knight), then Joe must be a knave (because Bart says so).
+- If Joe is a knave, then Mel must be a knight (because Mel says "it's not the case that Bart is a knave").
+- If Mel is a knight, then Zed must be a knight (because Zed says so).
+- However, we already concluded that Zed is a knight, which is consistent with the statement.
+
+So, the solution bart_is_knight & ~joe_is_knight & mel_is_knight & zed_is_knight is true.
+
+The correct solution is:
+
+bart_is_knight & ~joe_is_knight & mel_is_knight & zed_is_knight
+
+
+Attempt 4:
+
+To solve this, let's analyze each statement:
+
+1. Mel says it's not the case that Bart is a knave. If Mel is a knight, then Bart is indeed not a knave. But if Mel is a knave, then Bart is actually a knave. So, Mel is a knight if and only if Bart is not a knave.
+
+2. Joe says, "Bart and Mel are the same." If Joe is a knight, then he's telling the truth, which means Bart and Mel are indeed the same (either both knights or both knaves). But if Joe is a knave, then he's lying, which means Bart and Mel are not the same (one is a knight and the other is a knave).
+
+3. Zed claims that both Mel is a knave and Joe is a knight. If Zed is a knight, then he's telling the truth, which means both Mel and Joe are indeed knaves and knights respectively. But if Zed is a knave, then he's lying, which means either Mel is a knight and Joe is a knave or both are knaves.
+
+4. Bart says, "Joe is a knave." If Bart is a knight, then he's telling the truth, which means Joe is indeed a knave. But if Bart is a knave, then he's lying, which means Joe is actually a knight.
+
+Now, let's combine the information:
+
+- If Bart is a knight, then Mel is not a knave (from Mel's statement). 
+- If Bart is a knight, then Joe is a knave (from Bart's statement).
+- If Bart is a knight, then Mel is not a knave (from Mel's statement), which means Mel is a knight.
+- If Bart is a knight, then Zed is not a knave (from Zed's statement), which means Zed is a knight.
+
+So, we have:
+
+Bart is a knight (because if Bart were a knave, then Joe would be a knight, but then Mel would be a knave, which contradicts Mel's statement).
+Joe is a knave (because if Joe were a knight, then Mel would be a knave, but then Bart would also be a knave, which contradicts Mel's statement).
+Mel is a knight (because if Mel were a knave, then Bart would be a knave, which contradicts Mel's statement).
+Zed is a knight (because if Zed were a knave, then Mel would be a knight and Joe would be a knave, which contradicts Mel's statement).
+
+Therefore, the solution is:
+
+bart_is_knight & ~joe_is_knight & ~mel_is_knight & ~zed_is_knight
+
+
+Attempt 5:
+
+Let's analyze the statements:
+
+1. Mel says it's not the case that Bart is a knave. 
+   - If Mel is a knight, then Bart is not a knave.
+   - If Mel is a knave, then Bart is a knave.
+
+2. Joe says, "Bart and Mel are the same."
+   - If Joe is a knight, then Bart and Mel are indeed the same.
+   - If Joe is a knave, then Bart and Mel are not the same.
+
+3. Zed claims that both Mel is a knave and Joe is a knight.
+   - If Zed is a knight, then Mel is a knave and Joe is a knight.
+   - If Zed is a knave, then Mel is not a knave and Joe is not a knight.
+
+4. Bart says that Joe is a knave.
+   - If Bart is a knight, then Joe is indeed a knave.
+   - If Bart is a knave, then Joe is not a knave.
+
+Now, let's combine the information:
+
+- If Bart is a knight, then Joe is a knave (Bart's statement). 
+  - If Joe is a knave, then Zed's statement is true, which means Mel is a knave and Joe is a knight (contradiction, since Bart is a knight and Joe is a knave).
+  - If Joe is not a knave, then Zed's statement is false, which means Mel is not a knave (Bart's statement is true).
+
+- If Bart is a knave, then Joe is not a knave (Bart's statement). 
+  - If Joe is not a knave, then Zed's statement is false, which means Mel is not a knave (Bart's statement is true).
+  - If Joe is a knave, then Zed's statement is true, which means Mel is a knave and Joe is a knight (contradiction, since Bart is a knave and Joe is a knave).
+
+Therefore, the solution is:
+bart_is_knight & ~joe_is_knight & ~mel_is_knight & ~zed_is_knight
+
+

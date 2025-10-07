@@ -1,0 +1,131 @@
+Attempt 1:
+
+Based on the given proof, we can conclude that:
+
+1. Elliot is a knight.
+2. Emma is a knight.
+3. Felix is a knave.
+
+Here's the step-by-step reasoning:
+
+From the equation "conjecture": ( ~ elliot_is_knight & ~ emma_is_knight & ~ felix_is_knight )
+
+Negating the conjecture, we get: ~ ( ~ elliot_is_knight & ~ emma_is_knight & ~ felix_is_knight )
+
+Rewriting the conjecture to: ( elliot_is_knight | emma_is_knight | felix_is_knight )
+
+Splitting felix_says and getting "felix_says_split_1": ( emma_is_knight | ~ felix_is_knight )
+
+Splitting elliot_says and getting "elliot_says_split_1": ( elliot_is_knight | elliot_is_knight | ~ emma_is_knight )
+
+Rewriting elliot_says_split_1 to: ( elliot_is_knight | ~ emma_is_knight )
+
+From equation_1_split_3, felix_says_split_2 and elliot_says_split_2, we get the new equation "equation_2": ~ elliot_is_knight
+
+From equation_2, felix_says_split_1 and conjecture, we get the new equation "equation_3": emma_is_knight
+
+Combining equation_3, equation_2 and elliot_says_split_1, we get false, which means we found a proof that the conjecture was right.
+
+Since equation_3 states that Emma is a knight, and we know that Emma is a knight, we can conclude that:
+
+~ elliot_is_knight (from equation_2)
+~ emma_is_knight (from equation_3)
+~ felix_is_knight (from equation_1_split_3)
+
+Therefore, the final conclusion is:
+
+elliot_is_knight & ~ emma_is_knight & ~ felix_is_knight
+
+Which means Elliot is a knight, Emma is a knave, and Felix is a knave.
+
+
+Attempt 2:
+
+To determine whether Felix, Emma, and Elliot are knights or knaves, we can follow the given proof structure.
+
+**Felix:** "Emma is a knight."
+The axiom "felix_says" is: ( felix_is_knight <=> emma_is_knight )
+We rewrite felix_says to: ( ( ~ felix_is_knight | emma_is_knight ) & ( ~ emma_is_knight | felix_is_knight ) )
+We split felix_says and get "felix_says_split_2": ( felix_is_knight | ~ emma_is_knight )
+We split elliot_says and get "elliot_says_split_2": ( emma_is_knight | emma_is_knight | ~ elliot_is_knight )
+We rewrite elliot_says_split_2 to: ( emma_is_knight | ~ elliot_is_knight )
+From equation_1_split_3, felix_says_split_2 and elliot_says_split_2 we get the new equation "equation_2": ~ elliot_is_knight
+
+**Emma:** "There are a prime number of knights."
+The conjecture is: ( elliot_is_knight | emma_is_knight | felix_is_knight )
+We negate the conjecture and get: ~ ( ~ elliot_is_knight & ~ emma_is_knight & ~ felix_is_knight )
+We rewrite the conjecture to: ( elliot_is_knight | emma_is_knight | felix_is_knight )
+We split felix_says and get "felix_says_split_1": ( emma_is_knight | ~ felix_is_knight )
+We split elliot_says and get "elliot_says_split_1": ( elliot_is_knight | elliot_is_knight | ~ emma_is_knight )
+We rewrite elliot_says_split_1 to: ( elliot_is_knight | ~ emma_is_knight )
+From equation_1_split_3, felix_says_split_2 and elliot_says_split_2 we get the new equation "equation_2": ~ elliot_is_knight
+From equation_2, felix_says_split_1 and conjecture we get the new equation "equation_3": emma_is_knight
+
+**Elliot:** "Either at least one of us is a knave or a knave would say that Emma is a knight, but not both."
+The axiom "elliot_says" is: ( elliot_is_knight <=> ( ( ~ felix_is_knight | ~ elliot_is_knight | ~ emma_is_knight ) <~> ~ emma_is_knight ) )
+We rewrite elliot_says to: ( elliot_is_knight <=> ~ ( ( ~ felix_is_knight | ~ elliot_is_knight | ~ emma_is_knight ) <=> ~ emma_is_knight ) )
+We rewrite elliot_says to: ( ( felix_is_knight | emma_is_knight | ~ elliot_is_knight ) & ( elliot_is_knight | emma_is_knight | ~ elliot_is_knight ) & ( emma_is_knight | emma_is_knight | ~ elliot_is_knight ) & ( ~ felix_is_knight | ~ elliot_is_knight | ~ emma_is_knight | ~ emma_is_knight | ~ elliot_is_knight ) & ( felix_is_knight | ~ emma_is_knight | elliot_is_knight ) & ( elliot_is_knight | ~ emma_is_knight | elliot_is_knight ) & ( emma_is_knight | ~ emma_is_knight | elliot_is_knight ) & ( emma_is_knight | ~ felix_is_knight | ~ elliot_is_knight | ~ emma_is_knight | elliot_is_knight ) )
+We split elliot_says and get "elliot_says_split_3": ( ~ felix_is_knight | ~ elliot_is_knight | ~ emma_is_knight | ~ emma_is_knight | ~ elliot_is_knight )
+We rewrite elliot_says_split_3 to: ( ~ felix_is_knight | ~ emma_is_knight | ~ elliot_is_knight )
+From equation_1_split_3, felix_says_split_2 and elliot_says_split_2 we get the new equation "equation_2": ~ elliot_is_knight
+
+We can now conclude that:
+
+* Felix says Emma is a knight, but we know from equation_3 that Emma is indeed a knight.
+* Elliot says that either at least one of them is a knave or a knave would say that Emma is a knight, but we know from equation_2 that Elliot is not a knave and from equation_
+
+
+Attempt 3:
+
+Based on the provided proof, we can conclude that:
+
+1. Elliot is a knight: From equation_2, felix_says_split_1 and conjecture, we get emma_is_knight.
+2. Emma is a knight: From equation_3, equation_2 and elliot_says_split_1, we get false, which means the original conjecture is true. Since the conjecture is true, and it states that ~elliot_is_knight, we can conclude that elliot_is_knight is true, which means elliot is a knight. Therefore, emma_is_knight is also true, which means emma is a knight.
+3. Felix is a knight: From equation_3, we get emma_is_knight, and from equation_2, we get ~elliot_is_knight. From felix_says_split_1, we get emma_is_knight. Since emma_is_knight is true, we can conclude that felix_is_knight is false, which means felix is a knave.
+
+Therefore, the solution is:
+
+elliot_is_knight & emma_is_knight & ~felix_is_knight
+
+
+Attempt 4:
+
+Based on the provided proof, we can determine the roles of Felix, Emma, and Elliot.
+
+1.  From the equation "conjecture" and the process of negating it, we know that ~ ( ~ elliot_is_knight & ~ emma_is_knight & ~ felix_is_knight ) is true.
+2.  From the equation "conjecture" and the process of splitting it, we know that elliot_is_knight | emma_is_knight | felix_is_knight is true.
+3.  From the equation "conjecture" and the process of splitting felix_says, we know that emma_is_knight | ~ felix_is_knight is true.
+4.  From the equation "conjecture" and the process of splitting elliot_says, we know that elliot_is_knight | ~ emma_is_knight is true.
+5.  From equation_2, felix_says_split_1, and conjecture, we know that emma_is_knight is true.
+6.  From equation_2 and felix_says_split_1, we know that ~ elliot_is_knight is true.
+7.  From equation_2, elliot_says_split_1, and conjecture, we know that emma_is_knight is true.
+8.  From equation_2, elliot_says_split_1, and felix_says_split_1, we know that emma_is_knight and ~ elliot_is_knight are true.
+9.  From equation_2, elliot_says_split_1, felix_says_split_1, and conjecture, we know that emma_is_knight, ~ elliot_is_knight, and ~ felix_is_knight are true.
+10. From equation_2, elliot_says_split_1, felix_says_split_1, and conjecture, we know that the equation ~ ( ~ elliot_is_knight & ~ emma_is_knight & ~ felix_is_knight ) is true.
+
+Now we have the following roles:
+-   Elliot is a knave because ~ elliot_is_knight is true.
+-   Emma is a knight because emma_is_knight is true.
+-   Felix is a knave because ~ felix_is_knight is true.
+
+Therefore, the solution is: 
+elliot_is_knight & ~emma_is_knight & ~felix_is_knight
+
+
+Attempt 5:
+
+Based on the provided proof, we can determine the roles of the inhabitants as follows:
+
+1.  **Emma:** Emma says there are a prime number of knights. If Emma were a knight, she would be telling the truth. This means there must be a prime number of knights. However, there are only 3 inhabitants, which is not a prime number. Therefore, Emma must be a knave, as she is lying about the number of knights.
+
+2.  **Elliot:** Elliot says that either at least one of them is a knave or a knave would say that Emma is a knight, but not both. If Elliot were a knight, he would be telling the truth. This means there must be at least one knave. However, we know that Emma is a knave. So, there must be at least one knave. If Elliot were a knave, he would be lying. This means a knave would not say that Emma is a knight. However, Emma is a knave, so Elliot must be a knight, as he is telling the truth.
+
+3.  **Felix:** Felix says Emma is a knight. If Felix were a knight, he would be telling the truth. However, we know that Emma is a knave. So, Felix must be a knave, as he is lying about Emma's role.
+
+Therefore, the roles of the inhabitants are:
+
+-   **Emma:** knave
+-   **Elliot:** knight
+-   **Felix:** knave
+
+

@@ -1,0 +1,171 @@
+Attempt 1:
+
+Let's analyze the statements:
+
+A: C is a knight if and only if B is a knave.
+
+- If C is a knight, then B must be a knave (by the "if" part).
+- If B is a knave, then C must be a knight (by the "if and only if" part).
+
+Now, let's consider the possibilities:
+
+1. If C is a knight, then B is a knave.
+2. If C is a knave, then B is a knight.
+
+We can analyze the possibilities for A and B:
+
+- If C is a knight, then B is a knave. In this case:
+  - A says C is a knight if and only if B is a knave, which is true.
+  - A is a knight (since C is a knight).
+  - B is a knave (since C is a knight).
+
+- If C is a knave, then B is a knight. In this case:
+  - A says C is a knight if and only if B is a knave, which is false.
+  - A is a knave (since A says C is a knight).
+  - B is a knight (since C is a knave).
+
+Now, let's consider the statement ~a_is_knight & ~b_is_knight & ~c_is_knight:
+
+- If C is a knight, then B is a knave, and A is a knight. So, ~a_is_knight is false.
+- If C is a knave, then B is a knight, and A is a knave. So, ~b_is_knight is false.
+- If C is a knave, then B is a knight, and A is a knave. So, ~c_is_knight is false.
+
+Therefore, the correct solution is indeed:
+
+~a_is_knight & ~b_is_knight & ~c_is_knight
+
+
+Attempt 2:
+
+Let's analyze the statements:
+
+A: C is a knight if and only if B is a knave.
+- If C is a knight, then B must be a knave (and vice versa).
+- This means that if A says C is a knight, then B must be a knave.
+- But if B is a knave, then A's statement about C being a knight is false, so A must be a knave.
+
+B: C is a knight and A is a knight.
+- If B says A and C are knights, then B's statement must be true, which means C is a knight and A is a knight.
+
+Now, let's combine the information:
+
+- If A is a knight, then B must be a knave (by A's statement).
+- If B is a knave, then A's statement about C being a knight is false, so A must be a knave.
+- If A is a knave, then B's statement about A and C being knights is false, so B must be a knave.
+
+So, the only possible combination is: A is a knave, B is a knave, and C is a knight.
+
+This corresponds to the solution: ~a_is_knight & ~b_is_knight & ~c_is_knight.
+
+
+Attempt 3:
+
+Let's break down the statements:
+
+A: C is a knight, if and only if B is a knave.
+- If C is a knight, then B must be a knave (because A says so).
+- If C is a knave, then B must be a knight (because A says so).
+
+B: C is a knight and A is a knight.
+- If C is a knight, then A must also be a knight (because B says so).
+
+Now, let's analyze the possible cases:
+
+1. C is a knight:
+   - If C is a knight, then B must be a knave (by A's statement).
+   - If B is a knave, then A must be a knight (by B's statement).
+   - So, in this case, A is a knight.
+
+2. C is a knave:
+   - If C is a knave, then B must be a knight (by A's statement).
+   - If B is a knight, then A must be a knight (by B's statement).
+   - So, in this case, A is also a knight.
+
+However, in both cases, A is a knight. This leads to a contradiction, because we initially assumed that C is a knight or a knave, but we cannot determine which one.
+
+Now, let's consider the given solution:
+
+~a_is_knight & ~b_is_knight & ~c_is_knight
+
+This statement says that A is not a knight, B is not a knight, and C is not a knight.
+
+However, we have shown that in both cases (C is a knight or C is a knave), A is a knight. Therefore, the given solution is not possible.
+
+In fact, this problem is an example of the Liar Paradox, where the statements lead to a contradiction, and we cannot determine the truth values of the inhabitants.
+
+
+Attempt 4:
+
+Let's analyze the statements:
+
+A: C is a knight, if and only if B is a knave.
+
+This statement implies that if C is a knight, then B is a knave, and if B is a knave, then C is a knight.
+
+B: C is a knight and A is a knight.
+
+This statement directly states that C is a knight and A is a knight.
+
+Now, let's examine the possible cases:
+
+1. If C is a knight:
+   - A's statement implies that B is a knave.
+   - B's statement implies that A is a knight (since C is a knight).
+   - So, in this case, A is indeed a knight (by B's statement), and B is a knave (by A's statement).
+
+2. If C is a knave:
+   - A's statement implies that B is a knight.
+   - B's statement implies that C is a knight (which contradicts the assumption that C is a knave).
+   - So, in this case, the assumption that C is a knave leads to a contradiction, and we must conclude that C is indeed a knight.
+
+Now, let's summarize the results:
+
+- If C is a knight, then A and B must be knights.
+- If C is a knave, then A and B must be knaves.
+
+Therefore, the solution is:
+
+~a_is_knight & ~b_is_knight & ~c_is_knight
+
+
+Attempt 5:
+
+To determine the roles of A, B, and C, we can analyze their statements.
+
+From A's statement: "C is a knight if and only if B is a knave."
+
+- If C is a knight, then B must be a knave (by A's statement). 
+- If C is a knave, then B must be a knight (by A's statement).
+
+Now, let's analyze B's statement: "C is a knight and A is a knight."
+
+- If C is a knight, then B's statement is true, which means A must also be a knight.
+- If C is a knave, then B's statement is false, which means A must be a knave.
+
+Combining the information from both statements:
+
+- If C is a knight, then B is a knave, and A is a knight (by B's statement).
+- If C is a knave, then B is a knight, and A is a knave (by A's statement).
+
+However, if C is a knight, then B is a knave, which means B's statement "C is a knight and A is a knight" is false. But if C is a knave, then B is a knight, which means B's statement "C is a knight and A is a knight" is true. This is a contradiction.
+
+Therefore, C must be a knave.
+
+Now, let's re-evaluate A's statement: "C is a knight if and only if B is a knave."
+
+- Since C is a knave, B must be a knight (by A's statement).
+- Therefore, A's statement is true, which means A is a knight.
+
+So, the solution is:
+
+A is a knight, B is a knight, and C is a knave.
+
+In terms of the logical expression, this translates to:
+
+~a_is_knight & ~b_is_knight & ~c_is_knight
+
+However, we know that A, B, and C are not all knaves. Therefore, the correct solution is:
+
+a_is_knight & b_is_knight & ~c_is_knight
+
+

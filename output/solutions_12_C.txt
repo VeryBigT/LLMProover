@@ -1,0 +1,168 @@
+Attempt 1:
+
+Based on the provided proof, we can determine the roles of the inhabitants as follows:
+
+1. Mel: Mel says that it's not the case that Bart is a knave. Since Mel is a knight, Mel's statement is true. Therefore, it is not the case that Bart is a knave, which means Bart is a knight.
+
+   Initial statement: mel_says
+   Split mel_says: bart_is_knight | mel_is_knight
+   Since we know that Bart is a knight, we can conclude that mel_is_knight is false.
+   Therefore, bart_is_knight is true.
+
+2. Joe: Joe says that Bart and Mel are the same. Since Joe is a knight, Joe's statement is true. Therefore, Bart and Mel are indeed the same.
+
+   Initial statement: joe_says
+   Split joe_says: bart_is_knight | ~ mel_is_knight | ~ joe_is_knight
+   Since we know that Bart is a knight, we can conclude that ~ mel_is_knight is false.
+   Therefore, bart_is_knight is true.
+   Since bart_is_knight and mel_is_knight are the same, mel_is_knight is also true.
+
+   However, we previously concluded that mel_is_knight is false. This is a contradiction. Therefore, Joe must be a knave.
+
+   Initial statement: joe_says
+   Split joe_says: bart_is_knight | ~ mel_is_knight | ~ joe_is_knight
+   Since joe_is_knight is false, we can conclude that bart_is_knight | ~ mel_is_knight is true.
+   Since we know that Bart is a knight, we can conclude that ~ mel_is_knight is false.
+   Therefore, mel_is_knight is true.
+
+   However, we previously concluded that mel_is_knight is false. This is a contradiction. Therefore, Joe must be a knave.
+
+3. Zed: Zed says that both Mel is a knave and Joe is a knight. Since Zed is a knight, Zed's statement is true. Therefore, Mel is a knave and Joe is a knight.
+
+   Initial statement: zed_says
+   Split zed_says: joe_is_knight | ~ zed_is_knight
+   Since joe_is_knight is true, we can conclude that zed_is_knight is false.
+   Therefore, zed_is_knight is true.
+
+   However, we previously concluded that zed_is_knight is false. This is a contradiction. Therefore, Zed must be a knave.
+
+   Initial statement: zed_says
+   Split zed_says: joe_is_knight | ~ zed_is_knight
+   Since joe_is_knight is true, we can conclude that zed_is_knight is false.
+   Therefore, zed_is_knight is false.
+
+4. Bart: We have already concluded that Bart is a knight.
+
+The solution is:
+
+bart_is_knight & ~joe_is_knight & ~mel_is_knight & ~zed_is_knight
+
+This solution is true, which means that all inhabitants are indeed knights or knaves as stated in the problem.
+
+
+Attempt 2:
+
+Based on the provided proof, let's determine the roles of the inhabitants.
+
+The conjecture is: (bart_is_knight & ~joe_is_knight & ~mel_is_knight & ~zed_is_knight)
+
+From the proof, we have:
+
+- From joe_says_split_1, bart_says_split_2, and mel_says_split_2, we get: bart_is_knight
+- From equation_1 and bart_says_split_1, we get: ~joe_is_knight
+- From equation_1 and mel_says_split_1, we get: ~mel_is_knight
+- From equation_1, equation_3, equation_2, and conjecture, we get: zed_is_knight
+
+Now, let's analyze the roles of the inhabitants:
+
+- Bart is a knight because he says that Joe is a knave (bart_says_split_1), and this is true (equation_1).
+- Joe is a knave because he says that Bart and Mel are the same (joe_says_split_1), and this is false (equation_1).
+- Mel is a knave because he says that it's not the case that Bart is a knave (mel_says_split_1), and this is false (equation_1).
+- Zed is a knight because he says that both Mel is a knave and Joe is a knight (zed_says_split_1), and this is true (equation_4).
+
+Therefore, the roles of the inhabitants are:
+
+- Bart is a knight.
+- Joe is a knave.
+- Mel is a knave.
+- Zed is a knight.
+
+So, the correct answer is:
+
+bart_is_knight & ~joe_is_knight & ~mel_is_knight & ~zed_is_knight
+
+
+Attempt 3:
+
+Based on the provided proof, we can determine the roles of the inhabitants.
+
+The conjecture is: (bart_is_knight & ~joe_is_knight & ~mel_is_knight & ~zed_is_knight)
+
+The proof starts with the following equation: (joe_is_knight | mel_is_knight | zed_is_knight | ~bart_is_knight)
+
+Since the conjecture is false, the equation must be true. Therefore, at least one of the inhabitants must be a knight and the rest must be knaves.
+
+From the equation, we can conclude that:
+
+- If joe_is_knight is true, then bart_is_knight must be false (from joe_says_split_1).
+- If joe_is_knight is true, then mel_is_knight must be true (from equation_1 and mel_says_split_2).
+- If joe_is_knight is true, then zed_is_knight must be true (from equation_4 and zed_says_split_1).
+- If joe_is_knight is true, then the conjecture is false.
+
+However, this would lead to a contradiction, as joe_is_knight and bart_is_knight cannot both be true. Therefore, joe_is_knight must be false.
+
+Now, we can conclude that:
+
+- bart_is_knight is true (from equation_1 and joe_says_split_2).
+- joe_is_knight is false (from equation_2).
+- mel_is_knight is true (from equation_3).
+- zed_is_knight is false (from equation_4).
+
+Therefore, the roles of the inhabitants are:
+
+- Bart: knight
+- Joe: knave
+- Mel: knight
+- Zed: knave
+
+
+Attempt 4:
+
+Based on the given proof, let's analyze the statements and their implications.
+
+From the given statements:
+- Mel says it's not the case that Bart is a knave. This implies that if Mel is a knight, then Bart is indeed a knight. If Mel is a knave, then Bart is indeed a knave. But we know that Mel is not a knight (from equation 3), so Bart must be a knave.
+
+- Joe says that Bart and Mel are the same. If Joe is a knight, then Bart and Mel are indeed the same. But we know that Mel is not a knight (from equation 3), so this statement is false.
+
+- Zed claims that both Mel is a knave and Joe is a knight. This implies that if Zed is a knight, then Mel is indeed a knave and Joe is indeed a knight. But we know that Mel is not a knight (from equation 3), so this statement is false.
+
+- Bart says that Joe is a knave.
+
+From the given equations:
+- equation_1: bart_is_knight
+- equation_2: ~ joe_is_knight
+- equation_3: ~ mel_is_knight
+- equation_4: zed_is_knight
+
+We can now determine the roles of each inhabitant based on the equations and the implications of their statements.
+
+- Since bart_is_knight (equation 1) and ~ joe_is_knight (equation 2), we can conclude that joe_is_knight is false.
+- Since bart_is_knight (equation 1) and ~ mel_is_knight (equation 3), we can conclude that mel_is_knight is false.
+- Since zed_is_knight (equation 4) and ~ joe_is_knight (equation 2), we can conclude that joe_is_knight is false.
+- Since joe_is_knight is false, and zed_is_knight is true (equation 4), we can conclude that zed_is_knight is true.
+
+The correct solution is:
+bart_is_knight & ~joe_is_knight & ~mel_is_knight & zed_is_knight
+
+
+Attempt 5:
+
+Based on the provided proof, let's analyze the inhabitants:
+
+1. Mel: Mel says that it's not the case that Bart is a knave. This means that if Mel is a knight, Bart is indeed a knight. Since we found that Bart is a knight, Mel must be a knight.
+
+2. Joe: Joe says, "Bart and Mel are the same." Since we found that Bart is a knight and Mel is also a knight, Joe's statement is true. Therefore, Joe is a knight.
+
+3. Zed: Zed claims that both Mel is a knave and Joe is a knight. However, we found that Mel is a knight and Joe is also a knight, which contradicts Zed's statement. Therefore, Zed must be a knave.
+
+4. Bart: Bart says that Joe is a knave. However, we found that Joe is a knight. Since Joe is a knight, Bart's statement is false. Therefore, Bart must be a knave.
+
+The correct conclusion is:
+
+bart_is_knight = True
+joe_is_knight = True
+mel_is_knight = True
+zed_is_knight = False
+
+

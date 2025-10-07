@@ -1,0 +1,98 @@
+Attempt 1:
+
+Let's analyze the statement made by Al. If Al is a knight, then his statement must be true. This means that his father is indeed a knight and Al is a knave. However, this creates a contradiction, as a knave cannot be a knight.
+
+On the other hand, if Al is a knave, then his statement must be false. This means that his father is not a knight and Al is actually a knight. But again, this creates a contradiction, as a knight cannot be a knave.
+
+In both cases, we reach a contradiction, which means that Al's statement cannot be true. Therefore, Al must be a knave.
+
+Now, let's consider Al's father. If Al's father is a knight, then Al's statement must be true, which we have already established is impossible. Therefore, Al's father must be a knave.
+
+However, this creates another problem. If Al's father is a knave, then Al's statement must be false, which means that Al's father and Al are not of different types. But this is a contradiction, as we have already established that Al's father is a knave and Al is a knave.
+
+Therefore, we have reached a contradiction in both cases, and we cannot determine whether Al's father really said that he and Al are of different types. This means that the problem is unsolvable.
+
+In general, this type of problem is known as the "Liar Paradox" or "Epimenides Paradox", which is a classic example of a self-referential paradox that cannot be resolved using classical logic.
+
+
+Attempt 2:
+
+Let's analyze the situation.
+
+Al says that his father once said that he and Al are of different types, i.e., one is a knight and the other is a knave. 
+
+If Al is a knight, then his father must be a knave, because Al says that his father said that they are of different types. But a knave always lies, so the father could not have said that they are of different types. This is a contradiction.
+
+On the other hand, if Al is a knave, then his father must be a knight, because Al says that his father said that they are of different types. But a knight always tells the truth, so the father could have said that they are of different types. This is not a contradiction.
+
+However, we can also analyze this situation from the father's perspective. If the father is a knight, then he would say that Al and he are of different types. But Al says that his father said that they are of different types. If the father is a knave, then he would say that Al and he are of the same type (i.e., both knights or both knaves). But Al says that his father said that they are of different types. 
+
+In both cases, we get a contradiction. Therefore, we cannot determine whether the father really said that Al and he are of different types. The situation is unsolvable.
+
+This problem is an example of the Liar Paradox, which is a classic example of a self-referential paradox that cannot be solved within the standard rules of logic.
+
+
+Attempt 3:
+
+Let's analyze the situation:
+
+1. Al says that his father said that one of them is a knight and the other a knave.
+2. If Al is a knight, then his father is a knave, and his statement is true. This means that Al's father indeed said that one of them is a knight and the other a knave.
+3. If Al is a knave, then his father is a knight, and his statement is false. This means that Al's father did not say that one of them is a knight and the other a knave.
+
+Now, let's consider the father's statement. If the father said that one of them is a knight and the other a knave, then:
+- If the father is a knight, then Al is a knave (since Al says his father said this), and the father's statement is true.
+- If the father is a knave, then Al is a knight (since Al says his father said this), and the father's statement is false.
+
+However, this creates a paradox. If Al is a knight, then his father is a knave, and his statement is true. But if the father is a knave, then Al is a knight, and his statement is false. This means that Al's statement is both true and false, which is impossible.
+
+Therefore, we can conclude that it is impossible for Al's father to have said that one of them is a knight and the other a knave. This means that Al's statement is false, and Al is a knave.
+
+However, we initially assumed that Al is a knight. This is a contradiction, and we can conclude that Al's statement is false, and Al is a knave.
+
+But wait, if Al is a knave, then his statement is false, and Al's father is a knight. And if Al's father is a knight, then Al is a knave (since Al says his father said this), which is a contradiction.
+
+Therefore, we have reached a paradox, and we can conclude that the problem is unsolvable.
+
+
+Attempt 4:
+
+Let's analyze the situation:
+
+1. Al says that his father said he and Al are of different types (knight or knave).
+2. If Al is a knight, then his father must be a knave (since a knight always tells the truth).
+3. A knave always lies, so if Al's father said Al and he are of different types, then Al and his father are actually the same type (both knights or both knaves).
+4. But this contradicts the statement made by Al, since Al is claiming that his father said they are of different types.
+
+Therefore, Al cannot be a knight, because it leads to a contradiction.
+
+5. If Al is a knave, then he is lying about his father saying they are of different types.
+6. A knave always lies, so Al's father must be a knight (since a knave would say his father is a knave).
+7. A knight always tells the truth, so Al's father indeed said that Al and he are of different types (knight and knave).
+8. This means that Al's statement about his father saying they are of different types is actually true, since his father is a knight.
+
+We have reached a paradox: Al's statement is true, but if it's true, then Al is a knave (since he's lying about his father saying they are of different types). However, if Al is a knave, then his statement is false, but if it's false, then his father is a knave, which means Al's statement is actually true.
+
+This creates an infinite loop of contradictions, and we can conclude that the problem is unsolvable. There is no way to determine whether Al's statement is true or false, and the island's inhabitants cannot resolve this paradox.
+
+
+Attempt 5:
+
+Let's analyze the situation.
+
+Al says that his father said that he and Al are of different types, meaning one is a knight and the other is a knave. There are two possible cases:
+
+1. Al is a knight, and his father is a knave.
+2. Al is a knave, and his father is a knight.
+
+In the first case, Al is telling the truth. His father, being a knave, would say that Al is a knight and he himself is a knave, which is a lie. Therefore, Al's statement that his father said they are of different types is true.
+
+In the second case, Al is lying, and his father is telling the truth. Al's father would say that Al is a knave and he himself is a knight, which is a truth. Therefore, Al's statement that his father said they are of different types is a lie.
+
+Now, here's the problem: if Al's father is a knight, then Al's statement that his father said they are of different types must be true. But if Al's father is a knave, then Al's statement that his father said they are of different types must be false.
+
+This creates a paradox, as we can't determine the truth of Al's statement without knowing the type of his father. We can't know whether Al's father said they are of different types without knowing Al's type, and vice versa.
+
+Therefore, the problem is unsolvable, as we can't determine the truth of Al's statement about his father.
+
+

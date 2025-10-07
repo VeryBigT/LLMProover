@@ -1,0 +1,173 @@
+Attempt 1:
+
+To determine whether Zoey and Mel are knights or knaves, we can analyze the information provided by both of them.
+
+The equation "conjecture" is: (zoey_is_knight & ~mel_is_knight)
+We negate the conjecture and get: ~ (zoey_is_knight & ~mel_is_knight)
+We rewrite the conjecture to: (mel_is_knight | ~zoey_is_knight)
+
+The axiom "zoey_says" is: (zoey_is_knight <=> ~mel_is_knight)
+We rewrite zoey_says to: (zoey_is_knight <=> ~mel_is_knight)
+We rewrite zoey_says to: ( (~zoey_is_knight | ~mel_is_knight) & (mel_is_knight | zoey_is_knight))
+We split zoey_says and get "zoey_says_split_2": (mel_is_knight | zoey_is_knight)
+We split zoey_says and get "zoey_says_split_1": (~zoey_is_knight | ~mel_is_knight)
+
+The axiom "mel_says" is: (mel_is_knight <=> (~ ~zoey_is_knight & ~ ~mel_is_knight))
+We rewrite mel_says to: (mel_is_knight <=> (zoey_is_knight & mel_is_knight))
+We rewrite mel_says to: ((zoey_is_knight | ~mel_is_knight) & (mel_is_knight | ~mel_is_knight) & (~zoey_is_knight | ~mel_is_knight | mel_is_knight))
+We split mel_says and get "mel_says_split_1": (zoey_is_knight | ~mel_is_knight)
+
+From zoey_says_split_2 and conjecture, we get the new equation "equation_1": mel_is_knight
+From equation_1 and zoey_says_split_1, we get the new equation "equation_2": ~zoey_is_knight
+
+By combining equation_1, equation_2, and mel_says_split_1, we get:
+(~zoey_is_knight | ~mel_is_knight) & (mel_is_knight | zoey_is_knight) & (zoey_is_knight | ~mel_is_knight)
+Since this is a conjunction of three statements, at least one of them must be true. 
+
+If zoey_is_knight is true, then zoey_says_split_1 must be true, which means that zoey_is_knight is true. But zoey_says_split_1 cannot be true if zoey_is_knight is true because zoey_says_split_1 is the negation of zoey_is_knight. 
+
+Therefore, zoey_is_knight must be false. This means that zoey_says_split_2 must be true. But zoey_says_split_2 cannot be true if zoey_is_knight is false because zoey_says_split_2 is the conjunction of zoey_is_knight and mel_is_knight.
+
+If zoey_is_knight is false, then zoey_says_split_1 must be true, which means that zoey_is_knight is false. But zoey_says_split_1 cannot be true if zoey_is_knight is false because zoey_says_split_1 is the negation of zoey_is_knight.
+
+Since both possibilities lead to a contradiction, we have found a proof that the conjecture was right.
+
+Therefore, the conjecture is: (zoey_is_knight & ~mel_is_knight)
+This means that zoey_is_knight is true and mel_is_knight is false. 
+
+So, Zoey is a knight and Mel is a knave.
+
+
+Attempt 2:
+
+Let's analyze the statements made by Zoey and Mel.
+
+Zoey says that Mel is a knave. If Zoey is a knight, then Mel must be a knave, and if Zoey is a knave, then Mel must be a knight.
+
+Mel says that neither Zoey nor Mel are knaves. If Mel is a knight, then Mel is indeed telling the truth, but this would mean that Zoey is a knave, which contradicts Zoey's statement that Mel is a knave. Therefore, Mel cannot be a knight.
+
+Since Mel is a knave, Mel's statement that neither Zoey nor Mel are knaves is a lie. This means that either Zoey is a knave or Mel is a knave.
+
+If Mel is a knave, then Mel's statement that neither Zoey nor Mel are knaves is a lie, which means that Mel is indeed a knave. This would mean that Zoey is a knight, since Mel is a knave.
+
+If Zoey is a knight, then Mel is a knave, which is consistent with Mel's statement that neither Zoey nor Mel are knaves.
+
+Therefore, we can conclude that:
+
+zoey_is_knight & ~mel_is_knight
+
+This means that Zoey is a knight and Mel is a knave.
+
+
+Attempt 3:
+
+To determine whether Zoey and Mel are knights or knaves, let's follow the given solution.
+
+The equation "conjecture" is: ( zoey_is_knight & ~ mel_is_knight )
+We negate the conjecture and get: ~ ( zoey_is_knight & ~ mel_is_knight )
+We rewrite the conjecture to: ( mel_is_knight | ~ zoey_is_knight )
+
+The axiom "zoey_says" is: ( zoey_is_knight <=> ~ mel_is_knight )
+We rewrite zoey_says to: ( zoey_is_knight <=> ~ mel_is_knight )
+We rewrite zoey_says to: ( ( ~ zoey_is_knight | ~ mel_is_knight ) & ( mel_is_knight | zoey_is_knight ) )
+We split zoey_says and get "zoey_says_split_2": ( mel_is_knight | zoey_is_knight )
+We split zoey_says and get "zoey_says_split_1": ( ~ zoey_is_knight | ~ mel_is_knight )
+
+The axiom "mel_says" is: ( mel_is_knight <=> ( ~ ~ zoey_is_knight & ~ ~ mel_is_knight ) )
+We rewrite mel_says to: ( mel_is_knight <=> ( zoey_is_knight & mel_is_knight ) )
+We rewrite mel_says to: ( ( zoey_is_knight | ~ mel_is_knight ) & ( mel_is_knight | ~ mel_is_knight ) & ( ~ zoey_is_knight | ~ mel_is_knight | mel_is_knight ) )
+We split mel_says and get "mel_says_split_1": ( zoey_is_knight | ~ mel_is_knight )
+
+From zoey_says_split_2 and conjecture, we get the new equation "equation_1": mel_is_knight
+From equation_1 and zoey_says_split_1, we get the new equation "equation_2": ~ zoey_is_knight
+
+By combining equation_1, equation_2, and mel_says_split_1, we get:
+
+( mel_is_knight & ~ zoey_is_knight ) & ( zoey_is_knight | ~ mel_is_knight ) & ( zoey_is_knight | ~ mel_is_knight )
+
+Since ( zoey_is_knight | ~ mel_is_knight ) appears twice, we can simplify the expression to:
+
+( mel_is_knight & ~ zoey_is_knight ) & ( zoey_is_knight | ~ mel_is_knight )
+
+We can further simplify the expression by noticing that ( mel_is_knight & ~ zoey_is_knight ) implies ( zoey_is_knight | ~ mel_is_knight ), so the expression becomes:
+
+mel_is_knight & ~ zoey_is_knight
+
+Since we know that "mel_is_knight & ~ zoey_is_knight" is the initial conjecture, we can conclude that the conjecture is true.
+
+Therefore, we have:
+
+zoey_is_knight & ~mel_is_knight
+
+Which means that:
+
+- Zoey is a knight.
+- Mel is a knave.
+
+
+Attempt 4:
+
+To determine whether Zoey and Mel are knights or knaves, we can analyze their statements.
+
+The equation "conjecture" is: (zoey_is_knight & ~mel_is_knight)
+We negate the conjecture and get: ~ (zoey_is_knight & ~mel_is_knight)
+We rewrite the conjecture to: (mel_is_knight | ~zoey_is_knight)
+
+The axiom "zoey_says" is: (zoey_is_knight <=> ~mel_is_knight)
+We rewrite zoey_says to: (zoey_is_knight <=> ~mel_is_knight)
+We rewrite zoey_says to: ( (~zoey_is_knight | ~mel_is_knight) & (mel_is_knight | zoey_is_knight))
+We split zoey_says and get "zoey_says_split_2": (mel_is_knight | zoey_is_knight)
+We split zoey_says and get "zoey_says_split_1": (~zoey_is_knight | ~mel_is_knight)
+
+The axiom "mel_says" is: (mel_is_knight <=> (~~zoey_is_knight & ~~mel_is_knight))
+We rewrite mel_says to: (mel_is_knight <=> (zoey_is_knight & mel_is_knight))
+We rewrite mel_says to: ((zoey_is_knight | ~mel_is_knight) & (mel_is_knight | ~mel_is_knight) & (~zoey_is_knight | ~mel_is_knight | mel_is_knight))
+We split mel_says and get "mel_says_split_1": (zoey_is_knight | ~mel_is_knight)
+
+From zoey_says_split_2 and conjecture, we get the new equation "equation_1": mel_is_knight
+From equation_1 and zoey_says_split_1, we get the new equation "equation_2": ~zoey_is_knight
+
+By combining equation_1, equation_2, and mel_says_split_1, we can see that we get a contradiction, which means that the conjecture is true.
+
+Therefore, we can conclude that:
+- Zoey is a knight (zoey_is_knight)
+- Mel is a knave (~mel_is_knight)
+
+This means that Zoey always tells the truth, and Mel always lies.
+
+
+Attempt 5:
+
+To determine whether Zoey and Mel are knights or knaves, we can follow the given proof structure.
+
+The conjecture is: (zoey_is_knight & ~mel_is_knight)
+
+We negate the conjecture and get: ~ (zoey_is_knight & ~mel_is_knight)
+We rewrite the conjecture to: (mel_is_knight | ~zoey_is_knight)
+
+The axiom "zoey_says" is: (zoey_is_knight <=> ~mel_is_knight)
+We rewrite zoey_says to: (zoey_is_knight <=> ~mel_is_knight)
+We rewrite zoey_says to: ( (~zoey_is_knight | ~mel_is_knight) & (mel_is_knight | zoey_is_knight))
+We split zoey_says and get "zoey_says_split_2": (mel_is_knight | zoey_is_knight)
+We split zoey_says and get "zoey_says_split_1": (~zoey_is_knight | ~mel_is_knight)
+
+The axiom "mel_says" is: (mel_is_knight <=> (~~zoey_is_knight & ~~mel_is_knight))
+We rewrite mel_says to: (mel_is_knight <=> (zoey_is_knight & mel_is_knight))
+We rewrite mel_says to: ((zoey_is_knight | ~mel_is_knight) & (mel_is_knight | ~mel_is_knight) & (~zoey_is_knight | ~mel_is_knight | mel_is_knight))
+We split mel_says and get "mel_says_split_1": (zoey_is_knight | ~mel_is_knight)
+
+From zoey_says_split_2 and conjecture, we get the new equation "equation_1": mel_is_knight
+From equation_1 and zoey_says_split_1, we get the new equation "equation_2": ~zoey_is_knight
+
+By combining equation_1, equation_2, and mel_says_split_1, we get:
+
+mel_is_knight & ~zoey_is_knight & (zoey_is_knight | ~mel_is_knight)
+
+Since this is a contradiction, the conjecture is true.
+
+Therefore, we can conclude that:
+
+- Zoey is a knight (~zoey_is_knight)
+- Mel is a knave (mel_is_knight)
+
+

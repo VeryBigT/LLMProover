@@ -1,0 +1,196 @@
+Attempt 1:
+
+Based on the provided proof, we can determine the roles of Zed, Ted, and Zippy.
+
+The axiom "ted_says" is: ( ted_is_knight <=> ( ted_is_knight <~> zippy_is_knight ) )
+Rewritten to: ( ted_is_knight <=> ~ ( ted_is_knight <=> zippy_is_knight ) )
+Rewritten to: ( ( ~ ted_is_knight | ~ zippy_is_knight | ~ ted_is_knight ) & ( ted_is_knight | zippy_is_knight | ~ ted_is_knight ) & ( ~ ted_is_knight | zippy_is_knight | ted_is_knight ) & ( ~ zippy_is_knight | ted_is_knight | ted_is_knight ) )
+Split into "ted_says_split_2": ( ted_is_knight | ted_is_knight | ~ zippy_is_knight )
+Rewritten to: ( ted_is_knight | ~ zippy_is_knight )
+
+The axiom "zippy_says" is: ( zippy_is_knight <=> ~ ted_is_knight )
+Rewritten to: ( zippy_is_knight <=> ~ ted_is_knight )
+Rewritten to: ( ( ~ zippy_is_knight | ~ ted_is_knight ) & ( ted_is_knight | zippy_is_knight ) )
+Split into "zippy_says_split_1": ( ted_is_knight | zippy_is_knight )
+
+The equation "conjecture" is: ( ted_is_knight & ~ zed_is_knight & ~ zippy_is_knight )
+Negated to: ~ ( ted_is_knight & ~ zed_is_knight & ~ zippy_is_knight )
+Rewritten to: ( zed_is_knight | zippy_is_knight | ~ ted_is_knight )
+
+The axiom "zed_says" is: ( zed_is_knight <=> ~ ~ zippy_is_knight )
+Rewritten to: ( zed_is_knight <=> zippy_is_knight )
+Rewritten to: ( ( ~ zed_is_knight | zippy_is_knight ) & ( ~ zippy_is_knight | zed_is_knight ) )
+Split into "zed_says_split_1": ( zippy_is_knight | ~ zed_is_knight )
+
+Splitting "ted_says_split_1" gives: ( ~ ted_is_knight | ~ zippy_is_knight | ~ ted_is_knight )
+Rewritten to: ( ~ zippy_is_knight | ~ ted_is_knight )
+
+From "zippy_says_split_1" and "ted_says_split_2", we get "equation_1": ted_is_knight
+
+From "equation_1", "zed_says_split_1", and "conjecture", we get "equation_2": zippy_is_knight
+
+Combining "equation_1", "equation_2", and "ted_says_split_1", we get a contradiction, which means the conjecture is true.
+
+Therefore, the roles of Zed, Ted, and Zippy are:
+
+- Zed is a knave (~ zed_is_knight)
+- Ted is a knight (ted_is_knight)
+- Zippy is a knight (~ zippy_is_knight)
+
+So, the correct answer is:
+
+ted_is_knight & ~zed_is_knight & ~zippy_is_knight
+
+
+Attempt 2:
+
+Based on the provided proof, we can determine the roles of Zed, Ted, and Zippy.
+
+The axiom "ted_says" is: ( ted_is_knight <=> ( ted_is_knight <~> zippy_is_knight ) )
+We rewrite ted_says to: ( ted_is_knight <=> ~ ( ted_is_knight <=> zippy_is_knight ) )
+We rewrite ted_says to: ( ( ~ ted_is_knight | ~ zippy_is_knight | ~ ted_is_knight ) & ( ted_is_knight | zippy_is_knight | ~ ted_is_knight ) & ( ~ ted_is_knight | zippy_is_knight | ted_is_knight ) & ( ~ zippy_is_knight | ted_is_knight | ted_is_knight ) )
+We split ted_says and get "ted_says_split_2": ( ted_is_knight | ted_is_knight | ~ zippy_is_knight )
+We rewrite ted_says_split_2 to: ( ted_is_knight | ~ zippy_is_knight )
+
+The axiom "zippy_says" is: ( zippy_is_knight <=> ~ ted_is_knight )
+We rewrite zippy_says to: ( zippy_is_knight <=> ~ ted_is_knight )
+We rewrite zippy_says to: ( ( ~ zippy_is_knight | ~ ted_is_knight ) & ( ted_is_knight | zippy_is_knight ) )
+We split zippy_says and get "zippy_says_split_1": ( ted_is_knight | zippy_is_knight )
+
+The conjecture is: ( ted_is_knight & ~ zed_is_knight & ~ zippy_is_knight )
+We negate the conjecture and get: ~ ( ted_is_knight & ~ zed_is_knight & ~ zippy_is_knight )
+We rewrite the conjecture to: ( zed_is_knight | zippy_is_knight | ~ ted_is_knight )
+
+The axiom "zed_says" is: ( zed_is_knight <=> ~ ~ zippy_is_knight )
+We rewrite zed_says to: ( zed_is_knight <=> zippy_is_knight )
+We rewrite zed_says to: ( ( ~ zed_is_knight | zippy_is_knight ) & ( ~ zippy_is_knight | zed_is_knight ) )
+We split zed_says and get "zed_says_split_1": ( zippy_is_knight | ~ zed_is_knight )
+
+The equation "conjecture" is: ( ted_is_knight & ~ zed_is_knight & ~ zippy_is_knight )
+From zippy_says_split_1 and ted_says_split_2 we get the new equation "equation_1": ted_is_knight
+From equation_1, zed_says_split_1 and conjecture we get the new equation "equation_2": zippy_is_knight
+By combining equation_1, equation_2 and ted_says_split_1 we get false and thus we found a proof that the conjecture was right.
+
+Therefore, we can conclude that:
+
+- Ted is a knight (ted_is_knight).
+- Zed is a knave (~ zed_is_knight).
+- Zippy is a knight (zippy_is_knight).
+
+So, the solution is: ted_is_knight & ~zed_is_knight & zippy_is_knight
+
+
+Attempt 3:
+
+To determine whether Zed, Ted, and Zippy are knights or knaves, we can follow the same steps as provided:
+
+The axiom "ted_says" is: ( ted_is_knight <=> ( ted_is_knight <~> zippy_is_knight ) )
+We rewrite ted_says to: ( ted_is_knight <=> ~ ( ted_is_knight <=> zippy_is_knight ) )
+We rewrite ted_says to: ( ( ~ ted_is_knight | ~ zippy_is_knight | ~ ted_is_knight ) & ( ted_is_knight | zippy_is_knight | ~ ted_is_knight ) & ( ~ ted_is_knight | zippy_is_knight | ted_is_knight ) & ( ~ zippy_is_knight | ted_is_knight | ted_is_knight ) )
+We split ted_says and get "ted_says_split_2": ( ted_is_knight | ted_is_knight | ~ zippy_is_knight )
+We rewrite ted_says_split_2 to: ( ted_is_knight | ~ zippy_is_knight )
+The axiom "zippy_says" is: ( zippy_is_knight <=> ~ ted_is_knight )
+We rewrite zippy_says to: ( zippy_is_knight <=> ~ ted_is_knight )
+We rewrite zippy_says to: ( ( ~ zippy_is_knight | ~ ted_is_knight ) & ( ted_is_knight | zippy_is_knight ) )
+We split zippy_says and get "zippy_says_split_1": ( ted_is_knight | zippy_is_knight )
+The equation "conjecture" is: ( ted_is_knight & ~ zed_is_knight & ~ zippy_is_knight )
+We negate the conjecture and get: ~ ( ted_is_knight & ~ zed_is_knight & ~ zippy_is_knight )
+We rewrite the conjecture to: ( zed_is_knight | zippy_is_knight | ~ ted_is_knight )
+The axiom "zed_says" is: ( zed_is_knight <=> ~ ~ zippy_is_knight )
+We rewrite zed_says to: ( zed_is_knight <=> zippy_is_knight )
+We rewrite zed_says to: ( ( ~ zed_is_knight | zippy_is_knight ) & ( ~ zippy_is_knight | zed_is_knight ) )
+We split zed_says and get "zed_says_split_1": ( zippy_is_knight | ~ zed_is_knight )
+We split ted_says and get "ted_says_split_1": ( ~ ted_is_knight | ~ zippy_is_knight | ~ ted_is_knight )
+We rewrite ted_says_split_1 to: ( ~ zippy_is_knight | ~ ted_is_knight )
+From zippy_says_split_1 and ted_says_split_2 we get the new equation "equation_1": ted_is_knight
+From equation_1, zed_says_split_1 and conjecture we get the new equation "equation_2": zippy_is_knight
+By combining equation_1, equation_2 and ted_says_split_1 we get:
+( ted_is_knight & ~ zed_is_knight & ~ zippy_is_knight )
+
+This equation is true, which means that the conjecture is correct.
+
+Therefore, we can conclude that:
+
+- Ted is a knight (ted_is_knight)
+- Zed is a knave (~ zed_is_knight)
+- Zippy is a knight (zippy_is_knight)
+
+So, the solution is: ted_is_knight & ~zed_is_knight & ~zippy_is_knight.
+
+
+Attempt 4:
+
+To determine whether Zed, Ted, and Zippy are knights or knaves, we can use the given axioms and the proof structure.
+
+The axiom "ted_says" is: ( ted_is_knight <=> ( ted_is_knight <~> zippy_is_knight ) )
+Rewrite ted_says to: ( ted_is_knight <=> ~ ( ted_is_knight <=> zippy_is_knight ) )
+Rewrite ted_says to: ( ( ~ ted_is_knight | ~ zippy_is_knight | ~ ted_is_knight ) & ( ted_is_knight | zippy_is_knight | ~ ted_is_knight ) & ( ~ ted_is_knight | zippy_is_knight | ted_is_knight ) & ( ~ zippy_is_knight | ted_is_knight | ted_is_knight ) )
+Split ted_says and get "ted_says_split_2": ( ted_is_knight | ted_is_knight | ~ zippy_is_knight )
+Rewrite ted_says_split_2 to: ( ted_is_knight | ~ zippy_is_knight )
+
+The axiom "zippy_says" is: ( zippy_is_knight <=> ~ ted_is_knight )
+Rewrite zippy_says to: ( zippy_is_knight <=> ~ ted_is_knight )
+Rewrite zippy_says to: ( ( ~ zippy_is_knight | ~ ted_is_knight ) & ( ted_is_knight | zippy_is_knight ) )
+Split zippy_says and get "zippy_says_split_1": ( ted_is_knight | zippy_is_knight )
+
+The conjecture is: ( ted_is_knight & ~ zed_is_knight & ~ zippy_is_knight )
+Negate the conjecture and get: ~ ( ted_is_knight & ~ zed_is_knight & ~ zippy_is_knight )
+Rewrite the conjecture to: ( zed_is_knight | zippy_is_knight | ~ ted_is_knight )
+
+The axiom "zed_says" is: ( zed_is_knight <=> ~ ~ zippy_is_knight )
+Rewrite zed_says to: ( zed_is_knight <=> zippy_is_knight )
+Rewrite zed_says to: ( ( ~ zed_is_knight | zippy_is_knight ) & ( ~ zippy_is_knight | zed_is_knight ) )
+Split zed_says and get "zed_says_split_1": ( zippy_is_knight | ~ zed_is_knight )
+
+Split ted_says and get "ted_says_split_1": ( ~ ted_is_knight | ~ zippy_is_knight | ~ ted_is_knight )
+Rewrite ted_says_split_1 to: ( ~ zippy_is_knight | ~ ted_is_knight )
+
+From zippy_says_split_1 and ted_says_split_2, we get the new equation "equation_1": ted_is_knight
+
+From equation_1, zed_says_split_1, and the conjecture, we get the new equation "equation_2": zippy_is_knight
+
+By combining equation_1, equation_2, and ted_says_split_1, we get the equation: ( ted_is_knight & zippy_is_knight & ~ zed_is_knight )
+
+Therefore, the solution is:
+ted_is_knight & ~ zed_is_knight & zippy_is_knight
+This solution indicates that Ted is a knight, Zed is a knave, and Zippy is a knight.
+
+
+Attempt 5:
+
+Based on the provided proof, we can determine the roles of Zed, Ted, and Zippy as follows:
+
+1. The axiom "ted_says" is: ( ted_is_knight <=> ( ted_is_knight <~> zippy_is_knight ) )
+Rewritten to: ( ted_is_knight <=> ~ ( ted_is_knight <=> zippy_is_knight ) )
+Rewritten to: ( ( ~ ted_is_knight | ~ zippy_is_knight | ~ ted_is_knight ) & ( ted_is_knight | zippy_is_knight | ~ ted_is_knight ) & ( ~ ted_is_knight | zippy_is_knight | ted_is_knight ) & ( ~ zippy_is_knight | ted_is_knight | ted_is_knight ) )
+Simplified to: ( ted_is_knight | ted_is_knight | ~ zippy_is_knight )
+Simplified to: ( ted_is_knight | ~ zippy_is_knight )
+
+The axiom "zippy_says" is: ( zippy_is_knight <=> ~ ted_is_knight )
+Rewritten to: ( zippy_is_knight <=> ~ ted_is_knight )
+Rewritten to: ( ( ~ zippy_is_knight | ~ ted_is_knight ) & ( ted_is_knight | zippy_is_knight ) )
+Simplified to: ( ted_is_knight | zippy_is_knight )
+
+The conjecture is: ( ted_is_knight & ~ zed_is_knight & ~ zippy_is_knight )
+Negated to: ~ ( ted_is_knight & ~ zed_is_knight & ~ zippy_is_knight )
+Rewritten to: ( zed_is_knight | zippy_is_knight | ~ ted_is_knight )
+Rewritten to: ( zed_is_knight | ~ zippy_is_knight | ~ ted_is_knight )
+
+The axiom "zed_says" is: ( zed_is_knight <=> zippy_is_knight )
+Rewritten to: ( zed_is_knight <=> zippy_is_knight )
+Rewritten to: ( ( ~ zed_is_knight | zippy_is_knight ) & ( ~ zippy_is_knight | zed_is_knight ) )
+Simplified to: ( zippy_is_knight | ~ zed_is_knight )
+
+From zippy_says_split_1 and ted_says_split_2, we get the new equation "equation_1": ted_is_knight
+From equation_1, zed_says_split_1 and conjecture, we get the new equation "equation_2": zippy_is_knight
+By combining equation_1, equation_2, and ted_says_split_1, we get a contradiction, which means the conjecture is true.
+
+Therefore, we have:
+
+- ted_is_knight
+- ~ zed_is_knight (Zed is a knave)
+- ~ zippy_is_knight (Zippy is a knight)
+
+So, Ted is a knight, Zed is a knave, and Zippy is a knight.
+
+
